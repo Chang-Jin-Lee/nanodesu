@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-07-18T06:00:51.877739+00:00",
+  "region": "global",
+  "window_days": 7,
+  "entries": [
+    {
+      "title": "Zenless Zone Zero",
+      "mentions": 6,
+      "sources": [
+        "gematsu",
+        "noisypixel",
+        "reddit_gachagaming",
+        "rpgsite",
+        "steam-4162040"
+      ]
+    },
+    {
+      "title": "ONE PIECE",
+      "mentions": 4,
+      "sources": [
+        "animecorner",
+        "ann"
+      ]
+    },
+    {
+      "title": "Chainsaw Man",
+      "mentions": 2,
+      "sources": [
+        "ann",
+        "reddit_anime"
+      ]
+    },
+    {
+      "title": "Jujutsu Kaisen",
+      "mentions": 2,
+      "sources": [
+        "ann",
+        "reddit_anime"
+      ]
+    },
+    {
+      "title": "Blue Archive",
+      "mentions": 1,
+      "sources": [
+        "noisypixel"
+      ]
+    },
+    {
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ]
+    },
+    {
+      "title": "Honkai: Star Rail",
+      "mentions": 1,
+      "sources": [
+        "reddit_gachagaming"
+      ]
+    },
+    {
+      "title": "That Time I Got Reincarnated as a Slime",
+      "mentions": 1,
+      "sources": [
+        "reddit_anime"
+      ]
+    },
+    {
+      "title": "Umamusume: Pretty Derby",
+      "mentions": 1,
+      "sources": [
+        "animecorner"
+      ]
+    }
+  ]
+}

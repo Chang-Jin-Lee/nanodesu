@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-07-18T06:00:51.879745+00:00",
+  "region": "japan",
+  "window_days": 7,
+  "entries": [
+    {
+      "title": "ONE PIECE",
+      "mentions": 2,
+      "sources": [
+        "shonenjump"
+      ]
+    },
+    {
+      "title": "Zenless Zone Zero",
+      "mentions": 2,
+      "sources": [
+        "fourgamer"
+      ]
+    },
+    {
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "mentions": 1,
+      "sources": [
+        "animeanime"
+      ]
+    },
+    {
+      "title": "GTO",
+      "mentions": 1,
+      "sources": [
+        "shonenmagazine"
+      ]
+    },
+    {
+      "title": "Honkai: Star Rail",
+      "mentions": 1,
+      "sources": [
+        "fourgamer"
+      ]
+    },
+    {
+      "title": "Jujutsu Kaisen",
+      "mentions": 1,
+      "sources": [
+        "animeanime"
+      ]
+    }
+  ]
+}

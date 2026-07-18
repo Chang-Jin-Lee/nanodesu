@@ -6,8 +6,8 @@
   <sub>서브컬쳐(애니메이션·게임) 최신 동향을 Global / Japan 두 축으로 자동 정리하는 트렌드 리포트</sub>
 
   <!--START_SECTION:last-updated-->
-  _아직 자동 갱신이 실행되지 않았습니다._
-  <!--END_SECTION:last-updated-->
+Last updated: 2026-07-18 06:00 UTC
+<!--END_SECTION:last-updated-->
 </div>
 
 ---
@@ -22,13 +22,27 @@
 ## 🌐 Global — News Buzz Top 5 (최근 7일)
 
 <!--START_SECTION:global-top5-->
-_아직 집계된 데이터가 없습니다._
+| # | Title | Mentions | Sources |
+|---|---|---|---|
+| 1 | Zenless Zone Zero | 6 | gematsu, noisypixel, reddit_gachagaming, rpgsite, steam-4162040 |
+| 2 | ONE PIECE | 4 | animecorner, ann |
+| 3 | Chainsaw Man | 2 | ann, reddit_anime |
+| 4 | Jujutsu Kaisen | 2 | ann, reddit_anime |
+| 5 | Blue Archive | 1 | noisypixel |
+
 <!--END_SECTION:global-top5-->
 
 ## 🎌 Japan — News Buzz Top 5 (최근 7일)
 
 <!--START_SECTION:japan-top5-->
-_아직 집계된 데이터가 없습니다._
+| # | Title | Mentions | Sources |
+|---|---|---|---|
+| 1 | ONE PIECE | 2 | shonenjump |
+| 2 | Zenless Zone Zero | 2 | fourgamer |
+| 3 | Demon Slayer: Kimetsu no Yaiba | 1 | animeanime |
+| 4 | GTO | 1 | shonenmagazine |
+| 5 | Honkai: Star Rail | 1 | fourgamer |
+
 <!--END_SECTION:japan-top5-->
 
 전체 이벤트 캘린더(콜라보 카페·팝업·컨벤션 일정)는 [reports/japan.md](reports/japan.md)에서 확인할 수 있습니다.
