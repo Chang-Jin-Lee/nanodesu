@@ -119,6 +119,56 @@ def test_load_previous_ranks_returns_empty_dict_when_file_absent(tmp_path):
     assert load_previous_ranks(tmp_path / "missing.json") == {}
 
 
+def test_run_reads_previous_ranks_before_overwriting_out_file(tmp_path):
+    """Regression test: run() must call load_previous_ranks(out_path) BEFORE
+    it writes the newly computed report to out_path. If a future refactor
+    reordered this to read-after-write, every entry would be compared
+    against itself and every delta would silently become 0. Two runs against
+    the same out_dir, with the ranking flipped between them, catch that:
+    if the bug were present neither title's delta would move.
+    """
+    out_dir = tmp_path / "trends"
+
+    first_mentions_dir = tmp_path / "mentions_first"
+    first_mentions_dir.mkdir()
+    first_mentions = [
+        {"watch_title": "A", "region": "global", "date": "2026-07-18", "source": "ann", "item_url": "a1"},
+        {"watch_title": "A", "region": "global", "date": "2026-07-17", "source": "ann", "item_url": "a2"},
+        {"watch_title": "A", "region": "global", "date": "2026-07-16", "source": "ann", "item_url": "a3"},
+        {"watch_title": "B", "region": "global", "date": "2026-07-18", "source": "ann", "item_url": "b1"},
+    ]
+    (first_mentions_dir / "2026-07-18.json").write_text(json.dumps(first_mentions), encoding="utf-8")
+
+    run(reference_date=date(2026, 7, 18), mentions_dir=first_mentions_dir, out_dir=out_dir)
+
+    first_global_7d = json.loads((out_dir / "global-7d.json").read_text(encoding="utf-8"))
+    assert first_global_7d["entries"][0]["title"] == "A"
+    assert first_global_7d["entries"][1]["title"] == "B"
+
+    second_mentions_dir = tmp_path / "mentions_second"
+    second_mentions_dir.mkdir()
+    second_mentions = [
+        {"watch_title": "B", "region": "global", "date": "2026-07-18", "source": "ann", "item_url": "b1"},
+        {"watch_title": "B", "region": "global", "date": "2026-07-17", "source": "ann", "item_url": "b2"},
+        {"watch_title": "B", "region": "global", "date": "2026-07-16", "source": "ann", "item_url": "b3"},
+        {"watch_title": "A", "region": "global", "date": "2026-07-18", "source": "ann", "item_url": "a1"},
+    ]
+    (second_mentions_dir / "2026-07-18.json").write_text(json.dumps(second_mentions), encoding="utf-8")
+
+    run(reference_date=date(2026, 7, 18), mentions_dir=second_mentions_dir, out_dir=out_dir)
+
+    second_global_7d = json.loads((out_dir / "global-7d.json").read_text(encoding="utf-8"))
+    entries_by_title = {e["title"]: e for e in second_global_7d["entries"]}
+
+    assert entries_by_title["B"]["mentions"] == 3
+    assert entries_by_title["A"]["mentions"] == 1
+    assert second_global_7d["entries"][0]["title"] == "B"
+    assert second_global_7d["entries"][1]["title"] == "A"
+
+    assert entries_by_title["B"]["delta"] == 1
+    assert entries_by_title["A"]["delta"] == -1
+
+
 def test_attach_deltas_marks_risen_fallen_unchanged_and_new():
     entries = [{"title": "B", "mentions": 9, "sources": []}, {"title": "A", "mentions": 5, "sources": []}, {"title": "C", "mentions": 1, "sources": []}]
     previous_ranks = {"A": 1, "B": 2}
