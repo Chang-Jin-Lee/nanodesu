@@ -11,7 +11,7 @@ SAMPLE_RSS_2_0 = """<?xml version="1.0" encoding="utf-8" ?>
       <title>Jump Magazine Apologizes to Fans Unable to Buy Issue With Blue Box Finale, One Piece Card</title>
       <link>https://www.animenewsnetwork.com/interest/2026-07-17/jump-magazine-apologizes/.239691</link>
       <description>Apologies come after issue sells out in stores</description>
-      <pubDate>Fri, 17 Jul 2026 19:59:00 -0400</pubDate>
+      <pubDate>Fri, 17 Jul 2026 23:59:00 -0400</pubDate>
       <category>Manga</category>
     </item>
     <item>
@@ -43,7 +43,7 @@ def test_parse_feed_text_extracts_rss_2_0_items():
     first = items[0]
     assert first["title"].startswith("Jump Magazine Apologizes")
     assert first["url"] == "https://www.animenewsnetwork.com/interest/2026-07-17/jump-magazine-apologizes/.239691"
-    assert first["published"] == "2026-07-17"
+    assert first["published"] == "2026-07-18"
     assert first["source"] == "ann"
     assert first["region"] == "global"
     assert "Apologies" in first["summary"]
