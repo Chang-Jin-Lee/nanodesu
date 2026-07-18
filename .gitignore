@@ -9,3 +9,6 @@ __pycache__/
 /face.png
 /fullbody.png
 /upper.png
+
+# Internal planning docs (shared via the private nanodesu-docs repo)
+docs/superpowers/
