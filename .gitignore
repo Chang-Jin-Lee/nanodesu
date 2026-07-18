@@ -4,3 +4,8 @@ __pycache__/
 *.egg-info/
 .venv/
 .superpowers/
+
+# Local source art (committed copies live in assets/)
+/face.png
+/fullbody.png
+/upper.png

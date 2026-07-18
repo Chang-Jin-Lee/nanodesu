@@ -6,6 +6,7 @@
   <sub>An auto-updating trend report for anime & games, split across Global / Japan</sub>
 
   [![Update Trend Report](https://github.com/Chang-Jin-Lee/nanodesu/actions/workflows/update-report.yml/badge.svg)](https://github.com/Chang-Jin-Lee/nanodesu/actions/workflows/update-report.yml)
+  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
   <!--START_SECTION:last-updated-->
 Last updated: 2026-07-18 15:10 UTC
@@ -87,3 +88,9 @@ Raw data is versioned per-day under `data/raw/`, aggregates under `data/trends/`
 Meet **Alice**, this repository's mascot. She's always the first to check the news whenever a report refreshes.
 
 <br clear="right"/>
+
+## 📄 License
+
+Code is released under the [MIT License](LICENSE). The Alice character artwork (`assets/`) is the author's original work and is **not** covered by the MIT license — please don't reuse it outside this repository.
+
+Report data is aggregated from public RSS feeds and APIs; each table links back to its sources.
