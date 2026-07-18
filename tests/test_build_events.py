@@ -78,9 +78,7 @@ def test_build_events_combines_dedupes_drops_past_and_sorts():
     assert titles == ["Cafe A"]
 
 
-def test_run_writes_japan_events_json(tmp_path, monkeypatch):
-    import scripts.build_events as build_events_module
-
+def test_run_writes_japan_events_json(tmp_path):
     raw_dir = tmp_path / "data" / "events" / "collabocafe"
     raw_dir.mkdir(parents=True)
     (raw_dir / "2026-07-18.json").write_text(json.dumps(SAMPLE_COLLABOCAFE_EVENTS), encoding="utf-8")
@@ -88,10 +86,14 @@ def test_run_writes_japan_events_json(tmp_path, monkeypatch):
     conventions_path.write_text("conventions: []\n", encoding="utf-8")
     out_path = tmp_path / "data" / "events" / "japan-events.json"
 
-    monkeypatch.setattr(build_events_module, "DATA_EVENTS_RAW_DIR", raw_dir)
-    monkeypatch.setattr(build_events_module, "CONVENTIONS_PATH", conventions_path)
-    monkeypatch.setattr(build_events_module, "EVENTS_OUT_PATH", out_path)
+    run(
+        today=date(2026, 7, 18),
+        raw_dir=raw_dir,
+        conventions_path=conventions_path,
+        out_path=out_path,
+    )
 
-    events = run(today=date(2026, 7, 18))
     assert out_path.exists()
-    assert json.loads(out_path.read_text(encoding="utf-8")) == events
+    assert json.loads(out_path.read_text(encoding="utf-8")) == [
+        {"title": "Cafe A", "url": "u1", "venue": "Shibuya", "start_date": "2026-07-20", "end_date": "2026-08-01", "category": "cafe", "description": "", "source_site": "collabocafe"},
+    ]

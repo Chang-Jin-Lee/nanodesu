@@ -82,13 +82,13 @@ def build_events(collabocafe_events, convention_events, today):
     return sort_events(combined)
 
 
-def run(today=None):
+def run(today=None, raw_dir=DATA_EVENTS_RAW_DIR, conventions_path=CONVENTIONS_PATH, out_path=EVENTS_OUT_PATH):
     today = today or datetime.now(timezone.utc).date()
-    collabocafe_events = load_latest_collabocafe_events()
-    convention_events = load_conventions()
+    collabocafe_events = load_latest_collabocafe_events(raw_dir=raw_dir)
+    convention_events = load_conventions(path=conventions_path)
     events = build_events(collabocafe_events, convention_events, today)
-    EVENTS_OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    with open(EVENTS_OUT_PATH, "w", encoding="utf-8") as f:
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(out_path, "w", encoding="utf-8") as f:
         json.dump(events, f, ensure_ascii=False, indent=2)
     return events
 
