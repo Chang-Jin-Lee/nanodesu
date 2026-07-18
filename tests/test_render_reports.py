@@ -1,0 +1,137 @@
+import json
+from datetime import date
+
+from scripts.render_reports import (
+    render_trend_table,
+    render_anilist_table,
+    render_events_table,
+    replace_marker_section,
+    render_global_report,
+    render_japan_report,
+    update_readme,
+)
+import scripts.render_reports as render_reports
+
+
+TREND_ENTRIES = [
+    {"title": "ONE PIECE", "mentions": 5, "sources": ["ann", "gematsu"]},
+    {"title": "Haikyu!!", "mentions": 2, "sources": ["ann"]},
+]
+
+ANILIST_ENTRIES = [
+    {"title": "Slime Season 4", "trending_score": 685, "popularity": 116158, "site_url": "https://anilist.co/anime/182205"},
+]
+
+EVENT_ENTRIES = [
+    {"title": "Cafe A", "venue": "Shibuya", "start_date": "2026-07-20", "end_date": "2026-08-01", "url": "https://x"},
+]
+
+
+def test_render_trend_table_produces_markdown_rows():
+    table = render_trend_table(TREND_ENTRIES)
+    assert "| 1 | ONE PIECE | 5 | ann, gematsu |" in table
+    assert "| 2 | Haikyu!! | 2 | ann |" in table
+
+
+def test_render_trend_table_respects_limit():
+    table = render_trend_table(TREND_ENTRIES, limit=1)
+    assert "ONE PIECE" in table
+    assert "Haikyu!!" not in table
+
+
+def test_render_trend_table_handles_empty_entries():
+    assert "없습니다" in render_trend_table([])
+
+
+def test_render_anilist_table_links_title_to_site_url():
+    table = render_anilist_table(ANILIST_ENTRIES)
+    assert "[Slime Season 4](https://anilist.co/anime/182205)" in table
+    assert "685" in table
+
+
+def test_render_events_table_includes_venue_and_dates():
+    table = render_events_table(EVENT_ENTRIES)
+    assert "Cafe A" in table
+    assert "Shibuya" in table
+    assert "2026-07-20" in table
+    assert "2026-08-01" in table
+
+
+def test_render_events_table_handles_empty_events():
+    assert "없습니다" in render_events_table([])
+
+
+def test_replace_marker_section_replaces_existing_content():
+    readme = "before\n<!--START_SECTION:demo-->old<!--END_SECTION:demo-->\nafter"
+    updated = replace_marker_section(readme, "demo", "new")
+    assert "old" not in updated
+    assert "<!--START_SECTION:demo-->\nnew\n<!--END_SECTION:demo-->" in updated
+    assert updated.startswith("before")
+    assert updated.endswith("after")
+
+
+def test_replace_marker_section_appends_when_markers_absent():
+    readme = "just some readme text"
+    updated = replace_marker_section(readme, "demo", "new content")
+    assert "<!--START_SECTION:demo-->" in updated
+    assert "new content" in updated
+
+
+def test_render_global_report_writes_file_with_sections(tmp_path, monkeypatch):
+    trends_dir = tmp_path / "trends"
+    trends_dir.mkdir()
+    (trends_dir / "global-7d.json").write_text(json.dumps({"entries": TREND_ENTRIES}), encoding="utf-8")
+    (trends_dir / "global-30d.json").write_text(json.dumps({"entries": []}), encoding="utf-8")
+    raw_dir = tmp_path / "raw"
+    (raw_dir / "anilist").mkdir(parents=True)
+    (raw_dir / "anilist" / "2026-07-18.json").write_text(json.dumps(ANILIST_ENTRIES), encoding="utf-8")
+    reports_dir = tmp_path / "reports"
+
+    monkeypatch.setattr(render_reports, "DATA_TRENDS_DIR", trends_dir)
+    monkeypatch.setattr(render_reports, "DATA_RAW_DIR", raw_dir)
+    monkeypatch.setattr(render_reports, "REPORTS_DIR", reports_dir)
+
+    content = render_global_report()
+    assert "ONE PIECE" in content
+    assert "Slime Season 4" in content
+    assert (reports_dir / "global.md").exists()
+
+
+def test_render_japan_report_includes_events_section(tmp_path, monkeypatch):
+    trends_dir = tmp_path / "trends"
+    trends_dir.mkdir()
+    (trends_dir / "japan-7d.json").write_text(json.dumps({"entries": []}), encoding="utf-8")
+    (trends_dir / "japan-30d.json").write_text(json.dumps({"entries": []}), encoding="utf-8")
+    events_path = tmp_path / "events.json"
+    events_path.write_text(json.dumps(EVENT_ENTRIES), encoding="utf-8")
+    reports_dir = tmp_path / "reports"
+
+    monkeypatch.setattr(render_reports, "DATA_TRENDS_DIR", trends_dir)
+    monkeypatch.setattr(render_reports, "DATA_EVENTS_PATH", events_path)
+    monkeypatch.setattr(render_reports, "REPORTS_DIR", reports_dir)
+
+    content = render_japan_report()
+    assert "Cafe A" in content
+    assert (reports_dir / "japan.md").exists()
+
+
+def test_update_readme_replaces_markers_and_writes_timestamp(tmp_path, monkeypatch):
+    trends_dir = tmp_path / "trends"
+    trends_dir.mkdir()
+    (trends_dir / "global-7d.json").write_text(json.dumps({"entries": TREND_ENTRIES}), encoding="utf-8")
+    (trends_dir / "japan-7d.json").write_text(json.dumps({"entries": []}), encoding="utf-8")
+    readme_path = tmp_path / "README.md"
+    readme_path.write_text(
+        "# nanodesu\n"
+        "<!--START_SECTION:global-top5--><!--END_SECTION:global-top5-->\n"
+        "<!--START_SECTION:japan-top5--><!--END_SECTION:japan-top5-->\n"
+        "<!--START_SECTION:last-updated--><!--END_SECTION:last-updated-->\n",
+        encoding="utf-8",
+    )
+
+    monkeypatch.setattr(render_reports, "DATA_TRENDS_DIR", trends_dir)
+    monkeypatch.setattr(render_reports, "README_PATH", readme_path)
+
+    updated = update_readme()
+    assert "ONE PIECE" in updated
+    assert "Last updated:" in updated
