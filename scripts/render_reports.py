@@ -46,7 +46,7 @@ def render_buzz_sections(region):
 def render_trend_table(entries, limit=None):
     rows = entries if limit is None else entries[:limit]
     if not rows:
-        return "_아직 집계된 데이터가 없습니다._\n"
+        return "_No data yet._\n"
     lines = ["| # | Title | Mentions | Δ | Sources |", "|---|---|---|---|---|"]
     for i, entry in enumerate(rows, start=1):
         sources = ", ".join(entry["sources"])
@@ -58,7 +58,7 @@ def render_trend_table(entries, limit=None):
 def render_anilist_table(entries, limit=10):
     rows = entries[:limit]
     if not rows:
-        return "_데이터 없음_\n"
+        return "_No data yet._\n"
     lines = ["| # | Title | Trending | Popularity |", "|---|---|---|---|"]
     for i, entry in enumerate(rows, start=1):
         lines.append(
@@ -69,7 +69,7 @@ def render_anilist_table(entries, limit=10):
 
 def render_events_table(events):
     if not events:
-        return "_예정된 이벤트가 없습니다._\n"
+        return "_No upcoming events._\n"
     lines = ["| Title | Venue | Start | End | Source |", "|---|---|---|---|---|"]
     for event in events:
         link = event.get("url") or event.get("source_url", "")
@@ -118,7 +118,7 @@ def render_japan_report():
 
     content = "# Japan Trend Report\n\n"
     content += render_buzz_sections("japan")
-    content += "## 콜라보 & 이벤트 일정\n\n" + render_events_table(events) + "\n"
+    content += "## Collab & Event Calendar\n\n" + render_events_table(events) + "\n"
 
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     (REPORTS_DIR / "japan.md").write_text(content, encoding="utf-8")

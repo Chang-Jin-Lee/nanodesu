@@ -33,7 +33,7 @@
 | 1 | Zenless Zone Zero | 2 | NEW | fourgamer |
 | 2 | Honkai: Star Rail | 1 | NEW | fourgamer |
 
-## 콜라보 & 이벤트 일정
+## Collab & Event Calendar
 
 | Title | Venue | Start | End | Source |
 |---|---|---|---|---|

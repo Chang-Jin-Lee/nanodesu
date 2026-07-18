@@ -3,23 +3,25 @@
 
   # nanodesu 🐰📖
 
-  <sub>서브컬쳐(애니메이션·게임) 최신 동향을 Global / Japan 두 축으로 자동 정리하는 트렌드 리포트</sub>
+  <sub>An auto-updating trend report for anime & games, split across Global / Japan</sub>
+
+  [![Update Trend Report](https://github.com/Chang-Jin-Lee/nanodesu/actions/workflows/update-report.yml/badge.svg)](https://github.com/Chang-Jin-Lee/nanodesu/actions/workflows/update-report.yml)
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-07-18 15:01 UTC
+Last updated: 2026-07-18 15:10 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
 ---
 
-## 📖 이 레포는 무엇인가요?
+## 📖 What is this?
 
-`nanodesu`는 GitHub Actions가 월/수/금마다 애니메이션·게임 뉴스, AniList 트렌딩 데이터, 일본 잡지·콜라보카페 정보를 수집해서 **언급량 기반 트렌딩 랭킹(최근 7일 / 30일)** 과 **일본 콜라보 이벤트 캘린더**를 자동으로 갱신하는 저장소입니다.
+`nanodesu` is a repository that tracks anime & game ("subculture") trends automatically. Every Mon/Wed/Fri, GitHub Actions collects anime/game news, AniList trending data, and Japanese magazine & collab-cafe announcements, then refreshes **mention-based trending rankings (last 7 / 30 days)** and a **Japan collab-event calendar** — no manual work involved.
 
-- 🌐 [Global 리포트 전체 보기](reports/global.md)
-- 🎌 [Japan 리포트 전체 보기](reports/japan.md)
+- 🌐 [Full Global report](reports/global.md)
+- 🎌 [Full Japan report](reports/japan.md)
 
-## 🌐 Global — Anime Buzz Top 5 (최근 7일)
+## 🌐 Global — Anime Buzz Top 5 (Last 7 Days)
 
 <!--START_SECTION:global-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
@@ -32,7 +34,7 @@ Last updated: 2026-07-18 15:01 UTC
 
 <!--END_SECTION:global-anime-top5-->
 
-## 🌐 Global — Game Buzz Top 5 (최근 7일)
+## 🌐 Global — Game Buzz Top 5 (Last 7 Days)
 
 <!--START_SECTION:global-game-top5-->
 | # | Title | Mentions | Δ | Sources |
@@ -43,7 +45,7 @@ Last updated: 2026-07-18 15:01 UTC
 
 <!--END_SECTION:global-game-top5-->
 
-## 🎌 Japan — Anime Buzz Top 5 (최근 7일)
+## 🎌 Japan — Anime Buzz Top 5 (Last 7 Days)
 
 <!--START_SECTION:japan-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
@@ -55,7 +57,7 @@ Last updated: 2026-07-18 15:01 UTC
 
 <!--END_SECTION:japan-anime-top5-->
 
-## 🎌 Japan — Game Buzz Top 5 (최근 7일)
+## 🎌 Japan — Game Buzz Top 5 (Last 7 Days)
 
 <!--START_SECTION:japan-game-top5-->
 | # | Title | Mentions | Δ | Sources |
@@ -65,23 +67,23 @@ Last updated: 2026-07-18 15:01 UTC
 
 <!--END_SECTION:japan-game-top5-->
 
-전체 이벤트 캘린더(콜라보 카페·팝업·컨벤션 일정)는 [reports/japan.md](reports/japan.md)에서 확인할 수 있습니다.
+The full event calendar (collab cafes, pop-up stores, conventions) lives in [reports/japan.md](reports/japan.md).
 
-## 🛠️ 어떻게 동작하나요?
+## 🛠️ How it works
 
 ```
 fetch_all.py → extract_mentions.py → rank_trends.py → build_events.py → render_reports.py
      │                │                    │                │                  │
-  RSS/API/         watchlist.yaml       7d/30d 윈도우      이벤트 병합       README/reports
-  스크레이핑         매칭                집계               ·중복제거·정렬     자동 갱신
+  RSS / API /      match against       aggregate into     merge, dedupe    regenerate
+  scraping         watchlist.yaml      7d/30d windows     & sort events    README/reports
 ```
 
-원자료는 `data/raw/`, 집계 결과는 `data/trends/`·`data/events/`에 날짜별로 버전 관리됩니다. 자세한 아키텍처는 [설계 문서](docs/superpowers/specs/2026-07-18-subculture-trend-tracker-design.md)를 참고하세요.
+Raw data is versioned per-day under `data/raw/`, aggregates under `data/trends/` and `data/events/`. See the [design doc](docs/superpowers/specs/2026-07-18-subculture-trend-tracker-design.md) for the full architecture.
 
 ## 🐰 About Alice
 
 <img src="assets/alice_upper.png" width="200" align="right" alt="Alice upper body" />
 
-이 저장소의 마스코트, **앨리스**입니다. 매번 리포트가 갱신될 때마다 가장 먼저 소식을 확인하는 담당이에요.
+Meet **Alice**, this repository's mascot. She's always the first to check the news whenever a report refreshes.
 
 <br clear="right"/>

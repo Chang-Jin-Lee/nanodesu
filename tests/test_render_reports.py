@@ -62,7 +62,7 @@ def test_render_trend_table_respects_limit():
 
 
 def test_render_trend_table_handles_empty_entries():
-    assert "없습니다" in render_trend_table([])
+    assert "No data yet" in render_trend_table([])
 
 
 def test_format_delta_formats_all_four_cases():
@@ -96,7 +96,7 @@ def test_render_events_table_includes_venue_and_dates():
 
 
 def test_render_events_table_handles_empty_events():
-    assert "없습니다" in render_events_table([])
+    assert "No upcoming events" in render_events_table([])
 
 
 def test_replace_marker_section_replaces_existing_content():
@@ -155,6 +155,7 @@ def test_render_japan_report_includes_categories_and_events(tmp_path, monkeypatc
     content = render_japan_report()
     assert "## Anime Buzz — Last 7 Days" in content
     assert "## Game Buzz — Last 7 Days" in content
+    assert "## Collab & Event Calendar" in content
     assert "Genshin Impact" in content
     assert "Cafe A" in content
     assert (reports_dir / "japan.md").exists()
