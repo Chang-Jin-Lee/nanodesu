@@ -8,6 +8,7 @@ DATA_MENTIONS_DIR = REPO_ROOT / "data" / "mentions"
 DATA_TRENDS_DIR = REPO_ROOT / "data" / "trends"
 
 REGIONS = ("global", "japan")
+CATEGORIES = ("anime", "game")
 WINDOWS = (7, 30)
 
 
@@ -27,8 +28,8 @@ def load_mentions_in_window(mentions, reference_date, window_days):
     return result
 
 
-def rank_mentions(mentions, region):
-    """Count mentions per watch_title within a single region.
+def rank_mentions(mentions, region, category):
+    """Count mentions per watch_title within a single region and category.
 
     Input is a list of mention records already filtered to one region+window
     (by the caller/window step). Records are first filtered to `region`, then
@@ -48,6 +49,8 @@ def rank_mentions(mentions, region):
     for mention in mentions:
         if mention.get("region") != region:
             continue
+        if mention.get("category", "anime") != category:
+            continue
         title = mention["watch_title"]
         sources[title].add(mention["source"])
         item_url = mention.get("item_url")
@@ -66,12 +69,13 @@ def rank_mentions(mentions, region):
     return entries
 
 
-def build_trend_report(all_mentions, region, window_days, reference_date):
+def build_trend_report(all_mentions, region, category, window_days, reference_date):
     windowed = load_mentions_in_window(all_mentions, reference_date, window_days)
-    entries = rank_mentions(windowed, region)
+    entries = rank_mentions(windowed, region, category)
     return {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "region": region,
+        "category": category,
         "window_days": window_days,
         "entries": entries,
     }
@@ -107,15 +111,17 @@ def load_all_mentions(mentions_dir=DATA_MENTIONS_DIR):
 def run(reference_date=None, mentions_dir=DATA_MENTIONS_DIR, out_dir=DATA_TRENDS_DIR):
     reference_date = reference_date or datetime.now(timezone.utc).date()
     all_mentions = load_all_mentions(mentions_dir)
+    out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     for region in REGIONS:
-        for window_days in WINDOWS:
-            out_path = out_dir / f"{region}-{window_days}d.json"
-            previous_ranks = load_previous_ranks(out_path)
-            report = build_trend_report(all_mentions, region, window_days, reference_date)
-            report["entries"] = attach_deltas(report["entries"], previous_ranks)
-            with open(out_path, "w", encoding="utf-8") as f:
-                json.dump(report, f, ensure_ascii=False, indent=2)
+        for category in CATEGORIES:
+            for window_days in WINDOWS:
+                out_path = out_dir / f"{region}-{category}-{window_days}d.json"
+                previous_ranks = load_previous_ranks(out_path)
+                report = build_trend_report(all_mentions, region, category, window_days, reference_date)
+                report["entries"] = attach_deltas(report["entries"], previous_ranks)
+                with open(out_path, "w", encoding="utf-8") as f:
+                    json.dump(report, f, ensure_ascii=False, indent=2)
 
 
 if __name__ == "__main__":
