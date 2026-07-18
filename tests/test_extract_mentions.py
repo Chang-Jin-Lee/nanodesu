@@ -1,8 +1,5 @@
 # tests/test_extract_mentions.py
 import json
-from pathlib import Path
-
-import pytest
 
 from scripts.extract_mentions import (
     load_watchlist,
@@ -35,6 +32,22 @@ def test_find_mentions_matches_alias_and_canonical():
 
 def test_find_mentions_returns_empty_when_no_match():
     assert find_mentions("Completely unrelated headline", SAMPLE_WATCHLIST) == []
+
+
+def test_find_mentions_short_ascii_alias_does_not_match_inside_longer_word():
+    watchlist = [("GTO", ["GTO", "グレート・ティーチャー・オニヅカ"])]
+    assert find_mentions("MAGTOOL discount sale", watchlist) == []
+
+
+def test_find_mentions_short_ascii_alias_matches_as_standalone_word():
+    watchlist = [("GTO", ["GTO", "グレート・ティーチャー・オニヅカ"])]
+    assert find_mentions("GTO drama announced", watchlist) == ["GTO"]
+    assert find_mentions("『GTO』ドラマ化記念", watchlist) == ["GTO"]
+
+
+def test_find_mentions_japanese_only_alias_still_matches_via_substring():
+    watchlist = [("GTO", ["GTO", "グレート・ティーチャー・オニヅカ"])]
+    assert find_mentions("グレート・ティーチャー・オニヅカ最新情報", watchlist) == ["GTO"]
 
 
 def test_extract_mentions_from_items_builds_mention_records():

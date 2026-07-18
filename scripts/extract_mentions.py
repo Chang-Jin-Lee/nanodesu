@@ -1,10 +1,13 @@
 # scripts/extract_mentions.py
 import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 import yaml
+
+_ASCII_NAME_RE = re.compile(r"^[A-Za-z0-9 .:'!\-]+$")
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 WATCHLIST_PATH = REPO_ROOT / "config" / "watchlist.yaml"
@@ -30,9 +33,16 @@ def find_mentions(item_title, watchlist):
         for name in names:
             if not name:
                 continue
-            if name in item_title or name.lower() in lowered:
-                matches.append(canonical)
-                break
+            is_ascii_name = bool(_ASCII_NAME_RE.match(name)) and any(c.isalnum() for c in name)
+            if is_ascii_name:
+                pattern = r"(?<![A-Za-z0-9])" + re.escape(name.lower()) + r"(?![A-Za-z0-9])"
+                if re.search(pattern, lowered):
+                    matches.append(canonical)
+                    break
+            else:
+                if name in item_title:
+                    matches.append(canonical)
+                    break
     return matches
 
 
