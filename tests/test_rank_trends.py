@@ -7,6 +7,8 @@ from scripts.rank_trends import (
     build_trend_report,
     load_all_mentions,
     run,
+    load_previous_ranks,
+    attach_deltas,
 )
 
 SAMPLE_MENTIONS = [
@@ -102,3 +104,25 @@ def test_run_writes_four_trend_files(tmp_path):
         assert (out_dir / name).exists(), f"missing {name}"
     global_7d = json.loads((out_dir / "global-7d.json").read_text(encoding="utf-8"))
     assert global_7d["entries"][0]["title"] == "ONE PIECE"
+
+
+def test_load_previous_ranks_reads_existing_trend_file(tmp_path):
+    path = tmp_path / "global-7d.json"
+    path.write_text(
+        json.dumps({"entries": [{"title": "A", "mentions": 5, "sources": []}, {"title": "B", "mentions": 3, "sources": []}]}),
+        encoding="utf-8",
+    )
+    assert load_previous_ranks(path) == {"A": 1, "B": 2}
+
+
+def test_load_previous_ranks_returns_empty_dict_when_file_absent(tmp_path):
+    assert load_previous_ranks(tmp_path / "missing.json") == {}
+
+
+def test_attach_deltas_marks_risen_fallen_unchanged_and_new():
+    entries = [{"title": "B", "mentions": 9, "sources": []}, {"title": "A", "mentions": 5, "sources": []}, {"title": "C", "mentions": 1, "sources": []}]
+    previous_ranks = {"A": 1, "B": 2}
+    result = attach_deltas(entries, previous_ranks)
+    assert result[0]["delta"] == 1
+    assert result[1]["delta"] == -1
+    assert result[2]["delta"] is None

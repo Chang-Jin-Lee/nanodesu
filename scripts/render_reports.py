@@ -19,14 +19,25 @@ def load_json(path, default=None):
         return json.load(f)
 
 
+def format_delta(delta):
+    if delta is None:
+        return "NEW"
+    if delta > 0:
+        return f"▲{delta}"
+    if delta < 0:
+        return f"▼{abs(delta)}"
+    return "-"
+
+
 def render_trend_table(entries, limit=None):
     rows = entries if limit is None else entries[:limit]
     if not rows:
         return "_아직 집계된 데이터가 없습니다._\n"
-    lines = ["| # | Title | Mentions | Sources |", "|---|---|---|---|"]
+    lines = ["| # | Title | Mentions | Δ | Sources |", "|---|---|---|---|---|"]
     for i, entry in enumerate(rows, start=1):
         sources = ", ".join(entry["sources"])
-        lines.append(f"| {i} | {entry['title']} | {entry['mentions']} | {sources} |")
+        delta_str = format_delta(entry.get("delta"))
+        lines.append(f"| {i} | {entry['title']} | {entry['mentions']} | {delta_str} | {sources} |")
     return "\n".join(lines) + "\n"
 
 

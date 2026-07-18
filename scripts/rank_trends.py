@@ -77,6 +77,23 @@ def build_trend_report(all_mentions, region, window_days, reference_date):
     }
 
 
+def load_previous_ranks(path):
+    path = Path(path)
+    if not path.exists():
+        return {}
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    return {entry["title"]: idx + 1 for idx, entry in enumerate(data.get("entries", []))}
+
+
+def attach_deltas(entries, previous_ranks):
+    for idx, entry in enumerate(entries):
+        current_rank = idx + 1
+        previous_rank = previous_ranks.get(entry["title"])
+        entry["delta"] = (previous_rank - current_rank) if previous_rank is not None else None
+    return entries
+
+
 def load_all_mentions(mentions_dir=DATA_MENTIONS_DIR):
     all_mentions = []
     if not mentions_dir.exists():
@@ -93,8 +110,11 @@ def run(reference_date=None, mentions_dir=DATA_MENTIONS_DIR, out_dir=DATA_TRENDS
     out_dir.mkdir(parents=True, exist_ok=True)
     for region in REGIONS:
         for window_days in WINDOWS:
+            out_path = out_dir / f"{region}-{window_days}d.json"
+            previous_ranks = load_previous_ranks(out_path)
             report = build_trend_report(all_mentions, region, window_days, reference_date)
-            with open(out_dir / f"{region}-{window_days}d.json", "w", encoding="utf-8") as f:
+            report["entries"] = attach_deltas(report["entries"], previous_ranks)
+            with open(out_path, "w", encoding="utf-8") as f:
                 json.dump(report, f, ensure_ascii=False, indent=2)
 
 

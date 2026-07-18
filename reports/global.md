@@ -17,29 +17,29 @@
 
 ## News Buzz — Last 7 Days
 
-| # | Title | Mentions | Sources |
-|---|---|---|---|
-| 1 | Zenless Zone Zero | 6 | gematsu, noisypixel, reddit_gachagaming, rpgsite, steam-4162040 |
-| 2 | ONE PIECE | 4 | animecorner, ann |
-| 3 | Chainsaw Man | 2 | ann, reddit_anime |
-| 4 | Jujutsu Kaisen | 2 | ann, reddit_anime |
-| 5 | Blue Archive | 1 | noisypixel |
-| 6 | Demon Slayer: Kimetsu no Yaiba | 1 | ann |
-| 7 | Honkai: Star Rail | 1 | reddit_gachagaming |
-| 8 | That Time I Got Reincarnated as a Slime | 1 | reddit_anime |
-| 9 | Umamusume: Pretty Derby | 1 | animecorner |
+| # | Title | Mentions | Δ | Sources |
+|---|---|---|---|---|
+| 1 | Zenless Zone Zero | 6 | - | gematsu, noisypixel, reddit_gachagaming, rpgsite, steam-4162040 |
+| 2 | ONE PIECE | 4 | - | animecorner, ann |
+| 3 | Chainsaw Man | 2 | - | ann, reddit_anime |
+| 4 | Jujutsu Kaisen | 2 | - | ann, reddit_anime |
+| 5 | Blue Archive | 1 | - | noisypixel |
+| 6 | Demon Slayer: Kimetsu no Yaiba | 1 | - | ann |
+| 7 | Honkai: Star Rail | 1 | - | reddit_gachagaming |
+| 8 | That Time I Got Reincarnated as a Slime | 1 | - | reddit_anime |
+| 9 | Umamusume: Pretty Derby | 1 | - | animecorner |
 
 ## News Buzz — Last 30 Days
 
-| # | Title | Mentions | Sources |
-|---|---|---|---|
-| 1 | Zenless Zone Zero | 6 | gematsu, noisypixel, reddit_gachagaming, rpgsite, steam-4162040 |
-| 2 | ONE PIECE | 4 | animecorner, ann |
-| 3 | Chainsaw Man | 2 | ann, reddit_anime |
-| 4 | Jujutsu Kaisen | 2 | ann, reddit_anime |
-| 5 | Blue Archive | 1 | noisypixel |
-| 6 | Demon Slayer: Kimetsu no Yaiba | 1 | ann |
-| 7 | Honkai: Star Rail | 1 | reddit_gachagaming |
-| 8 | That Time I Got Reincarnated as a Slime | 1 | reddit_anime |
-| 9 | Umamusume: Pretty Derby | 1 | animecorner |
+| # | Title | Mentions | Δ | Sources |
+|---|---|---|---|---|
+| 1 | Zenless Zone Zero | 6 | - | gematsu, noisypixel, reddit_gachagaming, rpgsite, steam-4162040 |
+| 2 | ONE PIECE | 4 | - | animecorner, ann |
+| 3 | Chainsaw Man | 2 | - | ann, reddit_anime |
+| 4 | Jujutsu Kaisen | 2 | - | ann, reddit_anime |
+| 5 | Blue Archive | 1 | - | noisypixel |
+| 6 | Demon Slayer: Kimetsu no Yaiba | 1 | - | ann |
+| 7 | Honkai: Star Rail | 1 | - | reddit_gachagaming |
+| 8 | That Time I Got Reincarnated as a Slime | 1 | - | reddit_anime |
+| 9 | Umamusume: Pretty Derby | 1 | - | animecorner |
 

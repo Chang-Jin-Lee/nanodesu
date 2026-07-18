@@ -9,13 +9,21 @@ from scripts.render_reports import (
     render_global_report,
     render_japan_report,
     update_readme,
+    format_delta,
 )
 import scripts.render_reports as render_reports
 
 
 TREND_ENTRIES = [
-    {"title": "ONE PIECE", "mentions": 5, "sources": ["ann", "gematsu"]},
-    {"title": "Haikyu!!", "mentions": 2, "sources": ["ann"]},
+    {"title": "ONE PIECE", "mentions": 5, "sources": ["ann", "gematsu"], "delta": 2},
+    {"title": "Haikyu!!", "mentions": 2, "sources": ["ann"], "delta": None},
+]
+
+TREND_ENTRIES_WITH_DELTA = [
+    {"title": "ONE PIECE", "mentions": 5, "sources": ["ann", "gematsu"], "delta": 2},
+    {"title": "Haikyu!!", "mentions": 3, "sources": ["ann"], "delta": -1},
+    {"title": "Chainsaw Man", "mentions": 2, "sources": ["ann"], "delta": 0},
+    {"title": "New Show", "mentions": 1, "sources": ["ann"], "delta": None},
 ]
 
 ANILIST_ENTRIES = [
@@ -29,8 +37,8 @@ EVENT_ENTRIES = [
 
 def test_render_trend_table_produces_markdown_rows():
     table = render_trend_table(TREND_ENTRIES)
-    assert "| 1 | ONE PIECE | 5 | ann, gematsu |" in table
-    assert "| 2 | Haikyu!! | 2 | ann |" in table
+    assert "| 1 | ONE PIECE | 5 | ▲2 | ann, gematsu |" in table
+    assert "| 2 | Haikyu!! | 2 | NEW | ann |" in table
 
 
 def test_render_trend_table_respects_limit():
@@ -41,6 +49,22 @@ def test_render_trend_table_respects_limit():
 
 def test_render_trend_table_handles_empty_entries():
     assert "없습니다" in render_trend_table([])
+
+
+def test_format_delta_formats_all_four_cases():
+    assert format_delta(2) == "▲2"
+    assert format_delta(-1) == "▼1"
+    assert format_delta(0) == "-"
+    assert format_delta(None) == "NEW"
+
+
+def test_render_trend_table_includes_delta_column():
+    table = render_trend_table(TREND_ENTRIES_WITH_DELTA)
+    assert "| # | Title | Mentions | Δ | Sources |" in table
+    assert "| 1 | ONE PIECE | 5 | ▲2 | ann, gematsu |" in table
+    assert "| 2 | Haikyu!! | 3 | ▼1 | ann |" in table
+    assert "| 3 | Chainsaw Man | 2 | - | ann |" in table
+    assert "| 4 | New Show | 1 | NEW | ann |" in table
 
 
 def test_render_anilist_table_links_title_to_site_url():

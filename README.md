@@ -6,7 +6,7 @@
   <sub>서브컬쳐(애니메이션·게임) 최신 동향을 Global / Japan 두 축으로 자동 정리하는 트렌드 리포트</sub>
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-07-18 06:19 UTC
+Last updated: 2026-07-18 09:26 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
@@ -22,26 +22,26 @@ Last updated: 2026-07-18 06:19 UTC
 ## 🌐 Global — News Buzz Top 5 (최근 7일)
 
 <!--START_SECTION:global-top5-->
-| # | Title | Mentions | Sources |
-|---|---|---|---|
-| 1 | Zenless Zone Zero | 6 | gematsu, noisypixel, reddit_gachagaming, rpgsite, steam-4162040 |
-| 2 | ONE PIECE | 4 | animecorner, ann |
-| 3 | Chainsaw Man | 2 | ann, reddit_anime |
-| 4 | Jujutsu Kaisen | 2 | ann, reddit_anime |
-| 5 | Blue Archive | 1 | noisypixel |
+| # | Title | Mentions | Δ | Sources |
+|---|---|---|---|---|
+| 1 | Zenless Zone Zero | 6 | - | gematsu, noisypixel, reddit_gachagaming, rpgsite, steam-4162040 |
+| 2 | ONE PIECE | 4 | - | animecorner, ann |
+| 3 | Chainsaw Man | 2 | - | ann, reddit_anime |
+| 4 | Jujutsu Kaisen | 2 | - | ann, reddit_anime |
+| 5 | Blue Archive | 1 | - | noisypixel |
 
 <!--END_SECTION:global-top5-->
 
 ## 🎌 Japan — News Buzz Top 5 (최근 7일)
 
 <!--START_SECTION:japan-top5-->
-| # | Title | Mentions | Sources |
-|---|---|---|---|
-| 1 | ONE PIECE | 2 | shonenjump |
-| 2 | Zenless Zone Zero | 2 | fourgamer |
-| 3 | Demon Slayer: Kimetsu no Yaiba | 1 | animeanime |
-| 4 | GTO | 1 | shonenmagazine |
-| 5 | Honkai: Star Rail | 1 | fourgamer |
+| # | Title | Mentions | Δ | Sources |
+|---|---|---|---|---|
+| 1 | ONE PIECE | 2 | - | shonenjump |
+| 2 | Zenless Zone Zero | 2 | - | fourgamer |
+| 3 | Demon Slayer: Kimetsu no Yaiba | 1 | - | animeanime |
+| 4 | GTO | 1 | - | shonenmagazine |
+| 5 | Honkai: Star Rail | 1 | - | fourgamer |
 
 <!--END_SECTION:japan-top5-->
 

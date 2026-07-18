@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-18T06:19:12.484466+00:00",
+  "generated_at": "2026-07-18T09:26:23.880709+00:00",
   "region": "global",
   "window_days": 7,
   "entries": [
@@ -12,7 +12,8 @@
         "reddit_gachagaming",
         "rpgsite",
         "steam-4162040"
-      ]
+      ],
+      "delta": 0
     },
     {
       "title": "ONE PIECE",
@@ -20,7 +21,8 @@
       "sources": [
         "animecorner",
         "ann"
-      ]
+      ],
+      "delta": 0
     },
     {
       "title": "Chainsaw Man",
@@ -28,7 +30,8 @@
       "sources": [
         "ann",
         "reddit_anime"
-      ]
+      ],
+      "delta": 0
     },
     {
       "title": "Jujutsu Kaisen",
@@ -36,42 +39,48 @@
       "sources": [
         "ann",
         "reddit_anime"
-      ]
+      ],
+      "delta": 0
     },
     {
       "title": "Blue Archive",
       "mentions": 1,
       "sources": [
         "noisypixel"
-      ]
+      ],
+      "delta": 0
     },
     {
       "title": "Demon Slayer: Kimetsu no Yaiba",
       "mentions": 1,
       "sources": [
         "ann"
-      ]
+      ],
+      "delta": 0
     },
     {
       "title": "Honkai: Star Rail",
       "mentions": 1,
       "sources": [
         "reddit_gachagaming"
-      ]
+      ],
+      "delta": 0
     },
     {
       "title": "That Time I Got Reincarnated as a Slime",
       "mentions": 1,
       "sources": [
         "reddit_anime"
-      ]
+      ],
+      "delta": 0
     },
     {
       "title": "Umamusume: Pretty Derby",
       "mentions": 1,
       "sources": [
         "animecorner"
-      ]
+      ],
+      "delta": 0
     }
   ]
 }
