@@ -6,7 +6,7 @@
   <sub>서브컬쳐(애니메이션·게임) 최신 동향을 Global / Japan 두 축으로 자동 정리하는 트렌드 리포트</sub>
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-07-18 09:26 UTC
+Last updated: 2026-07-18 09:38 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
@@ -24,11 +24,11 @@ Last updated: 2026-07-18 09:26 UTC
 <!--START_SECTION:global-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Zenless Zone Zero | 6 | - | gematsu, noisypixel, reddit_gachagaming, rpgsite, steam-4162040 |
+| 1 | Zenless Zone Zero | 5 | - | gematsu, reddit_gachagaming, rpgsite, steam-4162040 |
 | 2 | ONE PIECE | 4 | - | animecorner, ann |
-| 3 | Chainsaw Man | 2 | - | ann, reddit_anime |
-| 4 | Jujutsu Kaisen | 2 | - | ann, reddit_anime |
-| 5 | Blue Archive | 1 | - | noisypixel |
+| 3 | Bleach | 3 | NEW | animecorner, reddit_gachagaming |
+| 4 | The Frontier Lord Begins with Zero Subjects | 3 | NEW | animecorner, ann, reddit_anime |
+| 5 | Chainsaw Man | 2 | ▼2 | ann, reddit_anime |
 
 <!--END_SECTION:global-top5-->
 

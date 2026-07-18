@@ -1,14 +1,13 @@
 {
-  "generated_at": "2026-07-18T09:26:23.889253+00:00",
+  "generated_at": "2026-07-18T09:38:39.225556+00:00",
   "region": "global",
   "window_days": 30,
   "entries": [
     {
       "title": "Zenless Zone Zero",
-      "mentions": 6,
+      "mentions": 5,
       "sources": [
         "gematsu",
-        "noisypixel",
         "reddit_gachagaming",
         "rpgsite",
         "steam-4162040"
@@ -25,13 +24,32 @@
       "delta": 0
     },
     {
+      "title": "Bleach",
+      "mentions": 3,
+      "sources": [
+        "animecorner",
+        "reddit_gachagaming"
+      ],
+      "delta": null
+    },
+    {
+      "title": "The Frontier Lord Begins with Zero Subjects",
+      "mentions": 3,
+      "sources": [
+        "animecorner",
+        "ann",
+        "reddit_anime"
+      ],
+      "delta": null
+    },
+    {
       "title": "Chainsaw Man",
       "mentions": 2,
       "sources": [
         "ann",
         "reddit_anime"
       ],
-      "delta": 0
+      "delta": -2
     },
     {
       "title": "Jujutsu Kaisen",
@@ -40,15 +58,23 @@
         "ann",
         "reddit_anime"
       ],
-      "delta": 0
+      "delta": -2
     },
     {
-      "title": "Blue Archive",
+      "title": "That Time I Got Reincarnated as a Slime",
+      "mentions": 2,
+      "sources": [
+        "reddit_anime"
+      ],
+      "delta": 1
+    },
+    {
+      "title": "Chainsmoker Cat",
       "mentions": 1,
       "sources": [
-        "noisypixel"
+        "ann"
       ],
-      "delta": 0
+      "delta": null
     },
     {
       "title": "Demon Slayer: Kimetsu no Yaiba",
@@ -56,7 +82,15 @@
       "sources": [
         "ann"
       ],
-      "delta": 0
+      "delta": -3
+    },
+    {
+      "title": "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing Season 2",
+      "mentions": 1,
+      "sources": [
+        "reddit_anime"
+      ],
+      "delta": null
     },
     {
       "title": "Honkai: Star Rail",
@@ -64,15 +98,55 @@
       "sources": [
         "reddit_gachagaming"
       ],
-      "delta": 0
+      "delta": -4
     },
     {
-      "title": "That Time I Got Reincarnated as a Slime",
+      "title": "I Became a Legend After My 10 Year-Long Last Stand",
       "mentions": 1,
       "sources": [
         "reddit_anime"
       ],
-      "delta": 0
+      "delta": null
+    },
+    {
+      "title": "KAIJU GIRL CARAMELISE",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": null
+    },
+    {
+      "title": "Please Excuse My Younger Brothers",
+      "mentions": 1,
+      "sources": [
+        "reddit_anime"
+      ],
+      "delta": null
+    },
+    {
+      "title": "That Time I Got Reincarnated as a Slime Season 4",
+      "mentions": 1,
+      "sources": [
+        "reddit_anime"
+      ],
+      "delta": null
+    },
+    {
+      "title": "The Elusive Samurai Season 2",
+      "mentions": 1,
+      "sources": [
+        "reddit_anime"
+      ],
+      "delta": null
+    },
+    {
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": null
     },
     {
       "title": "Umamusume: Pretty Derby",
@@ -80,7 +154,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": 0
+      "delta": -9
     }
   ]
 }

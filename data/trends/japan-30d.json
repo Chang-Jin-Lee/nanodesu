@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-18T09:26:23.901760+00:00",
+  "generated_at": "2026-07-18T09:38:39.228273+00:00",
   "region": "japan",
   "window_days": 30,
   "entries": [
@@ -20,12 +20,20 @@
       "delta": 0
     },
     {
+      "title": "Bleach",
+      "mentions": 1,
+      "sources": [
+        "shonenjump"
+      ],
+      "delta": null
+    },
+    {
       "title": "Demon Slayer: Kimetsu no Yaiba",
       "mentions": 1,
       "sources": [
         "animeanime"
       ],
-      "delta": 0
+      "delta": -1
     },
     {
       "title": "GTO",
@@ -33,7 +41,7 @@
       "sources": [
         "shonenmagazine"
       ],
-      "delta": 0
+      "delta": -1
     },
     {
       "title": "Honkai: Star Rail",
@@ -41,7 +49,7 @@
       "sources": [
         "fourgamer"
       ],
-      "delta": 0
+      "delta": -1
     },
     {
       "title": "Jujutsu Kaisen",
@@ -49,7 +57,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": 0
+      "delta": -1
     }
   ]
 }

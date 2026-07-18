@@ -17,10 +17,11 @@
 |---|---|---|---|---|
 | 1 | ONE PIECE | 3 | - | shonenjump |
 | 2 | Zenless Zone Zero | 2 | - | fourgamer |
-| 3 | Demon Slayer: Kimetsu no Yaiba | 1 | - | animeanime |
-| 4 | GTO | 1 | - | shonenmagazine |
-| 5 | Honkai: Star Rail | 1 | - | fourgamer |
-| 6 | Jujutsu Kaisen | 1 | - | animeanime |
+| 3 | Bleach | 1 | NEW | shonenjump |
+| 4 | Demon Slayer: Kimetsu no Yaiba | 1 | ▼1 | animeanime |
+| 5 | GTO | 1 | ▼1 | shonenmagazine |
+| 6 | Honkai: Star Rail | 1 | ▼1 | fourgamer |
+| 7 | Jujutsu Kaisen | 1 | ▼1 | animeanime |
 
 ## 콜라보 & 이벤트 일정
 
@@ -29,19 +30,19 @@
 | 映画マンダロリアン オリジナルグッズ 7月26日まで予約販売中! |  | 2026-07-16 | 2026-07-26 | [link](https://collabo-cafe.com/events/collabo/mandalorian-inrock-goods-online-order-2026/) |
 | さくらももこ ゆめいろ商店 in 新宿高島屋 7月17日より開催! | 新宿高島屋 | 2026-07-17 | 2026-08-03 | [link](https://collabo-cafe.com/events/collabo/sakura-momoko-yumeiro-shoten-shinjuku-takashimaya2026/) |
 | ドズル社 ミニおりたたみコンテナ 7月第3週より登場! |  | 2026-07-17 | - | [link](https://collabo-cafe.com/events/collabo/dozle-mini-folding-container-capsule-toy2026/) |
-| CAPSULE FAN サンリオキャラクターズ2 7月第4週より順次発売! |  | 2026-07-17 | - | [link](https://collabo-cafe.com/events/collabo/sanrio-handy-fan-capsule-toy2026/) |
-| 忍たま乱太郎 ポップアップストア in キデイランド 7月18日より開催! | キデイランド | 2026-07-18 | 2026-08-31 | [link](https://collabo-cafe.com/events/collabo/nintama-pop-up-store-kiddyland-2026/) |
-| ジブリパーク展 in 大阪南港ATCギャラリー 7月18日より開催! | 大阪南港ATCギャラリー | 2026-07-18 | 2026-09-26 | [link](https://collabo-cafe.com/events/collabo/studioghibli-park-exhibition-osaka-2026/) |
 | トイ・ストーリー ストア in 新宿/川崎 7月21日より順次開催! | 新宿/川崎 | 2026-07-21 | 2026-08-31 | [link](https://collabo-cafe.com/events/collabo/toy-story-pop-up-store-shinjuku-kawasaki-2026/) |
-| 初音ミク ゲームモチーフデザインフィギュア 7月22日より登場! |  | 2026-07-22 | - | [link](https://collabo-cafe.com/events/collabo/hatsune-miku-prize-game-figure2026/) |
 | ハイキュー!! × アベイル 夏の新作アイテム 7月25日より順次発売! |  | 2026-07-25 | - | [link](https://collabo-cafe.com/events/collabo/haikyu-avail-summer-item-2026/) |
 | ハローキティ × スシロー全国 7月29日よりキャンペーン開催! |  | 2026-07-29 | - | [link](https://collabo-cafe.com/events/collabo/hello-kitty-sushiro-campaign-2026/) |
 | ゴシムレンジャー ポップアップストア in 名古屋 7月29日より開催! | 名古屋 | 2026-07-29 | 2026-08-11 | [link](https://collabo-cafe.com/events/collabo/choigosim-pop-up-store-nagoya2026/) |
+| WIND BREAKER “夏服”描き下ろしストア in 有楽町 7月31日開始! | 有楽町 | 2026-07-31 | 2026-08-09 | [link](https://collabo-cafe.com/events/collabo/wind-breaker-summer-style-pop-up-store-yurakucho-marui-2026/) |
+| 仮面ライダーストア 大阪ポップアップ in ルクアサウス 8月1日開始! | ルクアサウス | 2026-08-01 | 2026-08-30 | [link](https://collabo-cafe.com/events/collabo/kamen-rider-pop-up-store-lucua-osaka-2026/) |
 | 『オクトパストラベラー』×極楽湯・RAKU SPAコラボキャンペーンを8月6日(木)より開催! |  | 2026-08-06 | 2026-08-25 | [link](https://collabo-cafe.com/events/collabo/gkmarketing-9pkr3e3q/) |
+| 東京喰種 テイクアウトカフェ in 大阪日本橋 8月11日より開催! | 大阪日本橋 | 2026-08-11 | 2026-08-25 | [link](https://collabo-cafe.com/events/collabo/tokyo-ghoul-takeout-cafe-epic-tale-osaka-2026/) |
 | はぴだんぶい × 東京スカイツリータウン 8月17日より夏イベント! |  | 2026-08-17 | - | [link](https://collabo-cafe.com/events/collabo/hapidanbui-tokyo-skytree-summer-event-2026/) |
 | ぼのぼの shiMATCHAcafe in 洒落CAFEハラカド 8月28日より開催! | 洒落CAFEハラカド | 2026-08-28 | 2026-09-06 | [link](https://collabo-cafe.com/events/collabo/bonobono-shimatcha-cafe-sharecafe-harakado-2026/) |
-| 和山やま作品 4冊セット 小冊子&アクスタ付 特装版 12月11日発売! |  | 2026-12-11 | - | [link](https://collabo-cafe.com/events/collabo/fami-res-iko-special-edition-comics-release/) |
 | テイルズオブ 30周年カフェ in ufotable Cafe 7月28日より開催! | ufotable | 2027-07-28 | 2027-08-23 | [link](https://collabo-cafe.com/events/collabo/tales-of-series-30th-anniversary-cafe-ufotable-2026-pre-info/) |
+| 「とある」シリーズ 美琴や食蜂らの人気グッズ 9月待望の再販! |  | - | 2026-08-02 | [link](https://collabo-cafe.com/events/collabo/toaru-index-railgun-resale-azumaker-anime-store-goods2026/) |
+| 斉木楠雄のΨ難 特攻服がテーマの描き下ろしグッズ 10月一般発売! |  | - | 2026-08-03 | [link](https://collabo-cafe.com/events/collabo/saikikuso-japanese-biker-gang-uniform-medicos-e-anime-store-goods2026/) |
 | ウマ娘シングレ 熱いレースシーンを再現! 描き下ろしグッズが登場 |  | - | 2026-08-08 | [link](https://collabo-cafe.com/events/collabo/umamusume-cinderellagray-race-cypic-anime-store-goods2026/) |
 | リコリコ×YOIDOREコラボ 泥酔Tシャツ 発売! ミズキ愛飲酒を再現 |  | - | 2026-07-22 | [link](https://collabo-cafe.com/events/collabo/lycoris-recoil-drunk-t-shirt-akros-anime-store-goods2026/) |
 | ナガノキャラクターズ くま ラバーキーホルダー 7月中旬より登場! |  | - | - | [link](https://collabo-cafe.com/events/collabo/nagano-kuma-capsule-toy-rubber-keychain2026/) |

@@ -1,29 +1,101 @@
 titles:
-  - canonical: "ONE PIECE"
-    aliases: ["ワンピース", "One Piece"]
-  - canonical: "Demon Slayer: Kimetsu no Yaiba"
-    aliases: ["鬼滅の刃", "Kimetsu no Yaiba", "Demon Slayer"]
-  - canonical: "Jujutsu Kaisen"
-    aliases: ["呪術廻戦"]
-  - canonical: "That Time I Got Reincarnated as a Slime"
-    aliases: ["転生したらスライムだった件", "Tensei Shitara Slime"]
-  - canonical: "Umamusume: Pretty Derby"
-    aliases: ["ウマ娘", "Umamusume"]
-  - canonical: "Genshin Impact"
-    aliases: ["原神"]
-  - canonical: "Honkai: Star Rail"
-    aliases: ["崩壊：スターレイル", "Honkai Star Rail"]
-  - canonical: "Zenless Zone Zero"
-    aliases: ["絶区零", "ゼンレスゾーンゼロ"]
-  - canonical: "Wuthering Waves"
-    aliases: ["鳴潮"]
-  - canonical: "Blue Archive"
-    aliases: ["ブルーアーカイブ"]
-  - canonical: "Chainsaw Man"
-    aliases: ["チェンソーマン"]
-  - canonical: "Spy x Family"
-    aliases: ["SPY×FAMILY", "スパイファミリー"]
-  - canonical: "Haikyu!!"
-    aliases: ["ハイキュー"]
-  - canonical: "GTO"
-    aliases: ["グレート・ティーチャー・オニヅカ"]
+- canonical: ONE PIECE
+  aliases:
+  - ワンピース
+  - One Piece
+- canonical: 'Demon Slayer: Kimetsu no Yaiba'
+  aliases:
+  - 鬼滅の刃
+  - Kimetsu no Yaiba
+  - Demon Slayer
+- canonical: Jujutsu Kaisen
+  aliases:
+  - 呪術廻戦
+- canonical: That Time I Got Reincarnated as a Slime
+  aliases:
+  - 転生したらスライムだった件
+  - Tensei Shitara Slime
+- canonical: 'Umamusume: Pretty Derby'
+  aliases:
+  - ウマ娘
+  - Umamusume
+- canonical: Genshin Impact
+  aliases:
+  - 原神
+- canonical: 'Honkai: Star Rail'
+  aliases:
+  - 崩壊：スターレイル
+  - Honkai Star Rail
+- canonical: Zenless Zone Zero
+  aliases:
+  - 絶区零
+  - ゼンレスゾーンゼロ
+- canonical: Wuthering Waves
+  aliases:
+  - 鳴潮
+- canonical: Blue Archive
+  aliases:
+  - ブルーアーカイブ
+- canonical: Chainsaw Man
+  aliases:
+  - チェンソーマン
+- canonical: Spy x Family
+  aliases:
+  - SPY×FAMILY
+  - スパイファミリー
+- canonical: Haikyu!!
+  aliases:
+  - ハイキュー
+- canonical: GTO
+  aliases:
+  - グレート・ティーチャー・オニヅカ
+- canonical: That Time I Got Reincarnated as a Slime Season 4
+  aliases: []
+- canonical: 'HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage
+    Balancing Season 2'
+  aliases: []
+- canonical: I Became a Legend After My 10 Year-Long Last Stand
+  aliases: []
+- canonical: The Frontier Lord Begins with Zero Subjects
+  aliases: []
+- canonical: Chainsmoker Cat
+  aliases: []
+- canonical: Smoking Behind the Supermarket with You
+  aliases: []
+- canonical: The Exiled Heavy Knight Knows How to Game the System
+  aliases: []
+- canonical: Bleach
+  aliases: []
+- canonical: The Elusive Samurai Season 2
+  aliases: []
+- canonical: 'From Overshadowed to Overpowered: Second Reincarnation of a Talentless
+    Sage'
+  aliases: []
+- canonical: KAIJU GIRL CARAMELISE
+  aliases: []
+- canonical: 'Mushoku Tensei: Jobless Reincarnation Season 3'
+  aliases: []
+- canonical: Witch Hat Atelier
+  aliases: []
+- canonical: Saga of Tanya the Evil Season 2
+  aliases: []
+- canonical: KAMUI ---He's behind you
+  aliases: []
+- canonical: Black Clover
+  aliases: []
+- canonical: Daemons of the Shadow Realm
+  aliases: []
+- canonical: 'Naruto: Shippuden'
+  aliases: []
+- canonical: Hunter x Hunter (2011)
+  aliases: []
+- canonical: MARRIAGETOXIN
+  aliases: []
+- canonical: 'Wistoria: Wand and Sword Season 2'
+  aliases: []
+- canonical: Clevatess Season 2
+  aliases: []
+- canonical: 'Classroom of the Elite 4th Season: Second Year, First Semester'
+  aliases: []
+- canonical: Please Excuse My Younger Brothers
+  aliases: []

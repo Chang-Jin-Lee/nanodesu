@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-07-18T06:00:28.448835+00:00",
+  "generated_at": "2026-07-18T09:38:38.521525+00:00",
   "sources": {
     "ann": {
       "ok": true,
-      "count": 123
+      "count": 124
     },
     "myanimelist": {
       "ok": true,
@@ -14,13 +14,13 @@
       "count": 25
     },
     "reddit_manga": {
-      "ok": false,
-      "error": "failed to fetch https://www.reddit.com/r/manga/.rss after 3 attempts: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/manga/.rss",
-      "optional": false
-    },
-    "reddit_gachagaming": {
       "ok": true,
       "count": 25
+    },
+    "reddit_gachagaming": {
+      "ok": false,
+      "error": "failed to fetch https://www.reddit.com/r/gachagaming/.rss after 3 attempts: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/gachagaming/.rss",
+      "optional": true
     },
     "gematsu": {
       "ok": true,
@@ -36,7 +36,7 @@
     },
     "noisypixel": {
       "ok": true,
-      "count": 20
+      "count": 0
     },
     "rpgsite": {
       "ok": true,
