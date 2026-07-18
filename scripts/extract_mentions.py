@@ -40,7 +40,7 @@ def find_mentions(item_title, watchlist):
                     matches.append(canonical)
                     break
             else:
-                if name in item_title:
+                if name.lower() in lowered:
                     matches.append(canonical)
                     break
     return matches

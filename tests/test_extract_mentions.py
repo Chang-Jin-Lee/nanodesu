@@ -50,6 +50,12 @@ def test_find_mentions_japanese_only_alias_still_matches_via_substring():
     assert find_mentions("グレート・ティーチャー・オニヅカ最新情報", watchlist) == ["GTO"]
 
 
+def test_find_mentions_matches_mixed_script_alias_case_insensitively():
+    watchlist = [("Spy x Family", ["Spy x Family", "SPY×FAMILY", "スパイファミリー"])]
+    assert find_mentions("Spy×Family Season 3 announced", watchlist) == ["Spy x Family"]
+    assert find_mentions("spy×family season 3", watchlist) == ["Spy x Family"]
+
+
 def test_extract_mentions_from_items_builds_mention_records():
     items = [
         {"title": "ONE PIECE 連載29周年を祝う", "url": "https://x/1", "published": "2026-07-17", "source": "ann", "region": "global"},
