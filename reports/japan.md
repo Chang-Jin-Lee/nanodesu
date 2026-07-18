@@ -1,27 +1,37 @@
 # Japan Trend Report
 
-## News Buzz — Last 7 Days
+## Anime Buzz — Last 7 Days
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | ONE PIECE | 2 | - | shonenjump |
-| 2 | Zenless Zone Zero | 2 | - | fourgamer |
-| 3 | Demon Slayer: Kimetsu no Yaiba | 1 | - | animeanime |
-| 4 | GTO | 1 | - | shonenmagazine |
-| 5 | Honkai: Star Rail | 1 | - | fourgamer |
-| 6 | Jujutsu Kaisen | 1 | - | animeanime |
+| 1 | ONE PIECE | 2 | NEW | shonenjump |
+| 2 | Demon Slayer: Kimetsu no Yaiba | 1 | NEW | animeanime |
+| 3 | GTO | 1 | NEW | shonenmagazine |
+| 4 | Jujutsu Kaisen | 1 | NEW | animeanime |
 
-## News Buzz — Last 30 Days
+## Game Buzz — Last 7 Days
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | ONE PIECE | 3 | - | shonenjump |
-| 2 | Zenless Zone Zero | 2 | - | fourgamer |
-| 3 | Bleach | 1 | NEW | shonenjump |
-| 4 | Demon Slayer: Kimetsu no Yaiba | 1 | ▼1 | animeanime |
-| 5 | GTO | 1 | ▼1 | shonenmagazine |
-| 6 | Honkai: Star Rail | 1 | ▼1 | fourgamer |
-| 7 | Jujutsu Kaisen | 1 | ▼1 | animeanime |
+| 1 | Zenless Zone Zero | 2 | NEW | fourgamer |
+| 2 | Honkai: Star Rail | 1 | NEW | fourgamer |
+
+## Anime Buzz — Last 30 Days
+
+| # | Title | Mentions | Δ | Sources |
+|---|---|---|---|---|
+| 1 | ONE PIECE | 3 | NEW | shonenjump |
+| 2 | Bleach | 1 | NEW | shonenjump |
+| 3 | Demon Slayer: Kimetsu no Yaiba | 1 | NEW | animeanime |
+| 4 | GTO | 1 | NEW | shonenmagazine |
+| 5 | Jujutsu Kaisen | 1 | NEW | animeanime |
+
+## Game Buzz — Last 30 Days
+
+| # | Title | Mentions | Δ | Sources |
+|---|---|---|---|---|
+| 1 | Zenless Zone Zero | 2 | NEW | fourgamer |
+| 2 | Honkai: Star Rail | 1 | NEW | fourgamer |
 
 ## 콜라보 & 이벤트 일정
 

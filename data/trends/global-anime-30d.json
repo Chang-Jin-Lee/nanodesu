@@ -1,19 +1,9 @@
 {
-  "generated_at": "2026-07-18T09:38:39.224066+00:00",
+  "generated_at": "2026-07-18T15:01:35.789642+00:00",
   "region": "global",
-  "window_days": 7,
+  "category": "anime",
+  "window_days": 30,
   "entries": [
-    {
-      "title": "Zenless Zone Zero",
-      "mentions": 5,
-      "sources": [
-        "gematsu",
-        "reddit_gachagaming",
-        "rpgsite",
-        "steam-4162040"
-      ],
-      "delta": 0
-    },
     {
       "title": "ONE PIECE",
       "mentions": 4,
@@ -21,7 +11,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": 0
+      "delta": null
     },
     {
       "title": "Bleach",
@@ -49,7 +39,7 @@
         "ann",
         "reddit_anime"
       ],
-      "delta": -2
+      "delta": null
     },
     {
       "title": "Jujutsu Kaisen",
@@ -58,7 +48,7 @@
         "ann",
         "reddit_anime"
       ],
-      "delta": -2
+      "delta": null
     },
     {
       "title": "That Time I Got Reincarnated as a Slime",
@@ -66,7 +56,7 @@
       "sources": [
         "reddit_anime"
       ],
-      "delta": 1
+      "delta": null
     },
     {
       "title": "Chainsmoker Cat",
@@ -82,7 +72,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -3
+      "delta": null
     },
     {
       "title": "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing Season 2",
@@ -91,14 +81,6 @@
         "reddit_anime"
       ],
       "delta": null
-    },
-    {
-      "title": "Honkai: Star Rail",
-      "mentions": 1,
-      "sources": [
-        "reddit_gachagaming"
-      ],
-      "delta": -4
     },
     {
       "title": "I Became a Legend After My 10 Year-Long Last Stand",
@@ -147,14 +129,6 @@
         "ann"
       ],
       "delta": null
-    },
-    {
-      "title": "Umamusume: Pretty Derby",
-      "mentions": 1,
-      "sources": [
-        "animecorner"
-      ],
-      "delta": -9
     }
   ]
 }

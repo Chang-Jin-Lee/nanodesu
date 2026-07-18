@@ -1,6 +1,7 @@
 {
-  "generated_at": "2026-07-18T09:38:39.228273+00:00",
+  "generated_at": "2026-07-18T15:01:35.791644+00:00",
   "region": "japan",
+  "category": "anime",
   "window_days": 30,
   "entries": [
     {
@@ -9,15 +10,7 @@
       "sources": [
         "shonenjump"
       ],
-      "delta": 0
-    },
-    {
-      "title": "Zenless Zone Zero",
-      "mentions": 2,
-      "sources": [
-        "fourgamer"
-      ],
-      "delta": 0
+      "delta": null
     },
     {
       "title": "Bleach",
@@ -33,7 +26,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": -1
+      "delta": null
     },
     {
       "title": "GTO",
@@ -41,15 +34,7 @@
       "sources": [
         "shonenmagazine"
       ],
-      "delta": -1
-    },
-    {
-      "title": "Honkai: Star Rail",
-      "mentions": 1,
-      "sources": [
-        "fourgamer"
-      ],
-      "delta": -1
+      "delta": null
     },
     {
       "title": "Jujutsu Kaisen",
@@ -57,7 +42,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": -1
+      "delta": null
     }
   ]
 }
