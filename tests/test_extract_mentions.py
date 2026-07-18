@@ -93,6 +93,23 @@ def test_collect_items_for_date_reads_all_source_files_for_that_date(tmp_path):
     assert titles == {"A", "B"}
 
 
+def test_collect_items_for_date_skips_anilist_source(tmp_path):
+    raw_dir = tmp_path / "raw"
+    (raw_dir / "ann").mkdir(parents=True)
+    (raw_dir / "anilist").mkdir(parents=True)
+    (raw_dir / "ann" / "2026-07-18.json").write_text(
+        json.dumps([{"title": "A", "url": "u1", "published": "2026-07-18", "source": "ann", "region": "global"}]),
+        encoding="utf-8",
+    )
+    (raw_dir / "anilist" / "2026-07-18.json").write_text(
+        json.dumps([{"title": "ONE PIECE", "trending_score": 99, "popularity": 1000, "site_url": "https://anilist/1"}]),
+        encoding="utf-8",
+    )
+    items = collect_items_for_date("2026-07-18", raw_dir=raw_dir)
+    titles = {item["title"] for item in items}
+    assert titles == {"A"}
+
+
 def test_run_writes_mentions_file_for_the_date(tmp_path):
     raw_dir = tmp_path / "raw"
     (raw_dir / "ann").mkdir(parents=True)

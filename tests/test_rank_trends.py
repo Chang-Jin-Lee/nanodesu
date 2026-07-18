@@ -42,6 +42,36 @@ def test_rank_mentions_counts_and_sorts_descending_within_region():
     assert all(entry["title"] != "Umamusume: Pretty Derby" for entry in ranked)
 
 
+def test_rank_mentions_dedupes_same_item_url_across_runs():
+    mentions = [
+        {"watch_title": "ONE PIECE", "region": "global", "date": "2026-07-14", "source": "ann", "item_url": "https://ann/1"},
+        {"watch_title": "ONE PIECE", "region": "global", "date": "2026-07-16", "source": "ann", "item_url": "https://ann/1"},
+    ]
+    ranked = rank_mentions(mentions, region="global")
+    assert len(ranked) == 1
+    assert ranked[0]["mentions"] == 1
+
+
+def test_rank_mentions_counts_distinct_item_urls_separately():
+    mentions = [
+        {"watch_title": "ONE PIECE", "region": "global", "date": "2026-07-14", "source": "ann", "item_url": "https://ann/1"},
+        {"watch_title": "ONE PIECE", "region": "global", "date": "2026-07-16", "source": "ann", "item_url": "https://ann/2"},
+    ]
+    ranked = rank_mentions(mentions, region="global")
+    assert len(ranked) == 1
+    assert ranked[0]["mentions"] == 2
+
+
+def test_rank_mentions_does_not_collapse_missing_item_urls():
+    mentions = [
+        {"watch_title": "ONE PIECE", "region": "global", "date": "2026-07-14", "source": "ann", "item_url": ""},
+        {"watch_title": "ONE PIECE", "region": "global", "date": "2026-07-16", "source": "gematsu", "item_url": ""},
+    ]
+    ranked = rank_mentions(mentions, region="global")
+    assert len(ranked) == 1
+    assert ranked[0]["mentions"] == 2
+
+
 def test_build_trend_report_combines_window_and_rank(tmp_path):
     report = build_trend_report(SAMPLE_MENTIONS, region="global", window_days=7, reference_date=date(2026, 7, 18))
     assert report["region"] == "global"

@@ -6,7 +6,7 @@
   <sub>서브컬쳐(애니메이션·게임) 최신 동향을 Global / Japan 두 축으로 자동 정리하는 트렌드 리포트</sub>
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-07-18 06:00 UTC
+Last updated: 2026-07-18 06:19 UTC
 <!--END_SECTION:last-updated-->
 </div>
 

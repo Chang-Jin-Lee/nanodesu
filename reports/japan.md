@@ -15,7 +15,7 @@
 
 | # | Title | Mentions | Sources |
 |---|---|---|---|
-| 1 | ONE PIECE | 4 | shonenjump |
+| 1 | ONE PIECE | 3 | shonenjump |
 | 2 | Zenless Zone Zero | 2 | fourgamer |
 | 3 | Demon Slayer: Kimetsu no Yaiba | 1 | animeanime |
 | 4 | GTO | 1 | shonenmagazine |

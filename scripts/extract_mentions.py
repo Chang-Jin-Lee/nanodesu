@@ -70,6 +70,12 @@ def collect_items_for_date(date_str, raw_dir=DATA_RAW_DIR):
     for source_dir in sorted(raw_dir.iterdir()):
         if not source_dir.is_dir():
             continue
+        if source_dir.name == "anilist":
+            # AniList raw items have a different shape ({"title",
+            # "trending_score", "popularity", "site_url"}) with no region,
+            # published date, or url field, so they don't belong in the
+            # mention-scanning pipeline.
+            continue
         file_path = source_dir / f"{date_str}.json"
         if file_path.exists():
             with open(file_path, encoding="utf-8") as f:

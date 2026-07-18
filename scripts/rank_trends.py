@@ -28,14 +28,35 @@ def load_mentions_in_window(mentions, reference_date, window_days):
 
 
 def rank_mentions(mentions, region):
+    """Count mentions per watch_title within a single region.
+
+    Input is a list of mention records already filtered to one region+window
+    (by the caller/window step). Records are first filtered to `region`, then
+    deduplicated on (watch_title, item_url) so the same article captured
+    across multiple fetch runs (or from multiple raw sources) only counts
+    once per title. Records with a falsy item_url are never deduped against
+    each other (an empty URL isn't a reliable dedup key) and always count.
+    The `sources` set for each title still reflects every distinct source
+    that ever mentioned it, even across the deduplicated mention count.
+
+    Returns a list of {"title", "mentions", "sources"} dicts sorted by
+    mentions descending, title ascending.
+    """
     counts = defaultdict(int)
     sources = defaultdict(set)
+    seen_urls = set()
     for mention in mentions:
         if mention.get("region") != region:
             continue
         title = mention["watch_title"]
-        counts[title] += 1
         sources[title].add(mention["source"])
+        item_url = mention.get("item_url")
+        if item_url:
+            key = (title, item_url)
+            if key in seen_urls:
+                continue
+            seen_urls.add(key)
+        counts[title] += 1
 
     entries = [
         {"title": title, "mentions": count, "sources": sorted(sources[title])}
