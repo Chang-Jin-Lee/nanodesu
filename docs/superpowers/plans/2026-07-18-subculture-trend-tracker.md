@@ -2776,6 +2776,444 @@ Expected: `Update Trend Report` appears in the list with state `active`. (A manu
 
 ---
 
+## Addendum (post-launch): deferred spec features, added on request
+
+Tasks 1-15 shipped the full pipeline; the final whole-branch review found two
+spec features (design spec §6 and §9) that were silently trimmed during
+planning and never became plan tasks. The user asked for both to be added now.
+
+## Task 16: `scripts/sync_watchlist.py` — auto-refresh watchlist from AniList trending
+
+**Files:**
+- Create: `scripts/sync_watchlist.py`
+- Test: `tests/test_sync_watchlist.py`
+- Modify: `.github/workflows/update-report.yml` (add a pipeline step + include `config/watchlist.yaml` in the commit-guard `git add`)
+
+**Interfaces:**
+- Produces: `load_watchlist_data(path) -> dict` (`{"titles": [...]}`), `flatten_known_names(watchlist_data) -> set[str]` (lowercased canonical+aliases), `find_new_titles(anilist_entries, watchlist_data) -> list[str]`, `add_titles_to_watchlist(watchlist_data, new_titles) -> dict`, `load_latest_anilist_entries(raw_dir) -> list[dict]`, `run(anilist_raw_dir=ANILIST_RAW_DIR, watchlist_path=WATCHLIST_PATH) -> list[str]` (returns the titles actually added; empty list if nothing new)
+- Consumes: `data/raw/anilist/<date>.json` (AniList entries, `{"title", ...}` shape from Task 4), `config/watchlist.yaml` (Task 9's `{"titles": [{"canonical", "aliases"}]}` shape)
+
+- [ ] **Step 1: Write the failing tests**
+
+```python
+# tests/test_sync_watchlist.py
+import json
+import yaml
+
+from scripts.sync_watchlist import (
+    load_watchlist_data,
+    flatten_known_names,
+    find_new_titles,
+    add_titles_to_watchlist,
+    load_latest_anilist_entries,
+    run,
+)
+
+SAMPLE_WATCHLIST = {
+    "titles": [
+        {"canonical": "ONE PIECE", "aliases": ["ワンピース", "One Piece"]},
+        {"canonical": "Haikyu!!", "aliases": ["ハイキュー"]},
+    ]
+}
+
+
+def test_flatten_known_names_includes_canonical_and_aliases_lowercased():
+    known = flatten_known_names(SAMPLE_WATCHLIST)
+    assert "one piece" in known
+    assert "ワンピース" in known
+    assert "haikyu!!" in known
+    assert "ハイキュー" in known
+
+
+def test_find_new_titles_excludes_already_known_case_insensitive():
+    anilist_entries = [
+        {"title": "one piece"},
+        {"title": "Frieren: Beyond Journey's End"},
+    ]
+    new_titles = find_new_titles(anilist_entries, SAMPLE_WATCHLIST)
+    assert new_titles == ["Frieren: Beyond Journey's End"]
+
+
+def test_find_new_titles_dedupes_within_same_anilist_batch():
+    anilist_entries = [
+        {"title": "Frieren: Beyond Journey's End"},
+        {"title": "frieren: beyond journey's end"},
+    ]
+    new_titles = find_new_titles(anilist_entries, SAMPLE_WATCHLIST)
+    assert new_titles == ["Frieren: Beyond Journey's End"]
+
+
+def test_find_new_titles_skips_blank_titles():
+    anilist_entries = [{"title": ""}, {"title": "  "}]
+    assert find_new_titles(anilist_entries, SAMPLE_WATCHLIST) == []
+
+
+def test_add_titles_to_watchlist_appends_new_entries_with_empty_aliases():
+    updated = add_titles_to_watchlist(SAMPLE_WATCHLIST, ["New Show"])
+    assert updated["titles"][-1] == {"canonical": "New Show", "aliases": []}
+    assert len(updated["titles"]) == 3
+    assert updated["titles"][0] == SAMPLE_WATCHLIST["titles"][0]
+
+
+def test_load_latest_anilist_entries_reads_most_recent_file(tmp_path):
+    raw_dir = tmp_path / "anilist"
+    raw_dir.mkdir()
+    (raw_dir / "2026-07-16.json").write_text(json.dumps([{"title": "Old"}]), encoding="utf-8")
+    (raw_dir / "2026-07-18.json").write_text(json.dumps([{"title": "New"}]), encoding="utf-8")
+    entries = load_latest_anilist_entries(raw_dir=raw_dir)
+    assert entries == [{"title": "New"}]
+
+
+def test_load_latest_anilist_entries_returns_empty_when_no_files(tmp_path):
+    assert load_latest_anilist_entries(raw_dir=tmp_path / "missing") == []
+
+
+def test_run_writes_updated_watchlist_and_returns_new_titles(tmp_path):
+    raw_dir = tmp_path / "anilist"
+    raw_dir.mkdir()
+    (raw_dir / "2026-07-18.json").write_text(
+        json.dumps([{"title": "ONE PIECE"}, {"title": "Frieren: Beyond Journey's End"}]),
+        encoding="utf-8",
+    )
+    watchlist_path = tmp_path / "watchlist.yaml"
+    watchlist_path.write_text(yaml.safe_dump(SAMPLE_WATCHLIST, allow_unicode=True), encoding="utf-8")
+
+    added = run(anilist_raw_dir=raw_dir, watchlist_path=watchlist_path)
+
+    assert added == ["Frieren: Beyond Journey's End"]
+    updated = yaml.safe_load(watchlist_path.read_text(encoding="utf-8"))
+    canonicals = [e["canonical"] for e in updated["titles"]]
+    assert "Frieren: Beyond Journey's End" in canonicals
+    assert "ONE PIECE" in canonicals
+
+
+def test_run_does_not_rewrite_file_when_nothing_new(tmp_path):
+    raw_dir = tmp_path / "anilist"
+    raw_dir.mkdir()
+    (raw_dir / "2026-07-18.json").write_text(json.dumps([{"title": "ONE PIECE"}]), encoding="utf-8")
+    watchlist_path = tmp_path / "watchlist.yaml"
+    original_text = yaml.safe_dump(SAMPLE_WATCHLIST, allow_unicode=True)
+    watchlist_path.write_text(original_text, encoding="utf-8")
+    before_mtime = watchlist_path.stat().st_mtime_ns
+
+    added = run(anilist_raw_dir=raw_dir, watchlist_path=watchlist_path)
+
+    assert added == []
+    assert watchlist_path.stat().st_mtime_ns == before_mtime
+```
+
+- [ ] **Step 2: Run tests to verify they fail**
+
+Run: `.venv/Scripts/pytest tests/test_sync_watchlist.py -v`
+Expected: FAIL — `ModuleNotFoundError: No module named 'scripts.sync_watchlist'`
+
+- [ ] **Step 3: Implement `scripts/sync_watchlist.py`**
+
+```python
+# scripts/sync_watchlist.py
+import json
+from pathlib import Path
+
+import yaml
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+WATCHLIST_PATH = REPO_ROOT / "config" / "watchlist.yaml"
+ANILIST_RAW_DIR = REPO_ROOT / "data" / "raw" / "anilist"
+
+
+def load_watchlist_data(path=WATCHLIST_PATH):
+    with open(path, encoding="utf-8") as f:
+        return yaml.safe_load(f) or {"titles": []}
+
+
+def flatten_known_names(watchlist_data):
+    known = set()
+    for entry in watchlist_data.get("titles", []):
+        known.add(entry["canonical"].strip().lower())
+        for alias in entry.get("aliases", []):
+            known.add(alias.strip().lower())
+    return known
+
+
+def find_new_titles(anilist_entries, watchlist_data):
+    known = flatten_known_names(watchlist_data)
+    new_titles = []
+    seen_this_call = set()
+    for entry in anilist_entries:
+        title = entry.get("title", "").strip()
+        if not title:
+            continue
+        key = title.lower()
+        if key in known or key in seen_this_call:
+            continue
+        seen_this_call.add(key)
+        new_titles.append(title)
+    return new_titles
+
+
+def add_titles_to_watchlist(watchlist_data, new_titles):
+    titles = list(watchlist_data.get("titles", []))
+    for title in new_titles:
+        titles.append({"canonical": title, "aliases": []})
+    return {"titles": titles}
+
+
+def load_latest_anilist_entries(raw_dir=ANILIST_RAW_DIR):
+    if not raw_dir.exists():
+        return []
+    files = sorted(raw_dir.glob("*.json"))
+    if not files:
+        return []
+    with open(files[-1], encoding="utf-8") as f:
+        return json.load(f)
+
+
+def run(anilist_raw_dir=ANILIST_RAW_DIR, watchlist_path=WATCHLIST_PATH):
+    watchlist_data = load_watchlist_data(watchlist_path)
+    anilist_entries = load_latest_anilist_entries(anilist_raw_dir)
+    new_titles = find_new_titles(anilist_entries, watchlist_data)
+    if new_titles:
+        updated = add_titles_to_watchlist(watchlist_data, new_titles)
+        with open(watchlist_path, "w", encoding="utf-8") as f:
+            yaml.safe_dump(updated, f, allow_unicode=True, sort_keys=False)
+    return new_titles
+
+
+if __name__ == "__main__":
+    added = run()
+    if added:
+        print(f"Added {len(added)} new title(s) to watchlist: {added}")
+```
+
+- [ ] **Step 4: Run tests to verify they pass**
+
+Run: `.venv/Scripts/pytest tests/test_sync_watchlist.py -v`
+Expected: 9 passed
+
+- [ ] **Step 5: Wire into the GitHub Actions workflow**
+
+In `.github/workflows/update-report.yml`, add a new step between "Fetch sources" and "Extract mentions":
+
+```yaml
+      - name: Sync watchlist from AniList trending
+        run: python -m scripts.sync_watchlist
+```
+
+And change the commit step's `git add` line from:
+```yaml
+          git add data reports README.md
+```
+to:
+```yaml
+          git add data reports README.md config/watchlist.yaml
+```
+(so an automated watchlist update is committed alongside the report — `config/sources.yaml` and `config/conventions.yaml` stay manually-maintained and are deliberately not added here.)
+
+Validate: `.venv/Scripts/python -c "import yaml; yaml.safe_load(open('.github/workflows/update-report.yml', encoding='utf-8'))"` still parses cleanly.
+
+- [ ] **Step 6: Commit**
+
+```bash
+cd "D:/Github/nanodesu"
+git add scripts/sync_watchlist.py tests/test_sync_watchlist.py .github/workflows/update-report.yml
+git commit -m "feat: auto-refresh watchlist from AniList trending results"
+```
+
+---
+
+## Task 17: Trending Δ (rank-change) indicator
+
+**Files:**
+- Modify: `scripts/rank_trends.py`
+- Modify: `scripts/render_reports.py`
+- Modify: `tests/test_rank_trends.py`
+- Modify: `tests/test_render_reports.py`
+
+**Interfaces:**
+- Produces (new, in `rank_trends.py`): `load_previous_ranks(path) -> dict[str, int]` (title → 1-indexed rank from the trend file already on disk at that path, `{}` if the file doesn't exist yet), `attach_deltas(entries, previous_ranks) -> list[dict]` (adds a `"delta"` key to each entry: positive int if the title rose in rank since the previous render, negative if it fell, `0` if unchanged, `None` if the title wasn't present in the previous render)
+- Changes trend entry shape from `{"title", "mentions", "sources"}` to `{"title", "mentions", "sources", "delta"}` — this is a superset, so it does not break `render_reports.py`'s existing field access, only the rendering needs updating to show it.
+- Produces (new, in `render_reports.py`): `format_delta(delta) -> str` (`"NEW"` if `None`, `"▲{n}"` if positive, `"▼{n}"` if negative, `"-"` if zero)
+
+- [ ] **Step 1: Write the failing tests for `rank_trends.py`'s delta logic**
+
+Add to `tests/test_rank_trends.py`:
+
+```python
+from scripts.rank_trends import load_previous_ranks, attach_deltas
+
+
+def test_load_previous_ranks_reads_existing_trend_file(tmp_path):
+    path = tmp_path / "global-7d.json"
+    path.write_text(
+        json.dumps({"entries": [{"title": "A", "mentions": 5, "sources": []}, {"title": "B", "mentions": 3, "sources": []}]}),
+        encoding="utf-8",
+    )
+    assert load_previous_ranks(path) == {"A": 1, "B": 2}
+
+
+def test_load_previous_ranks_returns_empty_dict_when_file_absent(tmp_path):
+    assert load_previous_ranks(tmp_path / "missing.json") == {}
+
+
+def test_attach_deltas_marks_risen_fallen_unchanged_and_new():
+    entries = [{"title": "B", "mentions": 9, "sources": []}, {"title": "A", "mentions": 5, "sources": []}, {"title": "C", "mentions": 1, "sources": []}]
+    previous_ranks = {"A": 1, "B": 2}
+    result = attach_deltas(entries, previous_ranks)
+    assert result[0]["delta"] == 1
+    assert result[1]["delta"] == -1
+    assert result[2]["delta"] is None
+```
+
+Add `import json` at the top of `tests/test_rank_trends.py` if not already present (it already is, from Task 10).
+
+- [ ] **Step 2: Run tests to verify they fail**
+
+Run: `.venv/Scripts/pytest tests/test_rank_trends.py -v -k "previous_ranks or attach_deltas"`
+Expected: FAIL — `ImportError: cannot import name 'load_previous_ranks'`
+
+- [ ] **Step 3: Implement the delta logic in `scripts/rank_trends.py`**
+
+Add these two functions (near `build_trend_report`):
+
+```python
+def load_previous_ranks(path):
+    path = Path(path)
+    if not path.exists():
+        return {}
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    return {entry["title"]: idx + 1 for idx, entry in enumerate(data.get("entries", []))}
+
+
+def attach_deltas(entries, previous_ranks):
+    for idx, entry in enumerate(entries):
+        current_rank = idx + 1
+        previous_rank = previous_ranks.get(entry["title"])
+        entry["delta"] = (previous_rank - current_rank) if previous_rank is not None else None
+    return entries
+```
+
+Add `from pathlib import Path` to the imports if not already present (it already is, from Task 10).
+
+Then update `run()` so each output file's previous ranks are captured BEFORE that file is overwritten, and attached to the freshly-ranked entries:
+
+```python
+def run(reference_date=None, mentions_dir=DATA_MENTIONS_DIR, out_dir=DATA_TRENDS_DIR):
+    reference_date = reference_date or datetime.now(timezone.utc).date()
+    all_mentions = load_all_mentions(mentions_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for region in REGIONS:
+        for window_days in WINDOWS:
+            out_path = out_dir / f"{region}-{window_days}d.json"
+            previous_ranks = load_previous_ranks(out_path)
+            report = build_trend_report(all_mentions, region, window_days, reference_date)
+            report["entries"] = attach_deltas(report["entries"], previous_ranks)
+            with open(out_path, "w", encoding="utf-8") as f:
+                json.dump(report, f, ensure_ascii=False, indent=2)
+```
+
+- [ ] **Step 4: Run tests to verify they pass**
+
+Run: `.venv/Scripts/pytest tests/test_rank_trends.py -v`
+Expected: all tests pass (existing 6 + 3 new = 9)
+
+- [ ] **Step 5: Write the failing tests for `render_reports.py`'s delta rendering**
+
+Add to `tests/test_render_reports.py`:
+
+```python
+from scripts.render_reports import format_delta
+
+TREND_ENTRIES_WITH_DELTA = [
+    {"title": "ONE PIECE", "mentions": 5, "sources": ["ann", "gematsu"], "delta": 2},
+    {"title": "Haikyu!!", "mentions": 3, "sources": ["ann"], "delta": -1},
+    {"title": "Chainsaw Man", "mentions": 2, "sources": ["ann"], "delta": 0},
+    {"title": "New Show", "mentions": 1, "sources": ["ann"], "delta": None},
+]
+
+
+def test_format_delta_formats_all_four_cases():
+    assert format_delta(2) == "▲2"
+    assert format_delta(-1) == "▼1"
+    assert format_delta(0) == "-"
+    assert format_delta(None) == "NEW"
+
+
+def test_render_trend_table_includes_delta_column():
+    table = render_trend_table(TREND_ENTRIES_WITH_DELTA)
+    assert "| # | Title | Mentions | Δ | Sources |" in table
+    assert "| 1 | ONE PIECE | 5 | ▲2 | ann, gematsu |" in table
+    assert "| 2 | Haikyu!! | 3 | ▼1 | ann |" in table
+    assert "| 3 | Chainsaw Man | 2 | - | ann |" in table
+    assert "| 4 | New Show | 1 | NEW | ann |" in table
+```
+
+Note: this changes `render_trend_table`'s existing header/row format (adds a column), so the pre-existing tests `test_render_trend_table_produces_markdown_rows` and `test_render_trend_table_respects_limit` (from Task 12) must be updated to include `"delta"` in their `TREND_ENTRIES` fixture and to assert against the new column layout — update those two tests' `TREND_ENTRIES` fixture at the top of the file to add a `"delta"` key to each dict (e.g. `"delta": 2` and `"delta": None`), and update their row-string assertions to include the `Δ` column in the expected position, consistent with the format shown above.
+
+- [ ] **Step 6: Run tests to verify they fail**
+
+Run: `.venv/Scripts/pytest tests/test_render_reports.py -v`
+Expected: FAIL — `ImportError: cannot import name 'format_delta'` and/or assertion failures on the updated row-format tests
+
+- [ ] **Step 7: Implement delta rendering in `scripts/render_reports.py`**
+
+Add `format_delta` and update `render_trend_table`:
+
+```python
+def format_delta(delta):
+    if delta is None:
+        return "NEW"
+    if delta > 0:
+        return f"▲{delta}"
+    if delta < 0:
+        return f"▼{abs(delta)}"
+    return "-"
+
+
+def render_trend_table(entries, limit=None):
+    rows = entries if limit is None else entries[:limit]
+    if not rows:
+        return "_아직 집계된 데이터가 없습니다._\n"
+    lines = ["| # | Title | Mentions | Δ | Sources |", "|---|---|---|---|---|"]
+    for i, entry in enumerate(rows, start=1):
+        sources = ", ".join(entry["sources"])
+        delta_str = format_delta(entry.get("delta"))
+        lines.append(f"| {i} | {entry['title']} | {entry['mentions']} | {delta_str} | {sources} |")
+    return "\n".join(lines) + "\n"
+```
+
+- [ ] **Step 8: Run tests to verify they pass**
+
+Run: `.venv/Scripts/pytest tests/test_render_reports.py -v`
+Expected: all tests pass
+
+- [ ] **Step 9: Regenerate committed data and reports from the fixed pipeline**
+
+Since `data/trends/*.json` already exists from the live run, re-run the now-delta-aware stage so committed data matches the new shape (no network calls):
+
+```bash
+cd "D:/Github/nanodesu"
+.venv/Scripts/python -m scripts.rank_trends
+.venv/Scripts/python -m scripts.render_reports
+```
+
+Every entry should show `"delta": null` on this first delta-aware run (there is no earlier delta-aware snapshot to compare against — this is expected and correct, not a bug: `load_previous_ranks` reads the pre-delta file, which has no `"delta"` key but does have `"entries"` with titles/order, so ranks ARE captured correctly from it; only entries that are brand new to the ranking would show `None` for a different reason). Confirm `reports/global.md` and `reports/japan.md` render a `Δ` column, and README's top-5 sections do too.
+
+- [ ] **Step 10: Run the full test suite once**
+
+Run: `.venv/Scripts/pytest -v`
+Expected: all tests pass, no regressions
+
+- [ ] **Step 11: Commit**
+
+```bash
+cd "D:/Github/nanodesu"
+git add scripts/rank_trends.py scripts/render_reports.py tests/test_rank_trends.py tests/test_render_reports.py data reports README.md
+git commit -m "feat: add rank-change (Δ) indicator to trend tables"
+```
+
+---
+
 ## Self-Review Notes
 
 - **Spec coverage:** Every section of the design spec has a task — scaffolding (1), all Global sources (2–5, 8), all Japan sources (6–8), event calendar (6, 11), trending computation (9–10), automation (14), README/Alice (13), and a real end-to-end validation + repo creation (15). The three documented deviations (Walkerplus/コラボカフェ本舗 dropped, conventions as YAML not scrapers, Dengeki Online dropped) are called out explicitly above rather than silently shipped.
