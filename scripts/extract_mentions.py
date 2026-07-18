@@ -22,14 +22,15 @@ def load_watchlist(path=WATCHLIST_PATH):
     for entry in data.get("titles", []):
         canonical = entry["canonical"]
         names = [canonical] + entry.get("aliases", [])
-        entries.append((canonical, names))
+        category = entry.get("category", "anime")
+        entries.append((canonical, names, category))
     return entries
 
 
 def find_mentions(item_title, watchlist):
     matches = []
     lowered = item_title.lower()
-    for canonical, names in watchlist:
+    for canonical, names, _category in watchlist:
         for name in names:
             if not name:
                 continue
@@ -47,6 +48,7 @@ def find_mentions(item_title, watchlist):
 
 
 def extract_mentions_from_items(items, watchlist):
+    categories = {canonical: category for canonical, _names, category in watchlist}
     mentions = []
     for item in items:
         title = item.get("title", "")
@@ -54,6 +56,7 @@ def extract_mentions_from_items(items, watchlist):
             mentions.append(
                 {
                     "watch_title": canonical,
+                    "category": categories[canonical],
                     "region": item.get("region", ""),
                     "date": item.get("published", ""),
                     "source": item.get("source", ""),

@@ -10,19 +10,38 @@ from scripts.extract_mentions import (
 )
 
 SAMPLE_WATCHLIST = [
-    ("ONE PIECE", ["ONE PIECE", "ワンピース"]),
-    ("Haikyu!!", ["Haikyu!!", "ハイキュー"]),
+    ("ONE PIECE", ["ONE PIECE", "ワンピース"], "anime"),
+    ("Haikyu!!", ["Haikyu!!", "ハイキュー"], "anime"),
+    ("Genshin Impact", ["Genshin Impact", "原神"], "game"),
 ]
 
 
-def test_load_watchlist_reads_canonical_and_aliases(tmp_path):
+def test_load_watchlist_reads_canonical_aliases_and_category(tmp_path):
     path = tmp_path / "watchlist.yaml"
     path.write_text(
-        "titles:\n  - canonical: \"ONE PIECE\"\n    aliases: [\"ワンピース\"]\n",
+        "titles:\n"
+        "  - canonical: \"ONE PIECE\"\n"
+        "    category: anime\n"
+        "    aliases: [\"ワンピース\"]\n"
+        "  - canonical: \"Genshin Impact\"\n"
+        "    category: game\n"
+        "    aliases: []\n",
         encoding="utf-8",
     )
     watchlist = load_watchlist(path)
-    assert watchlist == [("ONE PIECE", ["ONE PIECE", "ワンピース"])]
+    assert watchlist == [
+        ("ONE PIECE", ["ONE PIECE", "ワンピース"], "anime"),
+        ("Genshin Impact", ["Genshin Impact"], "game"),
+    ]
+
+
+def test_load_watchlist_defaults_missing_category_to_anime(tmp_path):
+    path = tmp_path / "watchlist.yaml"
+    path.write_text(
+        "titles:\n  - canonical: \"ONE PIECE\"\n    aliases: []\n",
+        encoding="utf-8",
+    )
+    assert load_watchlist(path) == [("ONE PIECE", ["ONE PIECE"], "anime")]
 
 
 def test_find_mentions_matches_alias_and_canonical():
@@ -35,23 +54,23 @@ def test_find_mentions_returns_empty_when_no_match():
 
 
 def test_find_mentions_short_ascii_alias_does_not_match_inside_longer_word():
-    watchlist = [("GTO", ["GTO", "グレート・ティーチャー・オニヅカ"])]
+    watchlist = [("GTO", ["GTO", "グレート・ティーチャー・オニヅカ"], "anime")]
     assert find_mentions("MAGTOOL discount sale", watchlist) == []
 
 
 def test_find_mentions_short_ascii_alias_matches_as_standalone_word():
-    watchlist = [("GTO", ["GTO", "グレート・ティーチャー・オニヅカ"])]
+    watchlist = [("GTO", ["GTO", "グレート・ティーチャー・オニヅカ"], "anime")]
     assert find_mentions("GTO drama announced", watchlist) == ["GTO"]
     assert find_mentions("『GTO』ドラマ化記念", watchlist) == ["GTO"]
 
 
 def test_find_mentions_japanese_only_alias_still_matches_via_substring():
-    watchlist = [("GTO", ["GTO", "グレート・ティーチャー・オニヅカ"])]
+    watchlist = [("GTO", ["GTO", "グレート・ティーチャー・オニヅカ"], "anime")]
     assert find_mentions("グレート・ティーチャー・オニヅカ最新情報", watchlist) == ["GTO"]
 
 
 def test_find_mentions_matches_mixed_script_alias_case_insensitively():
-    watchlist = [("Spy x Family", ["Spy x Family", "SPY×FAMILY", "スパイファミリー"])]
+    watchlist = [("Spy x Family", ["Spy x Family", "SPY×FAMILY", "スパイファミリー"], "anime")]
     assert find_mentions("Spy×Family Season 3 announced", watchlist) == ["Spy x Family"]
     assert find_mentions("spy×family season 3", watchlist) == ["Spy x Family"]
 
@@ -59,17 +78,21 @@ def test_find_mentions_matches_mixed_script_alias_case_insensitively():
 def test_extract_mentions_from_items_builds_mention_records():
     items = [
         {"title": "ONE PIECE 連載29周年を祝う", "url": "https://x/1", "published": "2026-07-17", "source": "ann", "region": "global"},
-        {"title": "unrelated headline", "url": "https://x/2", "published": "2026-07-17", "source": "ann", "region": "global"},
+        {"title": "Genshin Impact 6.0 update", "url": "https://x/2", "published": "2026-07-17", "source": "gematsu", "region": "global"},
+        {"title": "unrelated headline", "url": "https://x/3", "published": "2026-07-17", "source": "ann", "region": "global"},
     ]
     mentions = extract_mentions_from_items(items, SAMPLE_WATCHLIST)
-    assert len(mentions) == 1
+    assert len(mentions) == 2
     assert mentions[0] == {
         "watch_title": "ONE PIECE",
+        "category": "anime",
         "region": "global",
         "date": "2026-07-17",
         "source": "ann",
         "item_url": "https://x/1",
     }
+    assert mentions[1]["watch_title"] == "Genshin Impact"
+    assert mentions[1]["category"] == "game"
 
 
 def test_collect_items_for_date_reads_all_source_files_for_that_date(tmp_path):
@@ -126,6 +149,7 @@ def test_run_writes_mentions_file_for_the_date(tmp_path):
     mentions = run("2026-07-18", watchlist_path=watchlist_path, raw_dir=raw_dir, mentions_dir=mentions_dir)
 
     assert len(mentions) == 1
+    assert mentions[0]["category"] == "anime"
     out_file = mentions_dir / "2026-07-18.json"
     assert out_file.exists()
     assert json.loads(out_file.read_text(encoding="utf-8")) == mentions
