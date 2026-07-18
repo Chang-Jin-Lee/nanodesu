@@ -79,7 +79,11 @@ fetch_all.py → extract_mentions.py → rank_trends.py → build_events.py → 
   scraping         watchlist.yaml      7d/30d windows     & sort events    README/reports
 ```
 
-Raw data is versioned per-day under `data/raw/`, aggregates under `data/trends/` and `data/events/`. See the [design doc](docs/superpowers/specs/2026-07-18-subculture-trend-tracker-design.md) for the full architecture.
+Raw data is versioned per-day under `data/raw/`, aggregates under `data/trends/` and `data/events/`. Each step is a standalone module under `scripts/` with a matching test file under `tests/`.
+
+## 🤝 Contributing
+
+Love anime, manga, or games? You're already qualified — adding a missing title or alias to the watchlist takes one YAML entry and directly improves the rankings. See [CONTRIBUTING.md](CONTRIBUTING.md) for all the ways to help, no code required.
 
 ## 🐰 About Alice
 
@@ -91,6 +95,6 @@ Meet **Alice**, this repository's mascot. She's always the first to check the ne
 
 ## 📄 License
 
-Code is released under the [MIT License](LICENSE). The Alice character artwork (`assets/`) is the author's original work and is **not** covered by the MIT license — please don't reuse it outside this repository.
+Code is released under the [MIT License](LICENSE). Alice is the author's original character created with VRoid Studio; her images (`assets/`) are **not** covered by the MIT license — please don't reuse them outside this repository.
 
 Report data is aggregated from public RSS feeds and APIs; each table links back to its sources.
