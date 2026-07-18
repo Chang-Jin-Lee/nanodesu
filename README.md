@@ -19,31 +19,25 @@ Last updated: 2026-07-18 09:38 UTC
 - 🌐 [Global 리포트 전체 보기](reports/global.md)
 - 🎌 [Japan 리포트 전체 보기](reports/japan.md)
 
-## 🌐 Global — News Buzz Top 5 (최근 7일)
+## 🌐 Global — Anime Buzz Top 5 (최근 7일)
 
-<!--START_SECTION:global-top5-->
-| # | Title | Mentions | Δ | Sources |
-|---|---|---|---|---|
-| 1 | Zenless Zone Zero | 5 | - | gematsu, reddit_gachagaming, rpgsite, steam-4162040 |
-| 2 | ONE PIECE | 4 | - | animecorner, ann |
-| 3 | Bleach | 3 | NEW | animecorner, reddit_gachagaming |
-| 4 | The Frontier Lord Begins with Zero Subjects | 3 | NEW | animecorner, ann, reddit_anime |
-| 5 | Chainsaw Man | 2 | ▼2 | ann, reddit_anime |
+<!--START_SECTION:global-anime-top5-->
+<!--END_SECTION:global-anime-top5-->
 
-<!--END_SECTION:global-top5-->
+## 🌐 Global — Game Buzz Top 5 (최근 7일)
 
-## 🎌 Japan — News Buzz Top 5 (최근 7일)
+<!--START_SECTION:global-game-top5-->
+<!--END_SECTION:global-game-top5-->
 
-<!--START_SECTION:japan-top5-->
-| # | Title | Mentions | Δ | Sources |
-|---|---|---|---|---|
-| 1 | ONE PIECE | 2 | - | shonenjump |
-| 2 | Zenless Zone Zero | 2 | - | fourgamer |
-| 3 | Demon Slayer: Kimetsu no Yaiba | 1 | - | animeanime |
-| 4 | GTO | 1 | - | shonenmagazine |
-| 5 | Honkai: Star Rail | 1 | - | fourgamer |
+## 🎌 Japan — Anime Buzz Top 5 (최근 7일)
 
-<!--END_SECTION:japan-top5-->
+<!--START_SECTION:japan-anime-top5-->
+<!--END_SECTION:japan-anime-top5-->
+
+## 🎌 Japan — Game Buzz Top 5 (최근 7일)
+
+<!--START_SECTION:japan-game-top5-->
+<!--END_SECTION:japan-game-top5-->
 
 전체 이벤트 캘린더(콜라보 카페·팝업·컨벤션 일정)는 [reports/japan.md](reports/japan.md)에서 확인할 수 있습니다.
 

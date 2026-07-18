@@ -29,6 +29,20 @@ def format_delta(delta):
     return "-"
 
 
+CATEGORIES = (("anime", "Anime"), ("game", "Game"))
+
+
+def render_buzz_sections(region):
+    content = ""
+    for window in (7, 30):
+        for category, label in CATEGORIES:
+            trend = load_json(
+                DATA_TRENDS_DIR / f"{region}-{category}-{window}d.json", default={"entries": []}
+            )
+            content += f"## {label} Buzz — Last {window} Days\n\n" + render_trend_table(trend["entries"]) + "\n"
+    return content
+
+
 def render_trend_table(entries, limit=None):
     rows = entries if limit is None else entries[:limit]
     if not rows:
@@ -88,14 +102,11 @@ def latest_anilist_entries():
 
 
 def render_global_report():
-    trend_7d = load_json(DATA_TRENDS_DIR / "global-7d.json", default={"entries": []})
-    trend_30d = load_json(DATA_TRENDS_DIR / "global-30d.json", default={"entries": []})
     anilist_entries = latest_anilist_entries()
 
     content = "# Global Trend Report\n\n"
     content += "## AniList Trending Anime\n\n" + render_anilist_table(anilist_entries) + "\n"
-    content += "## News Buzz — Last 7 Days\n\n" + render_trend_table(trend_7d["entries"]) + "\n"
-    content += "## News Buzz — Last 30 Days\n\n" + render_trend_table(trend_30d["entries"]) + "\n"
+    content += render_buzz_sections("global")
 
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     (REPORTS_DIR / "global.md").write_text(content, encoding="utf-8")
@@ -103,13 +114,10 @@ def render_global_report():
 
 
 def render_japan_report():
-    trend_7d = load_json(DATA_TRENDS_DIR / "japan-7d.json", default={"entries": []})
-    trend_30d = load_json(DATA_TRENDS_DIR / "japan-30d.json", default={"entries": []})
     events = load_json(DATA_EVENTS_PATH, default=[])
 
     content = "# Japan Trend Report\n\n"
-    content += "## News Buzz — Last 7 Days\n\n" + render_trend_table(trend_7d["entries"]) + "\n"
-    content += "## News Buzz — Last 30 Days\n\n" + render_trend_table(trend_30d["entries"]) + "\n"
+    content += render_buzz_sections("japan")
     content += "## 콜라보 & 이벤트 일정\n\n" + render_events_table(events) + "\n"
 
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
@@ -118,16 +126,13 @@ def render_japan_report():
 
 
 def update_readme():
-    trend_global_7d = load_json(DATA_TRENDS_DIR / "global-7d.json", default={"entries": []})
-    trend_japan_7d = load_json(DATA_TRENDS_DIR / "japan-7d.json", default={"entries": []})
-
     readme_text = README_PATH.read_text(encoding="utf-8") if README_PATH.exists() else ""
-    readme_text = replace_marker_section(
-        readme_text, "global-top5", render_trend_table(trend_global_7d["entries"], limit=5)
-    )
-    readme_text = replace_marker_section(
-        readme_text, "japan-top5", render_trend_table(trend_japan_7d["entries"], limit=5)
-    )
+    for region in ("global", "japan"):
+        for category, _label in CATEGORIES:
+            trend = load_json(DATA_TRENDS_DIR / f"{region}-{category}-7d.json", default={"entries": []})
+            readme_text = replace_marker_section(
+                readme_text, f"{region}-{category}-top5", render_trend_table(trend["entries"], limit=5)
+            )
     timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     readme_text = replace_marker_section(readme_text, "last-updated", f"Last updated: {timestamp}")
 

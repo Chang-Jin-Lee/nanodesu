@@ -19,6 +19,10 @@ TREND_ENTRIES = [
     {"title": "Haikyu!!", "mentions": 2, "sources": ["ann"], "delta": None},
 ]
 
+GAME_TREND_ENTRIES = [
+    {"title": "Genshin Impact", "mentions": 4, "sources": ["gematsu"], "delta": 1},
+]
+
 TREND_ENTRIES_WITH_DELTA = [
     {"title": "ONE PIECE", "mentions": 5, "sources": ["ann", "gematsu"], "delta": 2},
     {"title": "Haikyu!!", "mentions": 3, "sources": ["ann"], "delta": -1},
@@ -33,6 +37,16 @@ ANILIST_ENTRIES = [
 EVENT_ENTRIES = [
     {"title": "Cafe A", "venue": "Shibuya", "start_date": "2026-07-20", "end_date": "2026-08-01", "url": "https://x"},
 ]
+
+
+def _write_trend_files(trends_dir, region, anime_entries, game_entries):
+    for window in (7, 30):
+        (trends_dir / f"{region}-anime-{window}d.json").write_text(
+            json.dumps({"entries": anime_entries}), encoding="utf-8"
+        )
+        (trends_dir / f"{region}-game-{window}d.json").write_text(
+            json.dumps({"entries": game_entries}), encoding="utf-8"
+        )
 
 
 def test_render_trend_table_produces_markdown_rows():
@@ -101,11 +115,10 @@ def test_replace_marker_section_appends_when_markers_absent():
     assert "new content" in updated
 
 
-def test_render_global_report_writes_file_with_sections(tmp_path, monkeypatch):
+def test_render_global_report_writes_anime_and_game_sections(tmp_path, monkeypatch):
     trends_dir = tmp_path / "trends"
     trends_dir.mkdir()
-    (trends_dir / "global-7d.json").write_text(json.dumps({"entries": TREND_ENTRIES}), encoding="utf-8")
-    (trends_dir / "global-30d.json").write_text(json.dumps({"entries": []}), encoding="utf-8")
+    _write_trend_files(trends_dir, "global", TREND_ENTRIES, GAME_TREND_ENTRIES)
     raw_dir = tmp_path / "raw"
     (raw_dir / "anilist").mkdir(parents=True)
     (raw_dir / "anilist" / "2026-07-18.json").write_text(json.dumps(ANILIST_ENTRIES), encoding="utf-8")
@@ -116,16 +129,21 @@ def test_render_global_report_writes_file_with_sections(tmp_path, monkeypatch):
     monkeypatch.setattr(render_reports, "REPORTS_DIR", reports_dir)
 
     content = render_global_report()
+    assert "## Anime Buzz — Last 7 Days" in content
+    assert "## Game Buzz — Last 7 Days" in content
+    assert "## Anime Buzz — Last 30 Days" in content
+    assert "## Game Buzz — Last 30 Days" in content
+    assert content.index("Game Buzz — Last 7 Days") < content.index("Anime Buzz — Last 30 Days")
     assert "ONE PIECE" in content
+    assert "Genshin Impact" in content
     assert "Slime Season 4" in content
     assert (reports_dir / "global.md").exists()
 
 
-def test_render_japan_report_includes_events_section(tmp_path, monkeypatch):
+def test_render_japan_report_includes_categories_and_events(tmp_path, monkeypatch):
     trends_dir = tmp_path / "trends"
     trends_dir.mkdir()
-    (trends_dir / "japan-7d.json").write_text(json.dumps({"entries": []}), encoding="utf-8")
-    (trends_dir / "japan-30d.json").write_text(json.dumps({"entries": []}), encoding="utf-8")
+    _write_trend_files(trends_dir, "japan", [], GAME_TREND_ENTRIES)
     events_path = tmp_path / "events.json"
     events_path.write_text(json.dumps(EVENT_ENTRIES), encoding="utf-8")
     reports_dir = tmp_path / "reports"
@@ -135,20 +153,25 @@ def test_render_japan_report_includes_events_section(tmp_path, monkeypatch):
     monkeypatch.setattr(render_reports, "REPORTS_DIR", reports_dir)
 
     content = render_japan_report()
+    assert "## Anime Buzz — Last 7 Days" in content
+    assert "## Game Buzz — Last 7 Days" in content
+    assert "Genshin Impact" in content
     assert "Cafe A" in content
     assert (reports_dir / "japan.md").exists()
 
 
-def test_update_readme_replaces_markers_and_writes_timestamp(tmp_path, monkeypatch):
+def test_update_readme_replaces_four_category_markers(tmp_path, monkeypatch):
     trends_dir = tmp_path / "trends"
     trends_dir.mkdir()
-    (trends_dir / "global-7d.json").write_text(json.dumps({"entries": TREND_ENTRIES}), encoding="utf-8")
-    (trends_dir / "japan-7d.json").write_text(json.dumps({"entries": []}), encoding="utf-8")
+    _write_trend_files(trends_dir, "global", TREND_ENTRIES, GAME_TREND_ENTRIES)
+    _write_trend_files(trends_dir, "japan", [], [])
     readme_path = tmp_path / "README.md"
     readme_path.write_text(
         "# nanodesu\n"
-        "<!--START_SECTION:global-top5--><!--END_SECTION:global-top5-->\n"
-        "<!--START_SECTION:japan-top5--><!--END_SECTION:japan-top5-->\n"
+        "<!--START_SECTION:global-anime-top5--><!--END_SECTION:global-anime-top5-->\n"
+        "<!--START_SECTION:global-game-top5--><!--END_SECTION:global-game-top5-->\n"
+        "<!--START_SECTION:japan-anime-top5--><!--END_SECTION:japan-anime-top5-->\n"
+        "<!--START_SECTION:japan-game-top5--><!--END_SECTION:japan-game-top5-->\n"
         "<!--START_SECTION:last-updated--><!--END_SECTION:last-updated-->\n",
         encoding="utf-8",
     )
@@ -157,5 +180,8 @@ def test_update_readme_replaces_markers_and_writes_timestamp(tmp_path, monkeypat
     monkeypatch.setattr(render_reports, "README_PATH", readme_path)
 
     updated = update_readme()
-    assert "ONE PIECE" in updated
+    marker_body = updated.split("<!--START_SECTION:global-anime-top5-->")[1].split("<!--END_SECTION:global-anime-top5-->")[0]
+    assert "ONE PIECE" in marker_body
+    game_body = updated.split("<!--START_SECTION:global-game-top5-->")[1].split("<!--END_SECTION:global-game-top5-->")[0]
+    assert "Genshin Impact" in game_body
     assert "Last updated:" in updated
