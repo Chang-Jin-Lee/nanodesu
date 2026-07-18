@@ -50,9 +50,9 @@ def test_find_new_titles_skips_blank_titles():
     assert find_new_titles(anilist_entries, SAMPLE_WATCHLIST) == []
 
 
-def test_add_titles_to_watchlist_appends_new_entries_with_empty_aliases():
+def test_add_titles_to_watchlist_appends_new_entries_with_anime_category():
     updated = add_titles_to_watchlist(SAMPLE_WATCHLIST, ["New Show"])
-    assert updated["titles"][-1] == {"canonical": "New Show", "aliases": []}
+    assert updated["titles"][-1] == {"canonical": "New Show", "category": "anime", "aliases": []}
     assert len(updated["titles"]) == 3
     assert updated["titles"][0] == SAMPLE_WATCHLIST["titles"][0]
 
@@ -87,6 +87,8 @@ def test_run_writes_updated_watchlist_and_returns_new_titles(tmp_path):
     canonicals = [e["canonical"] for e in updated["titles"]]
     assert "Frieren: Beyond Journey's End" in canonicals
     assert "ONE PIECE" in canonicals
+    by_canonical = {e["canonical"]: e for e in updated["titles"]}
+    assert by_canonical["Frieren: Beyond Journey's End"]["category"] == "anime"
 
 
 def test_run_does_not_rewrite_file_when_nothing_new(tmp_path):

@@ -42,7 +42,7 @@ def find_new_titles(anilist_entries, watchlist_data):
 def add_titles_to_watchlist(watchlist_data, new_titles):
     titles = list(watchlist_data.get("titles", []))
     for title in new_titles:
-        titles.append({"canonical": title, "aliases": []})
+        titles.append({"canonical": title, "category": "anime", "aliases": []})
     return {"titles": titles}
 
 
