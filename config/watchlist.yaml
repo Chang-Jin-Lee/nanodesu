@@ -1,0 +1,29 @@
+titles:
+  - canonical: "ONE PIECE"
+    aliases: ["ワンピース", "One Piece"]
+  - canonical: "Demon Slayer: Kimetsu no Yaiba"
+    aliases: ["鬼滅の刃", "Kimetsu no Yaiba", "Demon Slayer"]
+  - canonical: "Jujutsu Kaisen"
+    aliases: ["呪術廻戦"]
+  - canonical: "That Time I Got Reincarnated as a Slime"
+    aliases: ["転生したらスライムだった件", "Tensei Shitara Slime"]
+  - canonical: "Umamusume: Pretty Derby"
+    aliases: ["ウマ娘", "Umamusume"]
+  - canonical: "Genshin Impact"
+    aliases: ["原神"]
+  - canonical: "Honkai: Star Rail"
+    aliases: ["崩壊：スターレイル", "Honkai Star Rail"]
+  - canonical: "Zenless Zone Zero"
+    aliases: ["絶区零", "ゼンレスゾーンゼロ"]
+  - canonical: "Wuthering Waves"
+    aliases: ["鳴潮"]
+  - canonical: "Blue Archive"
+    aliases: ["ブルーアーカイブ"]
+  - canonical: "Chainsaw Man"
+    aliases: ["チェンソーマン"]
+  - canonical: "Spy x Family"
+    aliases: ["SPY×FAMILY", "スパイファミリー"]
+  - canonical: "Haikyu!!"
+    aliases: ["ハイキュー"]
+  - canonical: "GTO"
+    aliases: ["グレート・ティーチャー・オニヅカ"]
