@@ -56,3 +56,11 @@ def test_fetch_url_raises_fetch_error_after_exhausting_retries(mock_get):
     with pytest.raises(FetchError):
         fetch_url("https://example.com/feed", max_retries=2, backoff_seconds=0)
     assert mock_get.call_count == 2
+
+
+@patch("scripts.fetch.common.requests.get")
+def test_fetch_url_ignores_caller_supplied_user_agent_override(mock_get):
+    mock_get.return_value = _mock_response("ok")
+    fetch_url("https://example.com/feed", headers={"User-Agent": "evil-bot/1.0"})
+    _, kwargs = mock_get.call_args
+    assert kwargs["headers"]["User-Agent"] == DEFAULT_USER_AGENT

@@ -13,9 +13,8 @@ class FetchError(Exception):
 
 
 def fetch_url(url, headers=None, timeout=15, max_retries=3, backoff_seconds=5):
-    merged_headers = {"User-Agent": DEFAULT_USER_AGENT}
-    if headers:
-        merged_headers.update(headers)
+    merged_headers = dict(headers) if headers else {}
+    merged_headers["User-Agent"] = DEFAULT_USER_AGENT
 
     last_error = None
     for attempt in range(1, max_retries + 1):
