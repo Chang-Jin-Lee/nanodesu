@@ -83,3 +83,84 @@ def filter_events(events, query=None, category=None, active_on=None, limit=20):
     ]
     matched.sort(key=_event_sort_key, reverse=True)
     return matched[:limit]
+
+
+import time
+from typing import Literal
+
+import requests
+from mcp.server.fastmcp import FastMCP
+
+CACHE_TTL_SECONDS = 600
+_CACHE = {}
+
+mcp = FastMCP("nanodesu")
+
+
+def _http_get_json(url):
+    response = requests.get(url, timeout=15)
+    response.raise_for_status()
+    return response.json()
+
+
+def fetch_json(url):
+    return cached_fetch(
+        key=url,
+        fetch_fn=lambda: _http_get_json(url),
+        cache=_CACHE,
+        ttl_seconds=CACHE_TTL_SECONDS,
+        now=time.monotonic(),
+    )
+
+
+def _get_trends_impl(region, category, window_days):
+    trend_report = fetch_json(trend_data_url(region, category, window_days))
+    return format_trends_result(trend_report)
+
+
+@mcp.tool()
+def get_trends(
+    region: Literal["global", "japan"],
+    category: Literal["anime", "game"],
+    window_days: Literal[7, 30],
+) -> dict:
+    """Get anime/game buzz rankings for a region, category, and time window.
+
+    Data is aggregated from RSS/API mentions over the trailing window and
+    refreshed every Mon/Wed/Fri.
+    """
+    return _get_trends_impl(region, category, window_days)
+
+
+def _search_events_impl(query, category, active_on, limit):
+    events = fetch_json(f"{RAW_BASE_URL}/{EVENTS_PATH}")
+    results = filter_events(
+        events,
+        query=query or None,
+        category=category or None,
+        active_on=active_on or None,
+        limit=limit,
+    )
+    return {"count": len(results), "events": results}
+
+
+@mcp.tool()
+def search_japan_events(
+    query: str = "",
+    category: str = "",
+    active_on: str = "",
+    limit: int = 20,
+) -> dict:
+    """Search Japan collab-cafe, pop-up-store, and convention events.
+
+    Args:
+        query: case-insensitive substring match on title/description.
+        category: exact match, e.g. "ポップアップストア", "コラボカフェ".
+        active_on: a YYYY-MM-DD date; only events running on that date are returned.
+        limit: max number of events to return (default 20).
+    """
+    return _search_events_impl(query, category, active_on, limit)
+
+
+if __name__ == "__main__":
+    mcp.run()

@@ -1,3 +1,4 @@
+import plugin.server.nanodesu_mcp as nanodesu_mcp
 from plugin.server.nanodesu_mcp import cached_fetch
 
 
@@ -159,3 +160,62 @@ def test_filter_events_respects_limit():
 def test_filter_events_applies_all_filters_together():
     result = filter_events(SAMPLE_EVENTS, category="ポップアップストア", active_on="2026-07-20")
     assert [e["title"] for e in result] == ["Sakura Momoko Store"]
+
+
+def test_get_trends_impl_calls_fetch_json_with_correct_url_and_formats_result(monkeypatch):
+    sample_report = {
+        "generated_at": "2026-07-19T00:00:00+00:00",
+        "region": "global",
+        "category": "anime",
+        "window_days": 7,
+        "entries": [{"title": "X", "mentions": 3, "sources": ["a"], "delta": None}],
+    }
+    captured_urls = []
+
+    def fake_fetch_json(url):
+        captured_urls.append(url)
+        return sample_report
+
+    monkeypatch.setattr(nanodesu_mcp, "fetch_json", fake_fetch_json)
+
+    result = nanodesu_mcp._get_trends_impl("global", "anime", 7)
+
+    assert captured_urls == [
+        "https://raw.githubusercontent.com/Chang-Jin-Lee/nanodesu/master/data/trends/global-anime-7d.json"
+    ]
+    assert result["entries"][0]["rank"] == 1
+    assert result["entries"][0]["title"] == "X"
+
+
+def test_search_events_impl_calls_fetch_json_with_events_url_and_filters(monkeypatch):
+    sample_events = [
+        {"title": "A", "description": "", "category": "ニュース", "start_date": "2026-07-16", "end_date": "2026-07-26"},
+        {"title": "B", "description": "", "category": "グッズ", "start_date": "2026-07-20", "end_date": None},
+    ]
+    captured_urls = []
+
+    def fake_fetch_json(url):
+        captured_urls.append(url)
+        return sample_events
+
+    monkeypatch.setattr(nanodesu_mcp, "fetch_json", fake_fetch_json)
+
+    result = nanodesu_mcp._search_events_impl("", "グッズ", "", 20)
+
+    assert captured_urls == [
+        "https://raw.githubusercontent.com/Chang-Jin-Lee/nanodesu/master/data/events/japan-events.json"
+    ]
+    assert result["count"] == 1
+    assert result["events"][0]["title"] == "B"
+
+
+def test_search_events_impl_defaults_to_all_events_when_no_filters_given(monkeypatch):
+    sample_events = [
+        {"title": "A", "description": "", "category": "ニュース", "start_date": "2026-07-16", "end_date": "2026-07-26"},
+    ]
+    monkeypatch.setattr(nanodesu_mcp, "fetch_json", lambda url: sample_events)
+
+    result = nanodesu_mcp._search_events_impl("", "", "", 20)
+
+    assert result["count"] == 1
+    assert result["events"][0]["title"] == "A"
