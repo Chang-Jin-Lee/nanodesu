@@ -20,3 +20,31 @@ def cached_fetch(key, fetch_fn, cache, ttl_seconds, now):
     value = fetch_fn()
     cache[key] = (now, value)
     return value
+
+
+RAW_BASE_URL = "https://raw.githubusercontent.com/Chang-Jin-Lee/nanodesu/master"
+
+
+def trend_data_url(region, category, window_days):
+    return f"{RAW_BASE_URL}/data/trends/{region}-{category}-{window_days}d.json"
+
+
+def format_trends_result(trend_report):
+    """Shape a raw data/trends/*.json document into the tool's return payload."""
+    entries = trend_report.get("entries", [])
+    return {
+        "region": trend_report["region"],
+        "category": trend_report["category"],
+        "window_days": trend_report["window_days"],
+        "generated_at": trend_report["generated_at"],
+        "entries": [
+            {
+                "rank": idx + 1,
+                "title": entry["title"],
+                "mentions": entry["mentions"],
+                "delta": entry.get("delta"),
+                "sources": entry.get("sources", []),
+            }
+            for idx, entry in enumerate(entries)
+        ],
+    }
