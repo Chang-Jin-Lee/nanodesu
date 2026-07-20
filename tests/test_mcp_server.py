@@ -87,3 +87,75 @@ def test_format_trends_result_handles_empty_entries():
     empty_report = {**SAMPLE_TREND_REPORT, "entries": []}
     result = format_trends_result(empty_report)
     assert result["entries"] == []
+
+
+from plugin.server.nanodesu_mcp import event_matches, filter_events
+
+SAMPLE_EVENTS = [
+    {
+        "title": "Mandalorian Pop-up",
+        "description": "Star Wars goods",
+        "category": "ニュース",
+        "start_date": "2026-07-16",
+        "end_date": "2026-07-26",
+    },
+    {
+        "title": "Sakura Momoko Store",
+        "description": "Sakura Momoko yumeiro shoten",
+        "category": "ポップアップストア",
+        "start_date": "2026-07-17",
+        "end_date": "2026-08-03",
+    },
+    {
+        "title": "Tamagotchi Kuji",
+        "description": "Ichiban kuji tamagotchi",
+        "category": "くじ / プライズ / ガチャ",
+        "start_date": "2026-07-25",
+        "end_date": None,
+    },
+]
+
+
+def test_event_matches_query_is_case_insensitive_substring_on_title_and_description():
+    assert event_matches(SAMPLE_EVENTS[0], query="star wars", category=None, active_on=None) is True
+    assert event_matches(SAMPLE_EVENTS[0], query="pokemon", category=None, active_on=None) is False
+
+
+def test_event_matches_category_exact_match():
+    assert event_matches(SAMPLE_EVENTS[1], query=None, category="ポップアップストア", active_on=None) is True
+    assert event_matches(SAMPLE_EVENTS[1], query=None, category="ニュース", active_on=None) is False
+
+
+def test_event_matches_active_on_within_range():
+    assert event_matches(SAMPLE_EVENTS[0], query=None, category=None, active_on="2026-07-20") is True
+    assert event_matches(SAMPLE_EVENTS[0], query=None, category=None, active_on="2026-08-01") is False
+
+
+def test_event_matches_active_on_treats_null_end_date_as_ongoing():
+    assert event_matches(SAMPLE_EVENTS[2], query=None, category=None, active_on="2026-12-31") is True
+    assert event_matches(SAMPLE_EVENTS[2], query=None, category=None, active_on="2026-07-01") is False
+
+
+def test_filter_events_sorts_newest_start_date_first():
+    result = filter_events(SAMPLE_EVENTS)
+    titles = [e["title"] for e in result]
+    assert titles == ["Tamagotchi Kuji", "Sakura Momoko Store", "Mandalorian Pop-up"]
+
+
+def test_filter_events_sorts_null_start_date_last():
+    events = SAMPLE_EVENTS + [
+        {"title": "No Date", "description": "", "category": None, "start_date": None, "end_date": None}
+    ]
+    result = filter_events(events)
+    assert result[-1]["title"] == "No Date"
+
+
+def test_filter_events_respects_limit():
+    result = filter_events(SAMPLE_EVENTS, limit=1)
+    assert len(result) == 1
+    assert result[0]["title"] == "Tamagotchi Kuji"
+
+
+def test_filter_events_applies_all_filters_together():
+    result = filter_events(SAMPLE_EVENTS, category="ポップアップストア", active_on="2026-07-20")
+    assert [e["title"] for e in result] == ["Sakura Momoko Store"]

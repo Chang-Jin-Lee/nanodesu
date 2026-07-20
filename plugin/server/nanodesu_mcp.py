@@ -48,3 +48,38 @@ def format_trends_result(trend_report):
             for idx, entry in enumerate(entries)
         ],
     }
+
+
+EVENTS_PATH = "data/events/japan-events.json"
+
+
+def event_matches(event, query=None, category=None, active_on=None):
+    if query:
+        haystack = f"{event.get('title', '')} {event.get('description', '')}".lower()
+        if query.lower() not in haystack:
+            return False
+    if category is not None and event.get("category") != category:
+        return False
+    if active_on is not None:
+        start = event.get("start_date")
+        end = event.get("end_date")
+        if start is None or active_on < start:
+            return False
+        if end is not None and active_on > end:
+            return False
+    return True
+
+
+def _event_sort_key(event):
+    start = event.get("start_date")
+    return (start is not None, start or "")
+
+
+def filter_events(events, query=None, category=None, active_on=None, limit=20):
+    matched = [
+        event
+        for event in events
+        if event_matches(event, query=query, category=category, active_on=active_on)
+    ]
+    matched.sort(key=_event_sort_key, reverse=True)
+    return matched[:limit]
