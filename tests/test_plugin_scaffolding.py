@@ -9,6 +9,7 @@ def test_marketplace_json_declares_the_nanodesu_plugin():
     path = REPO_ROOT / ".claude-plugin" / "marketplace.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     assert data["name"] == "nanodesu"
+    assert isinstance(data.get("description"), str) and data["description"]
     assert data["plugins"][0]["name"] == "nanodesu"
     assert data["plugins"][0]["source"] == "./plugin"
 

@@ -5,6 +5,12 @@ results reflect the latest Mon/Wed/Fri pipeline run regardless of when the
 plugin was installed.
 """
 
+import time
+from typing import Literal
+
+import requests
+from mcp.server.fastmcp import FastMCP
+
 
 def cached_fetch(key, fetch_fn, cache, ttl_seconds, now):
     """Return fetch_fn() cached in `cache` (a dict) under `key` for ttl_seconds.
@@ -84,12 +90,6 @@ def filter_events(events, query=None, category=None, active_on=None, limit=20):
     matched.sort(key=_event_sort_key, reverse=True)
     return matched[:limit]
 
-
-import time
-from typing import Literal
-
-import requests
-from mcp.server.fastmcp import FastMCP
 
 CACHE_TTL_SECONDS = 600
 _CACHE = {}
