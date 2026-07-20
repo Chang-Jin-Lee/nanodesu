@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "nanodesu": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--with", "mcp", "--with", "requests", "${CLAUDE_PLUGIN_ROOT}/server/nanodesu_mcp.py"]
+    }
+  }
+}

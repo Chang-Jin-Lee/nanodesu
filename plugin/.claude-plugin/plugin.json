@@ -1,0 +1,9 @@
+{
+  "name": "nanodesu",
+  "description": "Query nanodesu's live anime/game buzz rankings and Japan collab-event calendar from Claude.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Chang-Jin-Lee"
+  },
+  "homepage": "https://github.com/Chang-Jin-Lee/nanodesu"
+}

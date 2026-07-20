@@ -1,0 +1,13 @@
+{
+  "name": "nanodesu",
+  "owner": {
+    "name": "Chang-Jin-Lee"
+  },
+  "plugins": [
+    {
+      "name": "nanodesu",
+      "source": "./plugin",
+      "description": "Query nanodesu's live anime/game buzz rankings and Japan collab-event calendar from Claude."
+    }
+  ]
+}
