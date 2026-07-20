@@ -73,6 +73,21 @@ Last updated: 2026-07-19 05:32 UTC
 
 The full event calendar (collab cafes, pop-up stores, conventions) lives in [reports/japan.md](reports/japan.md).
 
+## 🔌 Use it in Claude
+
+nanodesu ships a Claude Code plugin so Claude can query these rankings and the event calendar directly — always pulling the latest published data, no local clone required.
+
+```
+/plugin marketplace add Chang-Jin-Lee/nanodesu
+/plugin install nanodesu@nanodesu
+```
+
+Once installed, just ask Claude things like:
+- "What's trending in anime globally this week?"
+- "Any pop-up stores running in Japan this weekend?"
+
+Requires [`uv`](https://docs.astral.sh/uv/) — dependencies install automatically on first use.
+
 ## 🛠️ How it works
 
 ```

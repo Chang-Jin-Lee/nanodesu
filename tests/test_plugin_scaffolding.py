@@ -33,3 +33,10 @@ def test_mcp_config_declares_stdio_server_using_plugin_root_variable():
 def test_plugin_server_package_is_importable():
     module = importlib.import_module("plugin.server")
     assert module is not None
+
+
+def test_readme_documents_plugin_install_commands():
+    path = REPO_ROOT / "README.md"
+    text = path.read_text(encoding="utf-8")
+    assert "/plugin marketplace add Chang-Jin-Lee/nanodesu" in text
+    assert "/plugin install nanodesu@nanodesu" in text
