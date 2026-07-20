@@ -1,5 +1,6 @@
 {
   "name": "nanodesu",
+  "description": "Plugins for the nanodesu anime/game trend tracker.",
   "owner": {
     "name": "Chang-Jin-Lee"
   },
