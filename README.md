@@ -9,7 +9,7 @@
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-11-20 20:58 UTC
+Last updated: 2026-11-24 00:38 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
@@ -27,11 +27,11 @@ Last updated: 2026-11-20 20:58 UTC
 <!--START_SECTION:global-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | A Certain Dark Item | 2 | - | ann, noisypixel |
-| 2 | Hello, I am a Witch and my Crush Wants me to Make a Love Potion! | 2 | ▲4 | ann, reddit_anime |
-| 3 | Nia Liston: The Merciless Maiden | 2 | ▲14 | ann |
-| 4 | Overgeared | 2 | ▲14 | ann |
-| 5 | PSYREN | 2 | ▲2 | ann, reddit_anime |
+| 1 | Chainsaw Man | 2 | NEW | ann |
+| 2 | Jujutsu Kaisen | 2 | NEW | ann |
+| 3 | Overgeared | 2 | ▲1 | ann |
+| 4 | A Certain Dark Item | 1 | ▼3 | noisypixel |
+| 5 | Black Clover | 1 | ▲2 | ann |
 
 <!--END_SECTION:global-anime-top5-->
 
@@ -40,9 +40,10 @@ Last updated: 2026-11-20 20:58 UTC
 <!--START_SECTION:global-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Zenless Zone Zero | 4 | NEW | gematsu, noisypixel, rpgsite, steam-4162040 |
-| 2 | Honkai: Star Rail | 2 | ▼1 | automatonwest, noisypixel |
-| 3 | Wuthering Waves | 1 | NEW | rpgsite |
+| 1 | Zenless Zone Zero | 3 | - | gematsu, noisypixel, rpgsite |
+| 2 | Honkai: Star Rail | 2 | - | automatonwest, noisypixel |
+| 3 | Umamusume: Pretty Derby | 1 | NEW | animecorner |
+| 4 | Wuthering Waves | 1 | ▼1 | rpgsite |
 
 <!--END_SECTION:global-game-top5-->
 
@@ -51,11 +52,11 @@ Last updated: 2026-11-20 20:58 UTC
 <!--START_SECTION:japan-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Demon Slayer: Kimetsu no Yaiba | 2 | - | animeanime |
-| 2 | Haikyu!! | 2 | - | animeanime |
-| 3 | ONE PIECE | 2 | ▲1 | animeanime |
-| 4 | Jujutsu Kaisen | 1 | NEW | animeanime |
-| 5 | Naruto | 1 | ▼2 | animeanime |
+| 1 | Haikyu!! | 3 | ▲1 | animeanime |
+| 2 | Jujutsu Kaisen | 3 | ▲2 | animeanime |
+| 3 | Demon Slayer: Kimetsu no Yaiba | 2 | ▼2 | animeanime |
+| 4 | Naruto | 2 | ▲1 | animeanime |
+| 5 | Chainsaw Man | 1 | NEW | animeanime |
 
 <!--END_SECTION:japan-anime-top5-->
 
@@ -64,10 +65,10 @@ Last updated: 2026-11-20 20:58 UTC
 <!--START_SECTION:japan-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Honkai: Star Rail | 3 | ▲1 | fourgamer, gamewatch |
-| 2 | Umamusume: Pretty Derby | 1 | ▼1 | fourgamer |
+| 1 | Honkai: Star Rail | 3 | - | fourgamer, gamewatch |
+| 2 | Umamusume: Pretty Derby | 1 | - | fourgamer |
 | 3 | Wuthering Waves | 1 | - | animeanime |
-| 4 | Zenless Zone Zero | 1 | NEW | fourgamer |
+| 4 | Zenless Zone Zero | 1 | - | fourgamer |
 
 <!--END_SECTION:japan-game-top5-->
 

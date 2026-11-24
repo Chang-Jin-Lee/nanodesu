@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T20:58:06.340098+00:00",
+  "generated_at": "2026-11-24T00:38:04.002490+00:00",
   "region": "global",
   "category": "anime",
   "window_days": 30,
@@ -12,32 +12,10 @@
         "noisypixel",
         "reddit_anime"
       ],
-      "delta": 1
+      "delta": 0
     },
     {
       "title": "Black Clover",
-      "mentions": 13,
-      "sources": [
-        "animecorner",
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 1
-    },
-    {
-      "title": "Bleach",
-      "mentions": 13,
-      "sources": [
-        "animecorner",
-        "ann",
-        "gematsu",
-        "noisypixel",
-        "reddit_anime"
-      ],
-      "delta": 2
-    },
-    {
-      "title": "Black Clover Season 2",
       "mentions": 12,
       "sources": [
         "animecorner",
@@ -47,38 +25,23 @@
       "delta": 0
     },
     {
-      "title": "The Apothecary Diaries",
-      "mentions": 11,
+      "title": "Black Clover Season 2",
+      "mentions": 12,
       "sources": [
         "animecorner",
         "ann",
         "reddit_anime"
       ],
-      "delta": -4
+      "delta": 1
     },
     {
-      "title": "Firefly Wedding",
+      "title": "Bleach",
       "mentions": 10,
       "sources": [
+        "animecorner",
         "ann",
-        "reddit_anime"
-      ],
-      "delta": 0
-    },
-    {
-      "title": "Reincarnated as a Sword Season 2",
-      "mentions": 10,
-      "sources": [
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 2
-    },
-    {
-      "title": "The World's Strongest Witch",
-      "mentions": 10,
-      "sources": [
-        "ann",
+        "gematsu",
+        "noisypixel",
         "reddit_anime"
       ],
       "delta": -1
@@ -90,26 +53,34 @@
         "ann",
         "reddit_anime"
       ],
+      "delta": 4
+    },
+    {
+      "title": "Reincarnated as a Sword Season 2",
+      "mentions": 9,
+      "sources": [
+        "ann",
+        "reddit_anime"
+      ],
+      "delta": 1
+    },
+    {
+      "title": "Firefly Wedding",
+      "mentions": 8,
+      "sources": [
+        "ann",
+        "reddit_anime"
+      ],
       "delta": -1
     },
     {
-      "title": "PSYREN",
+      "title": "The World's Strongest Witch",
       "mentions": 8,
       "sources": [
         "ann",
-        "myanimelist",
         "reddit_anime"
       ],
       "delta": 0
-    },
-    {
-      "title": "The Apothecary Diaries Season 3",
-      "mentions": 8,
-      "sources": [
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 2
     },
     {
       "title": "Devils' Crest",
@@ -118,10 +89,29 @@
         "ann",
         "reddit_anime"
       ],
-      "delta": 2
+      "delta": 3
     },
     {
-      "title": "Overgeared",
+      "title": "PSYREN",
+      "mentions": 7,
+      "sources": [
+        "ann",
+        "myanimelist",
+        "reddit_anime"
+      ],
+      "delta": 0
+    },
+    {
+      "title": "The Apothecary Diaries",
+      "mentions": 7,
+      "sources": [
+        "ann",
+        "reddit_anime"
+      ],
+      "delta": -6
+    },
+    {
+      "title": "The Apothecary Diaries Season 3",
       "mentions": 7,
       "sources": [
         "ann",
@@ -138,26 +128,7 @@
         "noisypixel",
         "rpgsite"
       ],
-      "delta": 2
-    },
-    {
-      "title": "Cyberpunk: Edgerunners",
-      "mentions": 6,
-      "sources": [
-        "animecorner",
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 2
-    },
-    {
-      "title": "FX Fighter Kurumi-chan",
-      "mentions": 6,
-      "sources": [
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 4
+      "delta": 1
     },
     {
       "title": "Nia Liston: The Merciless Maiden",
@@ -165,7 +136,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -2
+      "delta": 3
     },
     {
       "title": "ONE PIECE",
@@ -174,17 +145,52 @@
         "ann",
         "reddit_anime"
       ],
-      "delta": -7
+      "delta": 3
     },
     {
-      "title": "Cyberpunk: Edgerunners 2",
+      "title": "Overgeared",
+      "mentions": 6,
+      "sources": [
+        "ann"
+      ],
+      "delta": -3
+    },
+    {
+      "title": "The Ramparts of Ice Season 2",
+      "mentions": 6,
+      "sources": [
+        "ann",
+        "reddit_anime"
+      ],
+      "delta": 5
+    },
+    {
+      "title": "Blue Box Season 2",
+      "mentions": 5,
+      "sources": [
+        "animecorner",
+        "ann"
+      ],
+      "delta": 5
+    },
+    {
+      "title": "Cyberpunk: Edgerunners",
       "mentions": 5,
       "sources": [
         "animecorner",
         "ann",
         "reddit_anime"
       ],
-      "delta": 0
+      "delta": -4
+    },
+    {
+      "title": "FX Fighter Kurumi-chan",
+      "mentions": 5,
+      "sources": [
+        "ann",
+        "reddit_anime"
+      ],
+      "delta": -4
     },
     {
       "title": "Spy x Family",
@@ -195,34 +201,17 @@
         "myanimelist",
         "reddit_anime"
       ],
-      "delta": 2
+      "delta": -1
     },
     {
-      "title": "TOUGEN ANKI: Nikko Kegon Falls Arc",
-      "mentions": 5,
-      "sources": [
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 2
-    },
-    {
-      "title": "The Ramparts of Ice Season 2",
-      "mentions": 5,
-      "sources": [
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 3
-    },
-    {
-      "title": "Blue Box Season 2",
+      "title": "Cyberpunk: Edgerunners 2",
       "mentions": 4,
       "sources": [
         "animecorner",
-        "ann"
+        "ann",
+        "reddit_anime"
       ],
-      "delta": -5
+      "delta": -3
     },
     {
       "title": "Even the Student Council Has Its Holes!",
@@ -230,17 +219,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 3
-    },
-    {
-      "title": "I'm Dating a Dark Summoner",
-      "mentions": 4,
-      "sources": [
-        "animecorner",
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 3
+      "delta": 1
     },
     {
       "title": "Magic Knight Rayearth (2026)",
@@ -248,15 +227,16 @@
       "sources": [
         "reddit_anime"
       ],
-      "delta": -5
+      "delta": 2
     },
     {
-      "title": "Please Excuse My Younger Brothers",
+      "title": "The Detective Is Already Dead Season 2",
       "mentions": 4,
       "sources": [
+        "animecorner",
         "reddit_anime"
       ],
-      "delta": 2
+      "delta": 7
     },
     {
       "title": "A Returner's Magic Should be Special Season 2",
@@ -264,16 +244,33 @@
       "sources": [
         "reddit_anime"
       ],
+      "delta": 2
+    },
+    {
+      "title": "I'm Dating a Dark Summoner",
+      "mentions": 3,
+      "sources": [
+        "animecorner",
+        "ann"
+      ],
       "delta": -2
     },
     {
-      "title": "Naruto",
+      "title": "Jujutsu Kaisen",
       "mentions": 3,
       "sources": [
-        "ann",
-        "reddit_manga"
+        "animecorner",
+        "ann"
       ],
-      "delta": 3
+      "delta": 12
+    },
+    {
+      "title": "Please Excuse My Younger Brothers",
+      "mentions": 3,
+      "sources": [
+        "reddit_anime"
+      ],
+      "delta": -2
     },
     {
       "title": "Sasaki and Peeps Season 2",
@@ -289,15 +286,15 @@
       "sources": [
         "reddit_anime"
       ],
-      "delta": 2
+      "delta": 0
     },
     {
-      "title": "The Detective Is Already Dead Season 2",
+      "title": "TOUGEN ANKI: Nikko Kegon Falls Arc",
       "mentions": 3,
       "sources": [
         "reddit_anime"
       ],
-      "delta": -8
+      "delta": -11
     },
     {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -305,33 +302,15 @@
       "sources": [
         "reddit_anime"
       ],
-      "delta": -2
-    },
-    {
-      "title": "Though I Am an Inept Villainess",
-      "mentions": 3,
-      "sources": [
-        "animecorner",
-        "ann",
-        "reddit_anime"
-      ],
       "delta": 0
     },
     {
-      "title": "Tokyo Revengers: Santen Sensou-hen",
-      "mentions": 3,
+      "title": "Chainsaw Man",
+      "mentions": 2,
       "sources": [
-        "reddit_anime"
+        "ann"
       ],
-      "delta": 0
-    },
-    {
-      "title": "Tokyo Revengers: War of the Three Titans Arc",
-      "mentions": 3,
-      "sources": [
-        "reddit_anime"
-      ],
-      "delta": 0
+      "delta": null
     },
     {
       "title": "Demon Slayer: Kimetsu no Yaiba",
@@ -339,7 +318,7 @@
       "sources": [
         "reddit_anime"
       ],
-      "delta": 1
+      "delta": 2
     },
     {
       "title": "Dragon Ball Super: Beerus",
@@ -347,34 +326,31 @@
       "sources": [
         "ann"
       ],
-      "delta": 1
-    },
-    {
-      "title": "Full Clearing Another World under a Goddess with Zero Believers",
-      "mentions": 2,
-      "sources": [
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 1
-    },
-    {
-      "title": "Jujutsu Kaisen",
-      "mentions": 2,
-      "sources": [
-        "animecorner",
-        "reddit_anime"
-      ],
       "delta": 2
     },
     {
-      "title": "THE GHOST IN THE SHELL",
+      "title": "Naruto",
       "mentions": 2,
       "sources": [
-        "ann",
+        "ann"
+      ],
+      "delta": -8
+    },
+    {
+      "title": "Tokyo Revengers: Santen Sensou-hen",
+      "mentions": 2,
+      "sources": [
         "reddit_anime"
       ],
-      "delta": 2
+      "delta": -3
+    },
+    {
+      "title": "Tokyo Revengers: War of the Three Titans Arc",
+      "mentions": 2,
+      "sources": [
+        "reddit_anime"
+      ],
+      "delta": -3
     },
     {
       "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
@@ -390,7 +366,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -6
+      "delta": 2
     },
     {
       "title": "Chainsmoker Cat",
@@ -398,7 +374,7 @@
       "sources": [
         "reddit_anime"
       ],
-      "delta": 1
+      "delta": 2
     },
     {
       "title": "Draw This, Then Die!",
@@ -406,7 +382,15 @@
       "sources": [
         "ann"
       ],
-      "delta": 1
+      "delta": 2
+    },
+    {
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "mentions": 1,
+      "sources": [
+        "reddit_anime"
+      ],
+      "delta": -5
     },
     {
       "title": "Haikyu!!",
@@ -414,7 +398,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": -5
+      "delta": 1
     },
     {
       "title": "Love Unseen Beneath the Clear Night Sky",
@@ -422,7 +406,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 0
+      "delta": 1
     },
     {
       "title": "The Exiled Heavy Knight Knows How to Game the System",
@@ -430,7 +414,7 @@
       "sources": [
         "reddit_anime"
       ],
-      "delta": 0
+      "delta": 1
     },
     {
       "title": "The Forsaken Saintess and Her Foodie Roadtrip in Another World",
@@ -438,7 +422,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 0
+      "delta": 1
     },
     {
       "title": "The Guy She Was Interested In Wasn't a Guy At All",
@@ -446,7 +430,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 0
+      "delta": 1
     }
   ]
 }

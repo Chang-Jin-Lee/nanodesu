@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T20:58:06.363872+00:00",
+  "generated_at": "2026-11-24T00:38:04.024866+00:00",
   "region": "global",
   "category": "game",
   "window_days": 30,
@@ -38,26 +38,16 @@
         "rpgsite",
         "steam-4162040"
       ],
-      "delta": 3
-    },
-    {
-      "title": "Genshin Impact",
-      "mentions": 3,
-      "sources": [
-        "animecorner",
-        "gematsu",
-        "rpgsite"
-      ],
-      "delta": -1
+      "delta": 0
     },
     {
       "title": "Umamusume: Pretty Derby",
-      "mentions": 3,
+      "mentions": 4,
       "sources": [
         "animecorner",
         "automatonwest"
       ],
-      "delta": -1
+      "delta": 1
     },
     {
       "title": "Blue Archive",
@@ -66,7 +56,7 @@
         "automatonwest",
         "noisypixel"
       ],
-      "delta": -1
+      "delta": 1
     }
   ]
 }

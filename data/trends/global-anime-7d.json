@@ -1,34 +1,24 @@
 {
-  "generated_at": "2026-11-20T20:58:06.328678+00:00",
+  "generated_at": "2026-11-24T00:38:03.991042+00:00",
   "region": "global",
   "category": "anime",
   "window_days": 7,
   "entries": [
     {
-      "title": "A Certain Dark Item",
-      "mentions": 2,
-      "sources": [
-        "ann",
-        "noisypixel"
-      ],
-      "delta": 0
-    },
-    {
-      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "mentions": 2,
-      "sources": [
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 4
-    },
-    {
-      "title": "Nia Liston: The Merciless Maiden",
+      "title": "Chainsaw Man",
       "mentions": 2,
       "sources": [
         "ann"
       ],
-      "delta": 14
+      "delta": null
+    },
+    {
+      "title": "Jujutsu Kaisen",
+      "mentions": 2,
+      "sources": [
+        "ann"
+      ],
+      "delta": null
     },
     {
       "title": "Overgeared",
@@ -36,24 +26,15 @@
       "sources": [
         "ann"
       ],
-      "delta": 14
+      "delta": 1
     },
     {
-      "title": "PSYREN",
-      "mentions": 2,
-      "sources": [
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 2
-    },
-    {
-      "title": "Attack on Titan",
+      "title": "A Certain Dark Item",
       "mentions": 1,
       "sources": [
-        "ann"
+        "noisypixel"
       ],
-      "delta": -4
+      "delta": -3
     },
     {
       "title": "Black Clover",
@@ -61,7 +42,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 4
+      "delta": 2
     },
     {
       "title": "Black Clover Season 2",
@@ -69,7 +50,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 4
+      "delta": 2
     },
     {
       "title": "Bleach",
@@ -77,7 +58,7 @@
       "sources": [
         "noisypixel"
       ],
-      "delta": null
+      "delta": 2
     },
     {
       "title": "Blue Box Season 2",
@@ -85,23 +66,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -6
-    },
-    {
-      "title": "Cyberpunk: Edgerunners",
-      "mentions": 1,
-      "sources": [
-        "reddit_anime"
-      ],
       "delta": 2
-    },
-    {
-      "title": "Devils' Crest",
-      "mentions": 1,
-      "sources": [
-        "ann"
-      ],
-      "delta": -9
     },
     {
       "title": "Even the Student Council Has Its Holes!",
@@ -109,7 +74,7 @@
       "sources": [
         "ann"
       ],
-      "delta": null
+      "delta": 4
     },
     {
       "title": "FX Fighter Kurumi-chan",
@@ -117,7 +82,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 1
+      "delta": 4
     },
     {
       "title": "Firefly Wedding",
@@ -125,7 +90,23 @@
       "sources": [
         "ann"
       ],
-      "delta": -10
+      "delta": 4
+    },
+    {
+      "title": "Nia Liston: The Merciless Maiden",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": -9
+    },
+    {
+      "title": "PSYREN",
+      "mentions": 1,
+      "sources": [
+        "myanimelist"
+      ],
+      "delta": -8
     },
     {
       "title": "Reincarnated as a Sword Season 2",
@@ -133,15 +114,39 @@
       "sources": [
         "ann"
       ],
-      "delta": 4
+      "delta": 2
     },
     {
-      "title": "So What's Wrong with Getting Reborn as a Goblin?",
+      "title": "The Apothecary Diaries",
       "mentions": 1,
       "sources": [
-        "reddit_anime"
+        "ann"
       ],
-      "delta": 4
+      "delta": null
+    },
+    {
+      "title": "The Apothecary Diaries Season 3",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": null
+    },
+    {
+      "title": "The Detective Is Already Dead Season 2",
+      "mentions": 1,
+      "sources": [
+        "animecorner"
+      ],
+      "delta": null
+    },
+    {
+      "title": "The Ramparts of Ice Season 2",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": null
     },
     {
       "title": "The World's Strongest Witch",
@@ -149,7 +154,7 @@
       "sources": [
         "ann"
       ],
-      "delta": null
+      "delta": -1
     }
   ]
 }
