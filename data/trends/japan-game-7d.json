@@ -1,15 +1,14 @@
 {
-  "generated_at": "2026-11-24T00:38:04.057583+00:00",
+  "generated_at": "2026-11-25T22:11:06.941253+00:00",
   "region": "japan",
   "category": "game",
   "window_days": 7,
   "entries": [
     {
       "title": "Honkai: Star Rail",
-      "mentions": 3,
+      "mentions": 2,
       "sources": [
-        "fourgamer",
-        "gamewatch"
+        "fourgamer"
       ],
       "delta": 0
     },
@@ -25,7 +24,7 @@
       "title": "Wuthering Waves",
       "mentions": 1,
       "sources": [
-        "animeanime"
+        "fourgamer"
       ],
       "delta": 0
     },

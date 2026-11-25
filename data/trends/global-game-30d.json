@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T00:38:04.024866+00:00",
+  "generated_at": "2026-11-25T22:11:06.909968+00:00",
   "region": "global",
   "category": "game",
   "window_days": 30,
@@ -47,16 +47,15 @@
         "animecorner",
         "automatonwest"
       ],
-      "delta": 1
+      "delta": 0
     },
     {
       "title": "Blue Archive",
-      "mentions": 2,
+      "mentions": 1,
       "sources": [
-        "automatonwest",
         "noisypixel"
       ],
-      "delta": 1
+      "delta": 0
     }
   ]
 }

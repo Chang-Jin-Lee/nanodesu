@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T00:38:04.013773+00:00",
+  "generated_at": "2026-11-25T22:11:06.899635+00:00",
   "region": "global",
   "category": "game",
   "window_days": 7,
@@ -16,9 +16,8 @@
     },
     {
       "title": "Honkai: Star Rail",
-      "mentions": 2,
+      "mentions": 1,
       "sources": [
-        "automatonwest",
         "noisypixel"
       ],
       "delta": 0
@@ -29,7 +28,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": null
+      "delta": 0
     },
     {
       "title": "Wuthering Waves",
@@ -37,7 +36,7 @@
       "sources": [
         "rpgsite"
       ],
-      "delta": -1
+      "delta": 0
     }
   ]
 }
