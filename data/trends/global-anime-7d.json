@@ -1,17 +1,27 @@
 {
-  "generated_at": "2026-11-25T22:11:06.877612+00:00",
+  "generated_at": "2026-11-27T21:50:59.480029+00:00",
   "region": "global",
   "category": "anime",
   "window_days": 7,
   "entries": [
     {
+      "title": "Fool Night",
+      "mentions": 4,
+      "sources": [
+        "animecorner",
+        "ann",
+        "myanimelist"
+      ],
+      "delta": null
+    },
+    {
       "title": "A Certain Dark Item",
-      "mentions": 2,
+      "mentions": 3,
       "sources": [
         "ann",
         "noisypixel"
       ],
-      "delta": 3
+      "delta": -1
     },
     {
       "title": "Attack on Titan",
@@ -20,7 +30,25 @@
         "automatonwest",
         "rpgsite"
       ],
-      "delta": null
+      "delta": -1
+    },
+    {
+      "title": "Black Clover",
+      "mentions": 2,
+      "sources": [
+        "animecorner",
+        "ann"
+      ],
+      "delta": 3
+    },
+    {
+      "title": "Black Clover Season 2",
+      "mentions": 2,
+      "sources": [
+        "animecorner",
+        "ann"
+      ],
+      "delta": 3
     },
     {
       "title": "Chainsaw Man",
@@ -28,7 +56,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -2
+      "delta": -3
     },
     {
       "title": "Jujutsu Kaisen",
@@ -36,15 +64,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -2
-    },
-    {
-      "title": "Overgeared",
-      "mentions": 2,
-      "sources": [
-        "ann"
-      ],
-      "delta": -2
+      "delta": -3
     },
     {
       "title": "PSYREN",
@@ -52,30 +72,6 @@
       "sources": [
         "ann",
         "myanimelist"
-      ],
-      "delta": 7
-    },
-    {
-      "title": "Black Clover",
-      "mentions": 1,
-      "sources": [
-        "ann"
-      ],
-      "delta": -2
-    },
-    {
-      "title": "Black Clover Season 2",
-      "mentions": 1,
-      "sources": [
-        "ann"
-      ],
-      "delta": -2
-    },
-    {
-      "title": "Bleach",
-      "mentions": 1,
-      "sources": [
-        "noisypixel"
       ],
       "delta": -2
     },
@@ -85,7 +81,15 @@
       "sources": [
         "ann"
       ],
-      "delta": -2
+      "delta": 1
+    },
+    {
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "mentions": 1,
+      "sources": [
+        "automatonwest"
+      ],
+      "delta": null
     },
     {
       "title": "Devils' Crest",
@@ -93,15 +97,15 @@
       "sources": [
         "ann"
       ],
-      "delta": null
+      "delta": 0
     },
     {
-      "title": "FX Fighter Kurumi-chan",
+      "title": "FUNtasic Precure!",
       "mentions": 1,
       "sources": [
         "ann"
       ],
-      "delta": -2
+      "delta": null
     },
     {
       "title": "Firefly Wedding",
@@ -109,7 +113,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -2
+      "delta": 0
     },
     {
       "title": "Naruto",
@@ -117,7 +121,7 @@
       "sources": [
         "ann"
       ],
-      "delta": null
+      "delta": 0
     },
     {
       "title": "Nia Liston: The Merciless Maiden",
@@ -125,15 +129,15 @@
       "sources": [
         "ann"
       ],
-      "delta": -3
+      "delta": 0
     },
     {
-      "title": "Reincarnated as a Sword Season 2",
+      "title": "Overgeared",
       "mentions": 1,
       "sources": [
         "ann"
       ],
-      "delta": -2
+      "delta": -11
     },
     {
       "title": "The Apothecary Diaries",
@@ -141,7 +145,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -2
+      "delta": 0
     },
     {
       "title": "The Apothecary Diaries Season 3",
@@ -149,7 +153,15 @@
       "sources": [
         "ann"
       ],
-      "delta": -2
+      "delta": 0
+    },
+    {
+      "title": "The Cat and the Dragon",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": null
     },
     {
       "title": "The Detective Is Already Dead Season 2",
@@ -157,7 +169,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": -2
+      "delta": -1
     },
     {
       "title": "The Ramparts of Ice Season 2",
@@ -165,7 +177,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -2
+      "delta": -1
     },
     {
       "title": "The World's Strongest Witch",
@@ -173,7 +185,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -2
+      "delta": -1
     }
   ]
 }

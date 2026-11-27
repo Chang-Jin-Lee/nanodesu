@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-25T22:11:06.451635+00:00",
+  "generated_at": "2026-11-27T21:50:58.938608+00:00",
   "sources": {
     "ann": {
       "ok": true,
-      "count": 130
+      "count": 121
     },
     "myanimelist": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "reddit_anime": {
       "ok": false,
-      "error": "failed to fetch https://www.reddit.com/r/anime/.rss after 3 attempts: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/anime/.rss",
+      "error": "failed to fetch https://www.reddit.com/r/anime/.rss after 3 attempts: 404 Client Error: Not Found for url: https://www.reddit.com/r/anime/.rss",
       "optional": false
     },
     "reddit_manga": {

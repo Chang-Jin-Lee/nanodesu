@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T22:11:06.909968+00:00",
+  "generated_at": "2026-11-27T21:50:59.516725+00:00",
   "region": "global",
   "category": "game",
   "window_days": 30,
@@ -29,6 +29,15 @@
       "delta": 0
     },
     {
+      "title": "Umamusume: Pretty Derby",
+      "mentions": 5,
+      "sources": [
+        "animecorner",
+        "automatonwest"
+      ],
+      "delta": 1
+    },
+    {
       "title": "Zenless Zone Zero",
       "mentions": 5,
       "sources": [
@@ -38,16 +47,7 @@
         "rpgsite",
         "steam-4162040"
       ],
-      "delta": 0
-    },
-    {
-      "title": "Umamusume: Pretty Derby",
-      "mentions": 4,
-      "sources": [
-        "animecorner",
-        "automatonwest"
-      ],
-      "delta": 0
+      "delta": -1
     },
     {
       "title": "Blue Archive",

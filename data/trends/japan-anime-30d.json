@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T22:11:06.930927+00:00",
+  "generated_at": "2026-11-27T21:50:59.540929+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 30,
@@ -13,37 +13,29 @@
       "delta": 0
     },
     {
-      "title": "Jujutsu Kaisen",
-      "mentions": 11,
-      "sources": [
-        "animeanime"
-      ],
-      "delta": 0
-    },
-    {
       "title": "Haikyu!!",
-      "mentions": 9,
+      "mentions": 10,
       "sources": [
         "animeanime",
         "gamewatch"
       ],
-      "delta": 0
+      "delta": 1
+    },
+    {
+      "title": "Jujutsu Kaisen",
+      "mentions": 9,
+      "sources": [
+        "animeanime"
+      ],
+      "delta": -1
     },
     {
       "title": "ONE PIECE",
-      "mentions": 7,
+      "mentions": 8,
       "sources": [
         "animeanime",
         "fourgamer",
         "gamewatch"
-      ],
-      "delta": 0
-    },
-    {
-      "title": "Chainsaw Man",
-      "mentions": 4,
-      "sources": [
-        "animeanime"
       ],
       "delta": 0
     },
@@ -54,7 +46,7 @@
         "animeanime",
         "fourgamer"
       ],
-      "delta": 0
+      "delta": 1
     },
     {
       "title": "Bleach",
@@ -71,15 +63,31 @@
       "sources": [
         "animeanime"
       ],
-      "delta": -1
+      "delta": 1
+    },
+    {
+      "title": "Chainsaw Man",
+      "mentions": 2,
+      "sources": [
+        "animeanime"
+      ],
+      "delta": -3
     },
     {
       "title": "Overgeared",
-      "mentions": 1,
+      "mentions": 2,
       "sources": [
         "fourgamer"
       ],
       "delta": 0
+    },
+    {
+      "title": "THE GHOST IN THE SHELL",
+      "mentions": 1,
+      "sources": [
+        "animeanime"
+      ],
+      "delta": null
     }
   ]
 }
