@@ -9,7 +9,7 @@
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-11-27 21:50 UTC
+Last updated: 2026-12-01 03:37 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
@@ -27,11 +27,11 @@ Last updated: 2026-11-27 21:50 UTC
 <!--START_SECTION:global-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Fool Night | 4 | NEW | animecorner, ann, myanimelist |
-| 2 | A Certain Dark Item | 3 | ▼1 | ann, noisypixel |
-| 3 | Attack on Titan | 2 | ▼1 | automatonwest, rpgsite |
-| 4 | Black Clover | 2 | ▲3 | animecorner, ann |
-| 5 | Black Clover Season 2 | 2 | ▲3 | animecorner, ann |
+| 1 | Fool Night | 4 | - | animecorner, ann, myanimelist |
+| 2 | Attack on Titan | 2 | ▲1 | gematsu, rpgsite |
+| 3 | Black Clover | 2 | ▲1 | animecorner, ann |
+| 4 | Black Clover Season 2 | 2 | ▲1 | animecorner, ann |
+| 5 | The World's Strongest Witch | 2 | ▲17 | ann |
 
 <!--END_SECTION:global-anime-top5-->
 
@@ -40,7 +40,7 @@ Last updated: 2026-11-27 21:50 UTC
 <!--START_SECTION:global-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Umamusume: Pretty Derby | 2 | ▲2 | animecorner, automatonwest |
+| 1 | Umamusume: Pretty Derby | 1 | - | automatonwest |
 
 <!--END_SECTION:global-game-top5-->
 
@@ -49,20 +49,18 @@ Last updated: 2026-11-27 21:50 UTC
 <!--START_SECTION:japan-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Bleach | 2 | ▲4 | animeanime, fourgamer |
-| 2 | Haikyu!! | 2 | ▲1 | animeanime |
-| 3 | Jujutsu Kaisen | 2 | ▼2 | animeanime |
-| 4 | Naruto | 2 | - | animeanime |
-| 5 | Chainsaw Man | 1 | ▲1 | animeanime |
+| 1 | Bleach | 2 | - | animeanime, fourgamer |
+| 2 | Demon Slayer: Kimetsu no Yaiba | 2 | ▲4 | animeanime |
+| 3 | Haikyu!! | 2 | ▼1 | animeanime |
+| 4 | ONE PIECE | 1 | ▲3 | animeanime |
+| 5 | Overgeared | 1 | ▲3 | fourgamer |
 
 <!--END_SECTION:japan-anime-top5-->
 
 ## 🎌 Japan — Game Buzz Top 5 (Last 7 Days)
 
 <!--START_SECTION:japan-game-top5-->
-| # | Title | Mentions | Δ | Sources |
-|---|---|---|---|---|
-| 1 | Wuthering Waves | 1 | ▲2 | fourgamer |
+_No data yet._
 
 <!--END_SECTION:japan-game-top5-->
 

@@ -1,21 +1,9 @@
 {
-  "generated_at": "2026-11-27T21:50:59.516725+00:00",
+  "generated_at": "2026-12-01T03:37:51.994280+00:00",
   "region": "global",
   "category": "game",
   "window_days": 30,
   "entries": [
-    {
-      "title": "Honkai: Star Rail",
-      "mentions": 7,
-      "sources": [
-        "automatonwest",
-        "gematsu",
-        "noisypixel",
-        "reddit_gachagaming",
-        "rpgsite"
-      ],
-      "delta": 0
-    },
     {
       "title": "Wuthering Waves",
       "mentions": 6,
@@ -25,15 +13,6 @@
         "reddit_gachagaming",
         "rpgsite",
         "steam-3513350"
-      ],
-      "delta": 0
-    },
-    {
-      "title": "Umamusume: Pretty Derby",
-      "mentions": 5,
-      "sources": [
-        "animecorner",
-        "automatonwest"
       ],
       "delta": 1
     },
@@ -46,6 +25,25 @@
         "reddit_gachagaming",
         "rpgsite",
         "steam-4162040"
+      ],
+      "delta": 2
+    },
+    {
+      "title": "Honkai: Star Rail",
+      "mentions": 4,
+      "sources": [
+        "automatonwest",
+        "noisypixel",
+        "reddit_gachagaming"
+      ],
+      "delta": -2
+    },
+    {
+      "title": "Umamusume: Pretty Derby",
+      "mentions": 4,
+      "sources": [
+        "animecorner",
+        "automatonwest"
       ],
       "delta": -1
     },

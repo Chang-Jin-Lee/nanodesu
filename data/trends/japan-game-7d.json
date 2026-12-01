@@ -1,16 +1,7 @@
 {
-  "generated_at": "2026-11-27T21:50:59.552872+00:00",
+  "generated_at": "2026-12-01T03:37:52.031421+00:00",
   "region": "japan",
   "category": "game",
   "window_days": 7,
-  "entries": [
-    {
-      "title": "Wuthering Waves",
-      "mentions": 1,
-      "sources": [
-        "fourgamer"
-      ],
-      "delta": 2
-    }
-  ]
+  "entries": []
 }

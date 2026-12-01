@@ -1,17 +1,16 @@
 {
-  "generated_at": "2026-11-27T21:50:59.504587+00:00",
+  "generated_at": "2026-12-01T03:37:51.981856+00:00",
   "region": "global",
   "category": "game",
   "window_days": 7,
   "entries": [
     {
       "title": "Umamusume: Pretty Derby",
-      "mentions": 2,
+      "mentions": 1,
       "sources": [
-        "animecorner",
         "automatonwest"
       ],
-      "delta": 2
+      "delta": 0
     }
   ]
 }

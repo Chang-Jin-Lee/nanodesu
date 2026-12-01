@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T21:50:59.528841+00:00",
+  "generated_at": "2026-12-01T03:37:52.006780+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 7,
@@ -11,6 +11,14 @@
         "animeanime",
         "fourgamer"
       ],
+      "delta": 0
+    },
+    {
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "mentions": 2,
+      "sources": [
+        "animeanime"
+      ],
       "delta": 4
     },
     {
@@ -19,39 +27,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": 1
-    },
-    {
-      "title": "Jujutsu Kaisen",
-      "mentions": 2,
-      "sources": [
-        "animeanime"
-      ],
-      "delta": -2
-    },
-    {
-      "title": "Naruto",
-      "mentions": 2,
-      "sources": [
-        "animeanime"
-      ],
-      "delta": 0
-    },
-    {
-      "title": "Chainsaw Man",
-      "mentions": 1,
-      "sources": [
-        "animeanime"
-      ],
-      "delta": 1
-    },
-    {
-      "title": "Demon Slayer: Kimetsu no Yaiba",
-      "mentions": 1,
-      "sources": [
-        "animeanime"
-      ],
-      "delta": -4
+      "delta": -1
     },
     {
       "title": "ONE PIECE",
@@ -59,7 +35,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": 0
+      "delta": 3
     },
     {
       "title": "Overgeared",
@@ -67,7 +43,7 @@
       "sources": [
         "fourgamer"
       ],
-      "delta": null
+      "delta": 3
     },
     {
       "title": "THE GHOST IN THE SHELL",
@@ -75,7 +51,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": null
+      "delta": 3
     }
   ]
 }
