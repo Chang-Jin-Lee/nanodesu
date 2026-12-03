@@ -9,7 +9,7 @@
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-12-01 03:37 UTC
+Last updated: 2026-12-03 15:41 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
@@ -27,11 +27,11 @@ Last updated: 2026-12-01 03:37 UTC
 <!--START_SECTION:global-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Fool Night | 4 | - | animecorner, ann, myanimelist |
-| 2 | Attack on Titan | 2 | ▲1 | gematsu, rpgsite |
-| 3 | Black Clover | 2 | ▲1 | animecorner, ann |
-| 4 | Black Clover Season 2 | 2 | ▲1 | animecorner, ann |
-| 5 | The World's Strongest Witch | 2 | ▲17 | ann |
+| 1 | The World's Strongest Witch | 3 | ▲4 | ann |
+| 2 | A Certain Dark Item | 2 | ▲4 | noisypixel |
+| 3 | Attack on Titan | 2 | ▼1 | gematsu, rpgsite |
+| 4 | Nia Liston: The Merciless Maiden | 2 | ▲9 | ann |
+| 5 | ONE PIECE | 2 | NEW | animecorner, ann |
 
 <!--END_SECTION:global-anime-top5-->
 
@@ -40,7 +40,8 @@ Last updated: 2026-12-01 03:37 UTC
 <!--START_SECTION:global-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Umamusume: Pretty Derby | 1 | - | automatonwest |
+| 1 | Wuthering Waves | 2 | NEW | automatonwest, noisypixel |
+| 2 | Genshin Impact | 1 | NEW | automatonwest |
 
 <!--END_SECTION:global-game-top5-->
 
@@ -49,18 +50,21 @@ Last updated: 2026-12-01 03:37 UTC
 <!--START_SECTION:japan-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Bleach | 2 | - | animeanime, fourgamer |
-| 2 | Demon Slayer: Kimetsu no Yaiba | 2 | ▲4 | animeanime |
-| 3 | Haikyu!! | 2 | ▼1 | animeanime |
-| 4 | ONE PIECE | 1 | ▲3 | animeanime |
-| 5 | Overgeared | 1 | ▲3 | fourgamer |
+| 1 | Haikyu!! | 4 | ▲2 | animeanime, gamewatch |
+| 2 | ONE PIECE | 3 | ▲2 | animeanime |
+| 3 | Demon Slayer: Kimetsu no Yaiba | 2 | ▼1 | animeanime |
+| 4 | Bleach | 1 | ▼3 | fourgamer |
+| 5 | THE GHOST IN THE SHELL | 1 | ▲1 | animeanime |
 
 <!--END_SECTION:japan-anime-top5-->
 
 ## 🎌 Japan — Game Buzz Top 5 (Last 7 Days)
 
 <!--START_SECTION:japan-game-top5-->
-_No data yet._
+| # | Title | Mentions | Δ | Sources |
+|---|---|---|---|---|
+| 1 | Wuthering Waves | 2 | NEW | fourgamer, gamewatch |
+| 2 | Genshin Impact | 1 | NEW | fourgamer |
 
 <!--END_SECTION:japan-game-top5-->
 

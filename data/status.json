@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T03:37:51.393314+00:00",
+  "generated_at": "2026-12-03T15:41:05.925386+00:00",
   "sources": {
     "ann": {
       "ok": true,
-      "count": 126
+      "count": 138
     },
     "myanimelist": {
       "ok": true,
@@ -38,7 +38,7 @@
     },
     "noisypixel": {
       "ok": true,
-      "count": 0
+      "count": 20
     },
     "rpgsite": {
       "ok": true,

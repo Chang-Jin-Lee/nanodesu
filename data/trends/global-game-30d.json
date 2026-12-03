@@ -1,20 +1,21 @@
 {
-  "generated_at": "2026-12-01T03:37:51.994280+00:00",
+  "generated_at": "2026-12-03T15:41:06.670508+00:00",
   "region": "global",
   "category": "game",
   "window_days": 30,
   "entries": [
     {
       "title": "Wuthering Waves",
-      "mentions": 6,
+      "mentions": 8,
       "sources": [
+        "automatonwest",
         "gematsu",
         "noisypixel",
         "reddit_gachagaming",
         "rpgsite",
         "steam-3513350"
       ],
-      "delta": 1
+      "delta": 0
     },
     {
       "title": "Zenless Zone Zero",
@@ -26,7 +27,7 @@
         "rpgsite",
         "steam-4162040"
       ],
-      "delta": 2
+      "delta": 0
     },
     {
       "title": "Honkai: Star Rail",
@@ -36,7 +37,7 @@
         "noisypixel",
         "reddit_gachagaming"
       ],
-      "delta": -2
+      "delta": 0
     },
     {
       "title": "Umamusume: Pretty Derby",
@@ -45,7 +46,7 @@
         "animecorner",
         "automatonwest"
       ],
-      "delta": -1
+      "delta": 0
     },
     {
       "title": "Blue Archive",
@@ -54,6 +55,14 @@
         "noisypixel"
       ],
       "delta": 0
+    },
+    {
+      "title": "Genshin Impact",
+      "mentions": 1,
+      "sources": [
+        "automatonwest"
+      ],
+      "delta": null
     }
   ]
 }

@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-01T03:37:52.006780+00:00",
+  "generated_at": "2026-12-03T15:41:06.690392+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 7,
   "entries": [
     {
-      "title": "Bleach",
-      "mentions": 2,
+      "title": "Haikyu!!",
+      "mentions": 4,
       "sources": [
         "animeanime",
-        "fourgamer"
+        "gamewatch"
       ],
-      "delta": 0
+      "delta": 2
+    },
+    {
+      "title": "ONE PIECE",
+      "mentions": 3,
+      "sources": [
+        "animeanime"
+      ],
+      "delta": 2
     },
     {
       "title": "Demon Slayer: Kimetsu no Yaiba",
@@ -19,31 +27,15 @@
       "sources": [
         "animeanime"
       ],
-      "delta": 4
-    },
-    {
-      "title": "Haikyu!!",
-      "mentions": 2,
-      "sources": [
-        "animeanime"
-      ],
       "delta": -1
     },
     {
-      "title": "ONE PIECE",
-      "mentions": 1,
-      "sources": [
-        "animeanime"
-      ],
-      "delta": 3
-    },
-    {
-      "title": "Overgeared",
+      "title": "Bleach",
       "mentions": 1,
       "sources": [
         "fourgamer"
       ],
-      "delta": 3
+      "delta": -3
     },
     {
       "title": "THE GHOST IN THE SHELL",
@@ -51,7 +43,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": 3
+      "delta": 1
     }
   ]
 }

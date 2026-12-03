@@ -1,18 +1,24 @@
 {
-  "generated_at": "2026-12-01T03:37:51.956582+00:00",
+  "generated_at": "2026-12-03T15:41:06.611905+00:00",
   "region": "global",
   "category": "anime",
   "window_days": 7,
   "entries": [
     {
-      "title": "Fool Night",
-      "mentions": 4,
+      "title": "The World's Strongest Witch",
+      "mentions": 3,
       "sources": [
-        "animecorner",
-        "ann",
-        "myanimelist"
+        "ann"
       ],
-      "delta": 0
+      "delta": 4
+    },
+    {
+      "title": "A Certain Dark Item",
+      "mentions": 2,
+      "sources": [
+        "noisypixel"
+      ],
+      "delta": 4
     },
     {
       "title": "Attack on Titan",
@@ -21,41 +27,56 @@
         "gematsu",
         "rpgsite"
       ],
-      "delta": 1
+      "delta": -1
+    },
+    {
+      "title": "Nia Liston: The Merciless Maiden",
+      "mentions": 2,
+      "sources": [
+        "ann"
+      ],
+      "delta": 9
+    },
+    {
+      "title": "ONE PIECE",
+      "mentions": 2,
+      "sources": [
+        "animecorner",
+        "ann"
+      ],
+      "delta": null
+    },
+    {
+      "title": "Overgeared",
+      "mentions": 2,
+      "sources": [
+        "ann"
+      ],
+      "delta": 8
+    },
+    {
+      "title": "Reincarnated as a Sword Season 2",
+      "mentions": 2,
+      "sources": [
+        "ann"
+      ],
+      "delta": 8
     },
     {
       "title": "Black Clover",
-      "mentions": 2,
+      "mentions": 1,
       "sources": [
-        "animecorner",
         "ann"
       ],
-      "delta": 1
+      "delta": -5
     },
     {
       "title": "Black Clover Season 2",
-      "mentions": 2,
-      "sources": [
-        "animecorner",
-        "ann"
-      ],
-      "delta": 1
-    },
-    {
-      "title": "The World's Strongest Witch",
-      "mentions": 2,
-      "sources": [
-        "ann"
-      ],
-      "delta": 17
-    },
-    {
-      "title": "A Certain Dark Item",
       "mentions": 1,
       "sources": [
-        "noisypixel"
+        "ann"
       ],
-      "delta": -4
+      "delta": -5
     },
     {
       "title": "Blue Box Season 2",
@@ -63,23 +84,15 @@
       "sources": [
         "ann"
       ],
-      "delta": 2
+      "delta": -3
     },
     {
-      "title": "Demon Slayer: Kimetsu no Yaiba",
-      "mentions": 1,
-      "sources": [
-        "automatonwest"
-      ],
-      "delta": 2
-    },
-    {
-      "title": "FUNtasic Precure!",
+      "title": "Even the Student Council Has Its Holes!",
       "mentions": 1,
       "sources": [
         "ann"
       ],
-      "delta": 3
+      "delta": null
     },
     {
       "title": "FX Fighter Kurumi-chan",
@@ -87,7 +100,7 @@
       "sources": [
         "ann"
       ],
-      "delta": null
+      "delta": -2
     },
     {
       "title": "Firefly Wedding",
@@ -95,7 +108,15 @@
       "sources": [
         "ann"
       ],
-      "delta": 2
+      "delta": -2
+    },
+    {
+      "title": "Fool Night",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": -13
     },
     {
       "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
@@ -103,29 +124,13 @@
       "sources": [
         "ann"
       ],
-      "delta": null
+      "delta": -3
     },
     {
-      "title": "Nia Liston: The Merciless Maiden",
+      "title": "MARRIAGETOXIN",
       "mentions": 1,
       "sources": [
-        "ann"
-      ],
-      "delta": 2
-    },
-    {
-      "title": "Overgeared",
-      "mentions": 1,
-      "sources": [
-        "ann"
-      ],
-      "delta": 2
-    },
-    {
-      "title": "Reincarnated as a Sword Season 2",
-      "mentions": 1,
-      "sources": [
-        "ann"
+        "animecorner"
       ],
       "delta": null
     },
@@ -135,7 +140,7 @@
       "sources": [
         "ann"
       ],
-      "delta": null
+      "delta": -1
     },
     {
       "title": "The Apothecary Diaries",
@@ -143,7 +148,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 0
+      "delta": -1
     },
     {
       "title": "The Apothecary Diaries Season 3",
@@ -151,7 +156,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 0
+      "delta": -1
     },
     {
       "title": "The Cat and the Dragon",
@@ -159,7 +164,23 @@
       "sources": [
         "ann"
       ],
-      "delta": 0
+      "delta": -1
+    },
+    {
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "mentions": 1,
+      "sources": [
+        "animecorner"
+      ],
+      "delta": null
+    },
+    {
+      "title": "The Guy She Was Interested In Wasn't a Guy At All",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": null
     },
     {
       "title": "The Ramparts of Ice Season 2",
@@ -167,7 +188,15 @@
       "sources": [
         "ann"
       ],
-      "delta": 1
+      "delta": -3
+    },
+    {
+      "title": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": null
     }
   ]
 }
