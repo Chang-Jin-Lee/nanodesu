@@ -9,7 +9,7 @@
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-12-03 15:41 UTC
+Last updated: 2026-12-04 21:24 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
@@ -27,11 +27,11 @@ Last updated: 2026-12-03 15:41 UTC
 <!--START_SECTION:global-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | The World's Strongest Witch | 3 | ▲4 | ann |
-| 2 | A Certain Dark Item | 2 | ▲4 | noisypixel |
-| 3 | Attack on Titan | 2 | ▼1 | gematsu, rpgsite |
-| 4 | Nia Liston: The Merciless Maiden | 2 | ▲9 | ann |
-| 5 | ONE PIECE | 2 | NEW | animecorner, ann |
+| 1 | Attack on Titan | 3 | ▲2 | gematsu, noisypixel, rpgsite |
+| 2 | ONE PIECE | 3 | ▲3 | animecorner, ann |
+| 3 | Firefly Wedding | 2 | ▲10 | ann |
+| 4 | Overgeared | 2 | ▲2 | ann |
+| 5 | Reincarnated as a Sword Season 2 | 2 | ▲2 | ann |
 
 <!--END_SECTION:global-anime-top5-->
 
@@ -40,8 +40,8 @@ Last updated: 2026-12-03 15:41 UTC
 <!--START_SECTION:global-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Wuthering Waves | 2 | NEW | automatonwest, noisypixel |
-| 2 | Genshin Impact | 1 | NEW | automatonwest |
+| 1 | Genshin Impact | 4 | ▲1 | animecorner, automatonwest, gematsu, rpgsite |
+| 2 | Wuthering Waves | 2 | ▼1 | automatonwest, noisypixel |
 
 <!--END_SECTION:global-game-top5-->
 
@@ -50,11 +50,9 @@ Last updated: 2026-12-03 15:41 UTC
 <!--START_SECTION:japan-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Haikyu!! | 4 | ▲2 | animeanime, gamewatch |
-| 2 | ONE PIECE | 3 | ▲2 | animeanime |
-| 3 | Demon Slayer: Kimetsu no Yaiba | 2 | ▼1 | animeanime |
-| 4 | Bleach | 1 | ▼3 | fourgamer |
-| 5 | THE GHOST IN THE SHELL | 1 | ▲1 | animeanime |
+| 1 | Haikyu!! | 3 | - | animeanime, gamewatch |
+| 2 | Demon Slayer: Kimetsu no Yaiba | 2 | ▲1 | animeanime |
+| 3 | ONE PIECE | 2 | ▼1 | animeanime |
 
 <!--END_SECTION:japan-anime-top5-->
 
@@ -63,8 +61,9 @@ Last updated: 2026-12-03 15:41 UTC
 <!--START_SECTION:japan-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Wuthering Waves | 2 | NEW | fourgamer, gamewatch |
-| 2 | Genshin Impact | 1 | NEW | fourgamer |
+| 1 | Genshin Impact | 2 | ▲1 | fourgamer |
+| 2 | Wuthering Waves | 2 | ▼1 | fourgamer, gamewatch |
+| 3 | Umamusume: Pretty Derby | 1 | NEW | fourgamer |
 
 <!--END_SECTION:japan-game-top5-->
 

@@ -1,9 +1,20 @@
 {
-  "generated_at": "2026-12-03T15:41:06.651287+00:00",
+  "generated_at": "2026-12-04T21:24:35.062216+00:00",
   "region": "global",
   "category": "game",
   "window_days": 7,
   "entries": [
+    {
+      "title": "Genshin Impact",
+      "mentions": 4,
+      "sources": [
+        "animecorner",
+        "automatonwest",
+        "gematsu",
+        "rpgsite"
+      ],
+      "delta": 1
+    },
     {
       "title": "Wuthering Waves",
       "mentions": 2,
@@ -11,15 +22,7 @@
         "automatonwest",
         "noisypixel"
       ],
-      "delta": null
-    },
-    {
-      "title": "Genshin Impact",
-      "mentions": 1,
-      "sources": [
-        "automatonwest"
-      ],
-      "delta": null
+      "delta": -1
     }
   ]
 }
