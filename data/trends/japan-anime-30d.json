@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-04T21:24:35.124723+00:00",
+  "generated_at": "2026-12-08T02:49:50.176016+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 30,
   "entries": [
+    {
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "mentions": 13,
+      "sources": [
+        "animeanime"
+      ],
+      "delta": 1
+    },
     {
       "title": "Haikyu!!",
       "mentions": 8,
@@ -11,10 +19,10 @@
         "animeanime",
         "gamewatch"
       ],
-      "delta": 0
+      "delta": -1
     },
     {
-      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "title": "Jujutsu Kaisen",
       "mentions": 7,
       "sources": [
         "animeanime"
@@ -22,19 +30,10 @@
       "delta": 0
     },
     {
-      "title": "Jujutsu Kaisen",
-      "mentions": 6,
+      "title": "ONE PIECE",
+      "mentions": 5,
       "sources": [
         "animeanime"
-      ],
-      "delta": 0
-    },
-    {
-      "title": "ONE PIECE",
-      "mentions": 6,
-      "sources": [
-        "animeanime",
-        "fourgamer"
       ],
       "delta": 0
     },
@@ -53,10 +52,18 @@
         "animeanime",
         "fourgamer"
       ],
-      "delta": 1
+      "delta": 0
     },
     {
       "title": "Chainsaw Man",
+      "mentions": 2,
+      "sources": [
+        "animeanime"
+      ],
+      "delta": 0
+    },
+    {
+      "title": "Spy x Family",
       "mentions": 2,
       "sources": [
         "animeanime"
@@ -65,19 +72,11 @@
     },
     {
       "title": "Overgeared",
-      "mentions": 2,
+      "mentions": 1,
       "sources": [
         "fourgamer"
       ],
-      "delta": 1
-    },
-    {
-      "title": "Spy x Family",
-      "mentions": 2,
-      "sources": [
-        "animeanime"
-      ],
-      "delta": -3
+      "delta": -1
     },
     {
       "title": "THE GHOST IN THE SHELL",

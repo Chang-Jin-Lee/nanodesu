@@ -4,66 +4,69 @@
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Haikyu!! | 3 | - | animeanime, gamewatch |
-| 2 | Demon Slayer: Kimetsu no Yaiba | 2 | ▲1 | animeanime |
-| 3 | ONE PIECE | 2 | ▼1 | animeanime |
+| 1 | Demon Slayer: Kimetsu no Yaiba | 6 | ▲1 | animeanime |
+| 2 | Haikyu!! | 2 | ▼1 | animeanime, gamewatch |
+| 3 | Jujutsu Kaisen | 2 | NEW | animeanime |
+| 4 | ONE PIECE | 2 | ▼1 | animeanime |
 
 ## Game Buzz — Last 7 Days
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Genshin Impact | 2 | ▲1 | fourgamer |
-| 2 | Wuthering Waves | 2 | ▼1 | fourgamer, gamewatch |
-| 3 | Umamusume: Pretty Derby | 1 | NEW | fourgamer |
+| 1 | Genshin Impact | 3 | - | fourgamer |
+| 2 | Honkai: Star Rail | 2 | NEW | fourgamer |
+| 3 | Wuthering Waves | 2 | ▼1 | fourgamer, gamewatch |
+| 4 | Umamusume: Pretty Derby | 1 | ▼1 | fourgamer |
+| 5 | Zenless Zone Zero | 1 | NEW | fourgamer |
 
 ## Anime Buzz — Last 30 Days
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Haikyu!! | 8 | - | animeanime, gamewatch |
-| 2 | Demon Slayer: Kimetsu no Yaiba | 7 | - | animeanime |
-| 3 | Jujutsu Kaisen | 6 | - | animeanime |
-| 4 | ONE PIECE | 6 | - | animeanime, fourgamer |
+| 1 | Demon Slayer: Kimetsu no Yaiba | 13 | ▲1 | animeanime |
+| 2 | Haikyu!! | 8 | ▼1 | animeanime, gamewatch |
+| 3 | Jujutsu Kaisen | 7 | - | animeanime |
+| 4 | ONE PIECE | 5 | - | animeanime |
 | 5 | Naruto | 3 | - | animeanime |
-| 6 | Bleach | 2 | ▲1 | animeanime, fourgamer |
-| 7 | Chainsaw Man | 2 | ▲1 | animeanime |
-| 8 | Overgeared | 2 | ▲1 | fourgamer |
-| 9 | Spy x Family | 2 | ▼3 | animeanime |
+| 6 | Bleach | 2 | - | animeanime, fourgamer |
+| 7 | Chainsaw Man | 2 | - | animeanime |
+| 8 | Spy x Family | 2 | ▲1 | animeanime |
+| 9 | Overgeared | 1 | ▼1 | fourgamer |
 | 10 | THE GHOST IN THE SHELL | 1 | - | animeanime |
 
 ## Game Buzz — Last 30 Days
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Umamusume: Pretty Derby | 8 | - | animeanime, fourgamer, gamewatch |
-| 2 | Genshin Impact | 6 | ▲1 | fourgamer, gamewatch |
-| 3 | Honkai: Star Rail | 6 | ▼1 | fourgamer, gamewatch |
-| 4 | Wuthering Waves | 5 | - | animeanime, fourgamer, gamewatch |
-| 5 | Zenless Zone Zero | 2 | - | animeanime, fourgamer |
+| 1 | Genshin Impact | 7 | ▲1 | fourgamer, gamewatch |
+| 2 | Honkai: Star Rail | 7 | ▲1 | fourgamer, gamewatch |
+| 3 | Umamusume: Pretty Derby | 6 | ▼2 | animeanime, fourgamer, gamewatch |
+| 4 | Wuthering Waves | 4 | - | animeanime, fourgamer, gamewatch |
+| 5 | Zenless Zone Zero | 3 | - | animeanime, fourgamer |
 
 ## Collab & Event Calendar
 
 | Title | Venue | Start | End | Source |
 |---|---|---|---|---|
-| ピングー × 阪神梅田本店 クリスマスコラボ 12月25日まで開催! |  | 2026-11-05 | 2026-12-25 | [link](https://collabo-cafe.com/events/collabo/pingu-hanshin-umeda-christmas-2026/) |
-| アベンジャーズ/ドゥームズデイ カフェ 渋谷 12月4日より開催! |  | 2026-12-04 | 2026-12-20 | [link](https://collabo-cafe.com/events/collabo/avengers-doomsday-cafe-shibuya-excel-hotel-tokyu-2026/) |
-| スター・ウォーズ × しまむら 12月5日よりグッズ・アパレル発売! |  | 2026-12-05 | - | [link](https://collabo-cafe.com/events/collabo/starwars-mandalorian-shimamura-20261205/) |
-| ホイッピ&ラッピ ポップアップストア in 池袋駅 12月8日より開催! | 池袋駅 | 2026-12-08 | 2026-12-21 | [link](https://collabo-cafe.com/events/collabo/whippi-wrappi-pop-up-store-ikebukuro-2026/) |
-| 名探偵コナン × しまむら 豪華セット商品 12月9日より再販! |  | 2026-12-09 | - | [link](https://collabo-cafe.com/events/collabo/conan-fashion-shimamura-character-set-resale-20261209/) |
-| ちいかわ むちゃフォトパーティ!! in 京都 12月12日に開催! | 京都 | 2026-12-12 | 2026-12-12 | [link](https://collabo-cafe.com/events/collabo/chiikawa-mucha-photo-party-aeonmall-kumiyama-2026/) |
-| ポケモン × ナムコ 12月18日よりキャンペーン開催 プライズ登場! |  | 2026-12-18 | 2027-02-28 | [link](https://collabo-cafe.com/events/collabo/pocket-monster-event-namco-colorful-pop-campaign-2026/) |
-| ガルパン × アクアワールド・大洗 12月19日よりコラボ開催! |  | 2026-12-19 | 2027-03-31 | [link](https://collabo-cafe.com/events/collabo/girls-und-panzer-aquaworld-oarai-2026-2027/) |
-| ちいかわ × 紅白 第77回NHK紅白歌合戦で特別企画を放送! |  | 2026-12-31 | - | [link](https://collabo-cafe.com/events/collabo/chiikawa-news-nhk-kouhaku-77th-2026/) |
-| ホロライブ × ららぽーと ほろぽ～と2027 1月1日より開催! |  | 2027-01-01 | - | [link](https://collabo-cafe.com/events/collabo/hololive-event-lalaport-holoport-2027/) |
-| 日本三國 妖 POP UP SHOP in 東京・大阪 2027年1月7日より開催! | 東京・大阪 | 2027-01-07 | 2027-02-21 | [link](https://collabo-cafe.com/events/collabo/nipponsangoku-ayakashi-popup-shinjuku-abeno-2027/) |
-| 恋する小惑星 POP UP SHOP in 新宿 2027年1月9日より開催! | 新宿 | 2027-01-09 | 2027-01-24 | [link](https://collabo-cafe.com/events/collabo/koias-jan-popup-kirara-fuz-store-shinjuku-2027/) |
-| ハイキュー!! 全国遠征 POP UP STORE  in 香川 1月15日より開催! | 香川 | 2027-01-15 | 2027-01-31 | [link](https://collabo-cafe.com/events/collabo/haikyu-zenkokuensei-second-lap-popup-aeonmall-ayagawa-2027/) |
-| 氷の城壁 ポップアップストア in 東京・大阪 1月15日より開催! | 東京・大阪 | 2027-01-15 | 2027-03-07 | [link](https://collabo-cafe.com/events/collabo/ramparts-of-ice-medicos-popup-shinjuku-abeno-2027/) |
-| ガールクラッシュ TVアニメ ティザービジュアル・メインスタッフ解禁! |  | - | - | [link](https://collabo-cafe.com/events/collabo/girlcrush-anime-teaser-visual-staff-2026/) |
-| バーンブレイバーン ”ファビュラス”テーマの描き下ろしグッズ発売 |  | - | 2027-01-10 | [link](https://collabo-cafe.com/events/collabo/bangbravern-fabulous-d-techno-anime-store-goods2026/) |
-| ヤニねこ × ソフマップ先行 グラビア撮影の描き下ろしグッズ発売! |  | - | 2026-12-12 | [link](https://collabo-cafe.com/events/collabo/yanineko-gravure-photoshoot-aniplus-anime-store-goods2026/) |
-| チェンソーマン ミルキーボア ポチタマスコット 2月頃より登場! |  | - | - | [link](https://collabo-cafe.com/events/collabo/chainsawman-prize-furyu-milky-boa-pochita-mascot-2027/) |
-| 美少女戦士セーラームーン 大規模展覧会 2027年3月開催決定! |  | - | - | [link](https://collabo-cafe.com/events/collabo/sailor-moon-exhibition-creative-museum-tokyo-2027-pre-info/) |
-| お隣の天使様2 キツネ耳浴衣ver.など真昼の新作グッズ 2月発売! |  | - | 2026-12-20 | [link](https://collabo-cafe.com/events/collabo/otonarino-tenshisama-azumaker-anime-store-goods2026/) |
+| 夜桜さんちの大作戦 クリスマスのオンラインくじ 12月28日まで販売! |  | 2026-12-07 | 2026-12-28 | [link](https://collabo-cafe.com/events/collabo/yozakura-xmas-online-kuji-2026/) |
+| 薬屋のひとりごと × 全国書店 コラボ 12月27日まで開催! |  | 2026-12-07 | 2026-12-27 | [link](https://collabo-cafe.com/events/collabo/kusuriya-movie-shoten-collabo-campaign-2026/) |
+| パンどろぼう × しまむら 12月8日より枕やクッションなど発売! |  | 2026-12-08 | - | [link](https://collabo-cafe.com/events/collabo/pandorobou-goods-shimamura-1208-2026/) |
+| んぽちゃむ × しまむら 12月9日よりチャームや寝具など登場! |  | 2026-12-09 | - | [link](https://collabo-cafe.com/events/collabo/npochamu-goods-shimamura-1209-2026/) |
+| 『TVアニメ「転生した大聖女は、聖女であることをひた隠す」ドリンクスタンドフェア』12月10日(木)より秋葉原にて開催! |  | 2026-12-10 | 2026-12-27 | [link](https://collabo-cafe.com/events/collabo/sofmap-dpc3uzy3/) |
+| 劇場版 薬屋のひとりごと POPUP in baseyard tokyo 12月11日開催! | baseyard | 2026-12-11 | 2027-02-03 | [link](https://collabo-cafe.com/events/collabo/kusuriya-movie-hiho-special-popup-baseyard-tokyo-2026/) |
+| キキ&ララ POP-UP STORE in 東京駅一番街 12月11日より開催! | 東京駅一番街 | 2026-12-11 | 2026-12-24 | [link](https://collabo-cafe.com/events/collabo/little-twin-stars-munyugurumi-patio-pop-up-store-tokyoeki-2026/) |
+| CCさくら POPUP SHOP in 横浜赤レンガ倉庫 12月12日より開催! | 横浜赤レンガ倉庫 | 2026-12-12 | 2027-01-04 | [link](https://collabo-cafe.com/events/collabo/ccsakura-takarabako-popup-yokohama-red-brick-2026/) |
+| ボトムズ × アベイル 12月12日よりトレーナーやキャップ発売! |  | 2026-12-12 | - | [link](https://collabo-cafe.com/events/collabo/votoms-avail-item-20261212/) |
+| シンフォギアXV 聖歌隊 ver. ストア in ゲーマーズ 12月12日より開催! | ゲーマーズ | 2026-12-12 | 2026-12-27 | [link](https://collabo-cafe.com/events/collabo/symphogear-pop-up-store-gamers-2026/) |
+| SONIC & FRIENDS × カナヘイ ポップアップストア in 上野/川崎 12月18日より開催! | 上野/川崎 | 2026-12-18 | 2027-01-13 | [link](https://collabo-cafe.com/events/collabo/sonic-kanahei-pop-up-store-champdeherbe-2026/) |
+| ちいかわぽけっと POP UP STORE in 5会場 12月19日より開催! | 5会場 | 2026-12-19 | 2027-02-14 | [link](https://collabo-cafe.com/events/collabo/chiikawa-pocket-5th-popup-store-2026/) |
+| おねがいアイプリくじ 2月19日よりファミリーマートで順次発売! |  | 2027-02-19 | - | [link](https://collabo-cafe.com/events/collabo/onegai-aipri-kuji-familymart-2027/) |
+| FRUITS ZIPPER 一番くじ 5周年記念で4月10日発売! |  | 2027-04-10 | - | [link](https://collabo-cafe.com/events/collabo/fruits-zipper-kuji-ichiban-kuji-5th-anniversary-2027/) |
+| モクモクれん「光が死んだ夏」最終巻 第10巻 1月25日発売! |  | - | - | [link](https://collabo-cafe.com/events/collabo/hikarugashinda-comics10-release/) |
+| 「FAIRY TAIL 100 YEARS QUEST」最新刊 第25巻 12月9日発売! |  | - | - | [link](https://collabo-cafe.com/events/collabo/fairytail-100yearsquest-comics25-release/) |
+| 塊魂 王子とカタマリがくるくる動く「腕時計」2027年5月発売! |  | - | 2027-01-10 | [link](https://collabo-cafe.com/events/collabo/katamari-damacy-watch-armabianca-anime-store-goods2026/) |
+| ウマ娘 ラッキーライラック ぬーどるストッパー 12月より順次登場! |  | - | - | [link](https://collabo-cafe.com/events/collabo/umamusume-noodle-stopper-lucky-lilac-prize-2026/) |
+| リゼロ 新作BIGアクスタや場面写ブロマイド 3月発売! 再販グッズも |  | - | 2027-01-10 | [link](https://collabo-cafe.com/events/collabo/re-zero-acrylicstand-armabianca-anime-store-goods2026/) |
+| 夏目友人帳 ×タワレコ先行「アーティスト」描き下ろしグッズ発売! |  | - | 2027-01-10 | [link](https://collabo-cafe.com/events/collabo/natsume-artist-armabianca-anime-store-goods2026/) |
 | コミックマーケット (Comiket) | 東京ビッグサイト | - | - | [link](https://www.comiket.co.jp/) |
 

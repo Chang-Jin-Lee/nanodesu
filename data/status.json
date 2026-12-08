@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T21:24:34.274285+00:00",
+  "generated_at": "2026-12-08T02:49:49.498946+00:00",
   "sources": {
     "ann": {
       "ok": true,
-      "count": 143
+      "count": 156
     },
     "myanimelist": {
       "ok": true,
@@ -16,7 +16,7 @@
     },
     "reddit_manga": {
       "ok": false,
-      "error": "failed to fetch https://www.reddit.com/r/manga/.rss after 3 attempts: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/manga/.rss",
+      "error": "failed to fetch https://www.reddit.com/r/manga/.rss after 3 attempts: 404 Client Error: Not Found for url: https://www.reddit.com/r/manga/.rss",
       "optional": false
     },
     "reddit_gachagaming": {

@@ -1,25 +1,33 @@
 {
-  "generated_at": "2026-12-04T21:24:35.103984+00:00",
+  "generated_at": "2026-12-08T02:49:50.161906+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 7,
   "entries": [
     {
-      "title": "Haikyu!!",
-      "mentions": 3,
-      "sources": [
-        "animeanime",
-        "gamewatch"
-      ],
-      "delta": 0
-    },
-    {
       "title": "Demon Slayer: Kimetsu no Yaiba",
-      "mentions": 2,
+      "mentions": 6,
       "sources": [
         "animeanime"
       ],
       "delta": 1
+    },
+    {
+      "title": "Haikyu!!",
+      "mentions": 2,
+      "sources": [
+        "animeanime",
+        "gamewatch"
+      ],
+      "delta": -1
+    },
+    {
+      "title": "Jujutsu Kaisen",
+      "mentions": 2,
+      "sources": [
+        "animeanime"
+      ],
+      "delta": null
     },
     {
       "title": "ONE PIECE",

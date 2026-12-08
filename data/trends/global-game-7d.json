@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:24:35.062216+00:00",
+  "generated_at": "2026-12-08T02:49:50.122706+00:00",
   "region": "global",
   "category": "game",
   "window_days": 7,
@@ -13,7 +13,7 @@
         "gematsu",
         "rpgsite"
       ],
-      "delta": 1
+      "delta": 0
     },
     {
       "title": "Wuthering Waves",
@@ -22,7 +22,15 @@
         "automatonwest",
         "noisypixel"
       ],
-      "delta": -1
+      "delta": 0
+    },
+    {
+      "title": "Umamusume: Pretty Derby",
+      "mentions": 1,
+      "sources": [
+        "animecorner"
+      ],
+      "delta": null
     }
   ]
 }
