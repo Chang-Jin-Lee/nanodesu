@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:49:50.190361+00:00",
+  "generated_at": "2026-12-10T03:58:58.249343+00:00",
   "region": "japan",
   "category": "game",
   "window_days": 7,
@@ -8,6 +8,7 @@
       "title": "Genshin Impact",
       "mentions": 3,
       "sources": [
+        "animeanime",
         "fourgamer"
       ],
       "delta": 0
@@ -18,24 +19,16 @@
       "sources": [
         "fourgamer"
       ],
-      "delta": null
-    },
-    {
-      "title": "Wuthering Waves",
-      "mentions": 2,
-      "sources": [
-        "fourgamer",
-        "gamewatch"
-      ],
-      "delta": -1
+      "delta": 0
     },
     {
       "title": "Umamusume: Pretty Derby",
-      "mentions": 1,
+      "mentions": 2,
       "sources": [
+        "animeanime",
         "fourgamer"
       ],
-      "delta": -1
+      "delta": 1
     },
     {
       "title": "Zenless Zone Zero",
@@ -43,7 +36,7 @@
       "sources": [
         "fourgamer"
       ],
-      "delta": null
+      "delta": 1
     }
   ]
 }

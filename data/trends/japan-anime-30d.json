@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-08T02:49:50.176016+00:00",
+  "generated_at": "2026-12-10T03:58:58.236379+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 30,
   "entries": [
     {
       "title": "Demon Slayer: Kimetsu no Yaiba",
-      "mentions": 13,
+      "mentions": 11,
       "sources": [
         "animeanime"
       ],
-      "delta": 1
+      "delta": 0
     },
     {
       "title": "Haikyu!!",
-      "mentions": 8,
+      "mentions": 9,
       "sources": [
         "animeanime",
         "gamewatch"
       ],
-      "delta": -1
+      "delta": 0
     },
     {
       "title": "Jujutsu Kaisen",
-      "mentions": 7,
+      "mentions": 6,
       "sources": [
         "animeanime"
       ],
@@ -63,18 +63,18 @@
       "delta": 0
     },
     {
-      "title": "Spy x Family",
-      "mentions": 2,
-      "sources": [
-        "animeanime"
-      ],
-      "delta": 1
-    },
-    {
       "title": "Overgeared",
       "mentions": 1,
       "sources": [
         "fourgamer"
+      ],
+      "delta": 1
+    },
+    {
+      "title": "Spy x Family",
+      "mentions": 1,
+      "sources": [
+        "animeanime"
       ],
       "delta": -1
     },

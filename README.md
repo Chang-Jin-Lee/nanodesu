@@ -9,7 +9,7 @@
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-12-08 02:49 UTC
+Last updated: 2026-12-10 03:58 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
@@ -27,11 +27,11 @@ Last updated: 2026-12-08 02:49 UTC
 <!--START_SECTION:global-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | The Apothecary Diaries | 5 | ▲5 | animecorner, ann |
-| 2 | Attack on Titan | 4 | ▼1 | animecorner, ann, gematsu, noisypixel |
-| 3 | ONE PIECE | 4 | ▼1 | animecorner, ann |
-| 4 | Black Clover | 3 | ▲7 | animecorner, ann |
-| 5 | Black Clover Season 2 | 3 | ▲7 | animecorner, ann |
+| 1 | Attack on Titan | 9 | ▲1 | animecorner, ann, gematsu, noisypixel, rpgsite |
+| 2 | The Apothecary Diaries | 9 | ▼1 | animecorner, ann |
+| 3 | The Guy She Was Interested In Wasn't a Guy At All | 4 | ▲4 | animecorner, ann |
+| 4 | Black Clover | 3 | - | animecorner, ann |
+| 5 | Black Clover Season 2 | 3 | - | animecorner, ann |
 
 <!--END_SECTION:global-anime-top5-->
 
@@ -40,9 +40,8 @@ Last updated: 2026-12-08 02:49 UTC
 <!--START_SECTION:global-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Genshin Impact | 4 | - | animecorner, automatonwest, gematsu, rpgsite |
-| 2 | Wuthering Waves | 2 | - | automatonwest, noisypixel |
-| 3 | Umamusume: Pretty Derby | 1 | NEW | animecorner |
+| 1 | Genshin Impact | 3 | - | animecorner, gematsu, rpgsite |
+| 2 | Umamusume: Pretty Derby | 2 | ▲1 | animecorner, automatonwest |
 
 <!--END_SECTION:global-game-top5-->
 
@@ -51,10 +50,9 @@ Last updated: 2026-12-08 02:49 UTC
 <!--START_SECTION:japan-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Demon Slayer: Kimetsu no Yaiba | 6 | ▲1 | animeanime |
-| 2 | Haikyu!! | 2 | ▼1 | animeanime, gamewatch |
-| 3 | Jujutsu Kaisen | 2 | NEW | animeanime |
-| 4 | ONE PIECE | 2 | ▼1 | animeanime |
+| 1 | Demon Slayer: Kimetsu no Yaiba | 6 | - | animeanime |
+| 2 | Jujutsu Kaisen | 2 | ▲1 | animeanime |
+| 3 | Haikyu!! | 1 | ▼1 | animeanime |
 
 <!--END_SECTION:japan-anime-top5-->
 
@@ -63,11 +61,10 @@ Last updated: 2026-12-08 02:49 UTC
 <!--START_SECTION:japan-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Genshin Impact | 3 | - | fourgamer |
-| 2 | Honkai: Star Rail | 2 | NEW | fourgamer |
-| 3 | Wuthering Waves | 2 | ▼1 | fourgamer, gamewatch |
-| 4 | Umamusume: Pretty Derby | 1 | ▼1 | fourgamer |
-| 5 | Zenless Zone Zero | 1 | NEW | fourgamer |
+| 1 | Genshin Impact | 3 | - | animeanime, fourgamer |
+| 2 | Honkai: Star Rail | 2 | - | fourgamer |
+| 3 | Umamusume: Pretty Derby | 2 | ▲1 | animeanime, fourgamer |
+| 4 | Zenless Zone Zero | 1 | ▲1 | fourgamer |
 
 <!--END_SECTION:japan-game-top5-->
 
