@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:58:57.576601+00:00",
+  "generated_at": "2026-12-12T06:24:14.512283+00:00",
   "sources": {
     "ann": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "reddit_anime": {
       "ok": false,
-      "error": "failed to fetch https://www.reddit.com/r/anime/.rss after 3 attempts: 404 Client Error: Not Found for url: https://www.reddit.com/r/anime/.rss",
+      "error": "failed to fetch https://www.reddit.com/r/anime/.rss after 3 attempts: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/anime/.rss",
       "optional": false
     },
     "reddit_manga": {
@@ -38,7 +38,7 @@
     },
     "noisypixel": {
       "ok": true,
-      "count": 0
+      "count": 20
     },
     "rpgsite": {
       "ok": true,

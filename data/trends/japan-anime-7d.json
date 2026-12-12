@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:58:58.223522+00:00",
+  "generated_at": "2026-12-12T06:24:15.103249+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 7,
@@ -14,11 +14,11 @@
     },
     {
       "title": "Jujutsu Kaisen",
-      "mentions": 2,
+      "mentions": 3,
       "sources": [
         "animeanime"
       ],
-      "delta": 1
+      "delta": 0
     },
     {
       "title": "Haikyu!!",
@@ -26,7 +26,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": -1
+      "delta": 0
     }
   ]
 }
