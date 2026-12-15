@@ -1,24 +1,16 @@
 {
-  "generated_at": "2026-12-12T06:24:15.128862+00:00",
+  "generated_at": "2026-12-15T10:38:08.763113+00:00",
   "region": "japan",
   "category": "game",
   "window_days": 7,
   "entries": [
     {
       "title": "Honkai: Star Rail",
-      "mentions": 4,
-      "sources": [
-        "fourgamer"
-      ],
-      "delta": 1
-    },
-    {
-      "title": "Zenless Zone Zero",
       "mentions": 2,
       "sources": [
         "fourgamer"
       ],
-      "delta": 2
+      "delta": 0
     },
     {
       "title": "Genshin Impact",
@@ -26,7 +18,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": -2
+      "delta": 1
     },
     {
       "title": "Umamusume: Pretty Derby",
@@ -34,7 +26,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": -1
+      "delta": 1
     },
     {
       "title": "Wuthering Waves",
@@ -42,7 +34,15 @@
       "sources": [
         "fourgamer"
       ],
-      "delta": null
+      "delta": 1
+    },
+    {
+      "title": "Zenless Zone Zero",
+      "mentions": 1,
+      "sources": [
+        "fourgamer"
+      ],
+      "delta": -3
     }
   ]
 }

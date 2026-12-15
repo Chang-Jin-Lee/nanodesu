@@ -1,12 +1,21 @@
 {
-  "generated_at": "2026-12-12T06:24:15.064993+00:00",
+  "generated_at": "2026-12-15T10:38:08.687447+00:00",
   "region": "global",
   "category": "anime",
   "window_days": 30,
   "entries": [
     {
+      "title": "The Apothecary Diaries",
+      "mentions": 16,
+      "sources": [
+        "animecorner",
+        "ann"
+      ],
+      "delta": 1
+    },
+    {
       "title": "Attack on Titan",
-      "mentions": 17,
+      "mentions": 14,
       "sources": [
         "animecorner",
         "ann",
@@ -15,27 +24,7 @@
         "noisypixel",
         "rpgsite"
       ],
-      "delta": 0
-    },
-    {
-      "title": "The Apothecary Diaries",
-      "mentions": 15,
-      "sources": [
-        "animecorner",
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 0
-    },
-    {
-      "title": "A Certain Dark Item",
-      "mentions": 10,
-      "sources": [
-        "ann",
-        "noisypixel",
-        "reddit_anime"
-      ],
-      "delta": 0
+      "delta": -1
     },
     {
       "title": "Black Clover",
@@ -44,7 +33,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": 0
+      "delta": 1
     },
     {
       "title": "Black Clover Season 2",
@@ -53,35 +42,43 @@
         "animecorner",
         "ann"
       ],
-      "delta": 0
-    },
-    {
-      "title": "Firefly Wedding",
-      "mentions": 7,
-      "sources": [
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 0
+      "delta": 1
     },
     {
       "title": "Fool Night",
-      "mentions": 6,
+      "mentions": 7,
       "sources": [
         "animecorner",
         "ann",
         "myanimelist"
       ],
-      "delta": 0
+      "delta": 2
     },
     {
       "title": "ONE PIECE",
-      "mentions": 6,
+      "mentions": 7,
       "sources": [
         "animecorner",
         "ann"
       ],
-      "delta": 7
+      "delta": 2
+    },
+    {
+      "title": "A Certain Dark Item",
+      "mentions": 6,
+      "sources": [
+        "ann",
+        "noisypixel"
+      ],
+      "delta": -4
+    },
+    {
+      "title": "Firefly Wedding",
+      "mentions": 6,
+      "sources": [
+        "ann"
+      ],
+      "delta": -2
     },
     {
       "title": "Overgeared",
@@ -92,31 +89,12 @@
       "delta": 0
     },
     {
-      "title": "The Apothecary Diaries Season 3",
-      "mentions": 6,
-      "sources": [
-        "animecorner",
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 0
-    },
-    {
-      "title": "Devils' Crest",
-      "mentions": 5,
-      "sources": [
-        "ann",
-        "reddit_anime"
-      ],
-      "delta": 3
-    },
-    {
-      "title": "FX Fighter Kurumi-chan",
+      "title": "Jujutsu Kaisen",
       "mentions": 5,
       "sources": [
         "ann"
       ],
-      "delta": 9
+      "delta": 16
     },
     {
       "title": "Nia Liston: The Merciless Maiden",
@@ -124,7 +102,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -5
+      "delta": 2
     },
     {
       "title": "PSYREN",
@@ -137,13 +115,22 @@
       "delta": 2
     },
     {
+      "title": "The Apothecary Diaries Season 3",
+      "mentions": 5,
+      "sources": [
+        "animecorner",
+        "ann"
+      ],
+      "delta": -3
+    },
+    {
       "title": "The Guy She Was Interested In Wasn't a Guy At All",
       "mentions": 5,
       "sources": [
         "animecorner",
         "ann"
       ],
-      "delta": -4
+      "delta": 1
     },
     {
       "title": "The World's Strongest Witch",
@@ -151,7 +138,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -4
+      "delta": 1
     },
     {
       "title": "Blue Box Season 2",
@@ -159,7 +146,33 @@
       "sources": [
         "ann"
       ],
-      "delta": -4
+      "delta": 1
+    },
+    {
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "mentions": 4,
+      "sources": [
+        "animecorner",
+        "ann",
+        "automatonwest"
+      ],
+      "delta": 4
+    },
+    {
+      "title": "Devils' Crest",
+      "mentions": 4,
+      "sources": [
+        "ann"
+      ],
+      "delta": -7
+    },
+    {
+      "title": "FX Fighter Kurumi-chan",
+      "mentions": 4,
+      "sources": [
+        "ann"
+      ],
+      "delta": -7
     },
     {
       "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
@@ -168,7 +181,7 @@
         "ann",
         "reddit_anime"
       ],
-      "delta": 4
+      "delta": -2
     },
     {
       "title": "Reincarnated as a Sword Season 2",
@@ -179,21 +192,13 @@
       "delta": -2
     },
     {
-      "title": "The Ramparts of Ice Season 2",
+      "title": "Spy x Family",
       "mentions": 4,
       "sources": [
+        "animecorner",
         "ann"
       ],
-      "delta": -2
-    },
-    {
-      "title": "Demon Slayer: Kimetsu no Yaiba",
-      "mentions": 3,
-      "sources": [
-        "animecorner",
-        "automatonwest"
-      ],
-      "delta": -2
+      "delta": 1
     },
     {
       "title": "Even the Student Council Has Its Holes!",
@@ -201,16 +206,24 @@
       "sources": [
         "ann"
       ],
-      "delta": -2
+      "delta": -1
     },
     {
-      "title": "Spy x Family",
+      "title": "The Cat and the Dragon",
       "mentions": 3,
       "sources": [
         "animecorner",
         "ann"
       ],
-      "delta": 0
+      "delta": 18
+    },
+    {
+      "title": "The Ramparts of Ice Season 2",
+      "mentions": 3,
+      "sources": [
+        "ann"
+      ],
+      "delta": -5
     },
     {
       "title": "Chainsaw Man",
@@ -218,7 +231,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 1
+      "delta": -2
     },
     {
       "title": "Cyberpunk: Edgerunners",
@@ -227,15 +240,7 @@
         "noisypixel",
         "reddit_anime"
       ],
-      "delta": 1
-    },
-    {
-      "title": "Jujutsu Kaisen",
-      "mentions": 2,
-      "sources": [
-        "ann"
-      ],
-      "delta": 1
+      "delta": -2
     },
     {
       "title": "MARRIAGETOXIN",
@@ -243,7 +248,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": 1
+      "delta": -1
     },
     {
       "title": "Romelia War Chronicle",
@@ -251,7 +256,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 1
+      "delta": -1
     },
     {
       "title": "That Time I Got Reincarnated as a Slime",
@@ -259,7 +264,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 1
+      "delta": -1
     },
     {
       "title": "Though I Am an Inept Villainess",
@@ -268,7 +273,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": null
+      "delta": -1
     },
     {
       "title": "Bleach",
@@ -276,15 +281,7 @@
       "sources": [
         "noisypixel"
       ],
-      "delta": -7
-    },
-    {
-      "title": "Draw This, Then Die!",
-      "mentions": 1,
-      "sources": [
-        "ann"
-      ],
-      "delta": 3
+      "delta": -1
     },
     {
       "title": "FUNtasic Precure!",
@@ -292,15 +289,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 3
-    },
-    {
-      "title": "I'm Dating a Dark Summoner",
-      "mentions": 1,
-      "sources": [
-        "ann"
-      ],
-      "delta": 3
+      "delta": 0
     },
     {
       "title": "Naruto",
@@ -308,7 +297,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 4
+      "delta": 1
     },
     {
       "title": "Ogami Tsumiki to Kinichijou.",
@@ -316,15 +305,7 @@
       "sources": [
         "myanimelist"
       ],
-      "delta": 4
-    },
-    {
-      "title": "Please Excuse My Younger Brothers",
-      "mentions": 1,
-      "sources": [
-        "reddit_anime"
-      ],
-      "delta": 4
+      "delta": 1
     },
     {
       "title": "SPY×FAMILY Season 4",
@@ -332,7 +313,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 4
+      "delta": 2
     },
     {
       "title": "So What's Wrong with Getting Reborn as a Goblin?",
@@ -340,15 +321,7 @@
       "sources": [
         "reddit_anime"
       ],
-      "delta": 5
-    },
-    {
-      "title": "TOUGEN ANKI: Nikko Kegon Falls Arc",
-      "mentions": 1,
-      "sources": [
-        "reddit_anime"
-      ],
-      "delta": 5
+      "delta": 2
     },
     {
       "title": "That Time I Got Reincarnated as a Slime Season 4",
@@ -356,15 +329,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 5
-    },
-    {
-      "title": "The Cat and the Dragon",
-      "mentions": 1,
-      "sources": [
-        "ann"
-      ],
-      "delta": 5
+      "delta": 3
     },
     {
       "title": "The Detective Is Already Dead Season 2",
@@ -372,7 +337,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": -12
+      "delta": 4
     },
     {
       "title": "The Exiled Heavy Knight Knows How to Game the System",
@@ -380,15 +345,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": -12
-    },
-    {
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "mentions": 1,
-      "sources": [
-        "reddit_anime"
-      ],
-      "delta": 3
+      "delta": 4
     },
     {
       "title": "The Oblivious Saint Can't Contain Her Power",
@@ -396,23 +353,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 3
-    },
-    {
-      "title": "Tokyo Revengers: Santen Sensou-hen",
-      "mentions": 1,
-      "sources": [
-        "reddit_anime"
-      ],
-      "delta": 3
-    },
-    {
-      "title": "Tokyo Revengers: War of the Three Titans Arc",
-      "mentions": 1,
-      "sources": [
-        "reddit_anime"
-      ],
-      "delta": 3
+      "delta": 5
     },
     {
       "title": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2",
@@ -420,7 +361,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 3
+      "delta": 7
     }
   ]
 }

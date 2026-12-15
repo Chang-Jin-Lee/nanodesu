@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:24:15.116223+00:00",
+  "generated_at": "2026-12-15T10:38:08.747847+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 30,
@@ -14,7 +14,7 @@
     },
     {
       "title": "Haikyu!!",
-      "mentions": 8,
+      "mentions": 9,
       "sources": [
         "animeanime",
         "gamewatch"
@@ -31,7 +31,7 @@
     },
     {
       "title": "ONE PIECE",
-      "mentions": 5,
+      "mentions": 4,
       "sources": [
         "animeanime"
       ],
@@ -56,7 +56,7 @@
     },
     {
       "title": "Chainsaw Man",
-      "mentions": 1,
+      "mentions": 2,
       "sources": [
         "animeanime"
       ],
@@ -71,20 +71,12 @@
       "delta": 0
     },
     {
-      "title": "Spy x Family",
-      "mentions": 1,
-      "sources": [
-        "animeanime"
-      ],
-      "delta": 0
-    },
-    {
       "title": "THE GHOST IN THE SHELL",
       "mentions": 1,
       "sources": [
         "animeanime"
       ],
-      "delta": 0
+      "delta": 1
     }
   ]
 }

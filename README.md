@@ -9,7 +9,7 @@
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-12-12 06:24 UTC
+Last updated: 2026-12-15 10:38 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
@@ -27,11 +27,11 @@ Last updated: 2026-12-12 06:24 UTC
 <!--START_SECTION:global-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | The Apothecary Diaries | 9 | ▲1 | animecorner, ann |
-| 2 | Attack on Titan | 8 | ▼1 | animecorner, ann, gematsu, rpgsite |
-| 3 | ONE PIECE | 3 | ▲3 | ann |
-| 4 | Spy x Family | 3 | ▲3 | animecorner, ann |
-| 5 | The Guy She Was Interested In Wasn't a Guy At All | 3 | ▼2 | animecorner, ann |
+| 1 | The Apothecary Diaries | 9 | - | animecorner, ann |
+| 2 | Attack on Titan | 4 | - | animecorner, rpgsite |
+| 3 | Jujutsu Kaisen | 3 | NEW | ann |
+| 4 | ONE PIECE | 2 | ▼1 | ann |
+| 5 | The Cat and the Dragon | 2 | NEW | animecorner, ann |
 
 <!--END_SECTION:global-anime-top5-->
 
@@ -40,10 +40,10 @@ Last updated: 2026-12-12 06:24 UTC
 <!--START_SECTION:global-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Honkai: Star Rail | 8 | NEW | animecorner, gematsu, noisypixel, rpgsite |
-| 2 | Wuthering Waves | 3 | NEW | gematsu, noisypixel, rpgsite |
-| 3 | Umamusume: Pretty Derby | 2 | ▼1 | automatonwest |
-| 4 | Zenless Zone Zero | 1 | NEW | noisypixel |
+| 1 | Honkai: Star Rail | 8 | - | animecorner, gematsu, noisypixel, rpgsite |
+| 2 | Wuthering Waves | 3 | - | gematsu, noisypixel, rpgsite |
+| 3 | Umamusume: Pretty Derby | 1 | - | automatonwest |
+| 4 | Zenless Zone Zero | 1 | - | noisypixel |
 
 <!--END_SECTION:global-game-top5-->
 
@@ -52,9 +52,10 @@ Last updated: 2026-12-12 06:24 UTC
 <!--START_SECTION:japan-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Demon Slayer: Kimetsu no Yaiba | 6 | - | animeanime |
-| 2 | Jujutsu Kaisen | 3 | - | animeanime |
-| 3 | Haikyu!! | 1 | - | animeanime |
+| 1 | Haikyu!! | 2 | ▲2 | animeanime |
+| 2 | Chainsaw Man | 1 | NEW | animeanime |
+| 3 | Demon Slayer: Kimetsu no Yaiba | 1 | ▼2 | animeanime |
+| 4 | Jujutsu Kaisen | 1 | ▼2 | animeanime |
 
 <!--END_SECTION:japan-anime-top5-->
 
@@ -63,11 +64,11 @@ Last updated: 2026-12-12 06:24 UTC
 <!--START_SECTION:japan-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Honkai: Star Rail | 4 | ▲1 | fourgamer |
-| 2 | Zenless Zone Zero | 2 | ▲2 | fourgamer |
-| 3 | Genshin Impact | 1 | ▼2 | animeanime |
-| 4 | Umamusume: Pretty Derby | 1 | ▼1 | animeanime |
-| 5 | Wuthering Waves | 1 | NEW | fourgamer |
+| 1 | Honkai: Star Rail | 2 | - | fourgamer |
+| 2 | Genshin Impact | 1 | ▲1 | animeanime |
+| 3 | Umamusume: Pretty Derby | 1 | ▲1 | animeanime |
+| 4 | Wuthering Waves | 1 | ▲1 | fourgamer |
+| 5 | Zenless Zone Zero | 1 | ▼3 | fourgamer |
 
 <!--END_SECTION:japan-game-top5-->
 

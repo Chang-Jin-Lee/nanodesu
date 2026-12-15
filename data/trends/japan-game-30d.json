@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:24:15.142029+00:00",
+  "generated_at": "2026-12-15T10:38:08.778141+00:00",
   "region": "japan",
   "category": "game",
   "window_days": 30,
@@ -21,7 +21,7 @@
         "fourgamer",
         "gamewatch"
       ],
-      "delta": 2
+      "delta": 0
     },
     {
       "title": "Genshin Impact",
@@ -30,17 +30,16 @@
         "animeanime",
         "fourgamer"
       ],
-      "delta": -1
+      "delta": 0
     },
     {
       "title": "Umamusume: Pretty Derby",
-      "mentions": 4,
+      "mentions": 3,
       "sources": [
         "animeanime",
-        "fourgamer",
-        "gamewatch"
+        "fourgamer"
       ],
-      "delta": -1
+      "delta": 0
     },
     {
       "title": "Zenless Zone Zero",

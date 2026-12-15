@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:24:15.090621+00:00",
+  "generated_at": "2026-12-15T10:38:08.717592+00:00",
   "region": "global",
   "category": "game",
   "window_days": 30,
@@ -14,7 +14,7 @@
         "noisypixel",
         "rpgsite"
       ],
-      "delta": 4
+      "delta": 0
     },
     {
       "title": "Wuthering Waves",
@@ -25,7 +25,7 @@
         "noisypixel",
         "rpgsite"
       ],
-      "delta": 1
+      "delta": 0
     },
     {
       "title": "Umamusume: Pretty Derby",
@@ -34,7 +34,7 @@
         "animecorner",
         "automatonwest"
       ],
-      "delta": -2
+      "delta": 0
     },
     {
       "title": "Zenless Zone Zero",
@@ -56,7 +56,7 @@
         "gematsu",
         "rpgsite"
       ],
-      "delta": -3
+      "delta": 0
     }
   ]
 }
