@@ -1,19 +1,29 @@
 {
-  "generated_at": "2026-12-15T10:38:08.732668+00:00",
+  "generated_at": "2026-12-16T21:33:42.778004+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 7,
   "entries": [
     {
-      "title": "Haikyu!!",
-      "mentions": 2,
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "mentions": 4,
       "sources": [
-        "animeanime"
+        "animeanime",
+        "fourgamer",
+        "gamewatch"
       ],
       "delta": 2
     },
     {
-      "title": "Chainsaw Man",
+      "title": "Haikyu!!",
+      "mentions": 3,
+      "sources": [
+        "animeanime"
+      ],
+      "delta": -1
+    },
+    {
+      "title": "BLACK TORCH",
       "mentions": 1,
       "sources": [
         "animeanime"
@@ -21,7 +31,7 @@
       "delta": null
     },
     {
-      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "title": "Chainsaw Man",
       "mentions": 1,
       "sources": [
         "animeanime"
@@ -34,7 +44,15 @@
       "sources": [
         "animeanime"
       ],
-      "delta": -2
+      "delta": -1
+    },
+    {
+      "title": "ONE PIECE",
+      "mentions": 1,
+      "sources": [
+        "fourgamer"
+      ],
+      "delta": null
     }
   ]
 }
