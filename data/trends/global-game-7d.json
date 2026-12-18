@@ -1,46 +1,16 @@
 {
-  "generated_at": "2026-12-16T21:33:42.752732+00:00",
+  "generated_at": "2026-12-18T18:00:44.612235+00:00",
   "region": "global",
   "category": "game",
   "window_days": 7,
   "entries": [
     {
-      "title": "Honkai: Star Rail",
-      "mentions": 8,
-      "sources": [
-        "animecorner",
-        "gematsu",
-        "noisypixel",
-        "rpgsite"
-      ],
-      "delta": 0
-    },
-    {
-      "title": "Wuthering Waves",
-      "mentions": 3,
-      "sources": [
-        "gematsu",
-        "noisypixel",
-        "rpgsite"
-      ],
-      "delta": 0
-    },
-    {
       "title": "Umamusume: Pretty Derby",
-      "mentions": 2,
-      "sources": [
-        "animecorner",
-        "automatonwest"
-      ],
-      "delta": 0
-    },
-    {
-      "title": "Zenless Zone Zero",
       "mentions": 1,
       "sources": [
-        "noisypixel"
+        "animecorner"
       ],
-      "delta": 0
+      "delta": 2
     }
   ]
 }

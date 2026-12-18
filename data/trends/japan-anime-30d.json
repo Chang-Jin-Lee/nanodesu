@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:33:42.790920+00:00",
+  "generated_at": "2026-12-18T18:00:44.675153+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 30,
@@ -32,13 +32,22 @@
       "delta": 0
     },
     {
+      "title": "Chainsaw Man",
+      "mentions": 5,
+      "sources": [
+        "animeanime",
+        "fourgamer"
+      ],
+      "delta": 2
+    },
+    {
       "title": "ONE PIECE",
       "mentions": 5,
       "sources": [
         "animeanime",
         "fourgamer"
       ],
-      "delta": 0
+      "delta": -1
     },
     {
       "title": "Bleach",
@@ -47,15 +56,7 @@
         "animeanime",
         "fourgamer"
       ],
-      "delta": 1
-    },
-    {
-      "title": "Chainsaw Man",
-      "mentions": 2,
-      "sources": [
-        "animeanime"
-      ],
-      "delta": 1
+      "delta": -1
     },
     {
       "title": "Naruto",
@@ -63,7 +64,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": -2
+      "delta": 0
     },
     {
       "title": "BLACK TORCH",
@@ -71,7 +72,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": null
+      "delta": 0
     },
     {
       "title": "Overgeared",
@@ -79,7 +80,7 @@
       "sources": [
         "fourgamer"
       ],
-      "delta": -1
+      "delta": 0
     },
     {
       "title": "THE GHOST IN THE SHELL",
@@ -87,7 +88,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": -1
+      "delta": 0
     }
   ]
 }

@@ -9,7 +9,7 @@
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-12-16 21:33 UTC
+Last updated: 2026-12-18 18:00 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
@@ -27,11 +27,11 @@ Last updated: 2026-12-16 21:33 UTC
 <!--START_SECTION:global-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | The Apothecary Diaries | 6 | - | animecorner, ann |
-| 2 | Attack on Titan | 4 | - | animecorner, rpgsite |
-| 3 | Jujutsu Kaisen | 4 | - | ann |
-| 4 | Demon Slayer: Kimetsu no Yaiba | 3 | ▲4 | animecorner, ann |
-| 5 | Black Clover | 2 | NEW | ann |
+| 1 | The Apothecary Diaries | 5 | - | animecorner, ann |
+| 2 | Jujutsu Kaisen | 4 | ▲1 | ann |
+| 3 | Demon Slayer: Kimetsu no Yaiba | 3 | ▲1 | animecorner, ann |
+| 4 | Black Clover | 2 | ▲1 | ann |
+| 5 | Devils' Crest | 2 | ▲1 | ann |
 
 <!--END_SECTION:global-anime-top5-->
 
@@ -40,10 +40,7 @@ Last updated: 2026-12-16 21:33 UTC
 <!--START_SECTION:global-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Honkai: Star Rail | 8 | - | animecorner, gematsu, noisypixel, rpgsite |
-| 2 | Wuthering Waves | 3 | - | gematsu, noisypixel, rpgsite |
-| 3 | Umamusume: Pretty Derby | 2 | - | animecorner, automatonwest |
-| 4 | Zenless Zone Zero | 1 | - | noisypixel |
+| 1 | Umamusume: Pretty Derby | 1 | ▲2 | animecorner |
 
 <!--END_SECTION:global-game-top5-->
 
@@ -52,11 +49,11 @@ Last updated: 2026-12-16 21:33 UTC
 <!--START_SECTION:japan-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Demon Slayer: Kimetsu no Yaiba | 4 | ▲2 | animeanime, fourgamer, gamewatch |
-| 2 | Haikyu!! | 3 | ▼1 | animeanime |
-| 3 | BLACK TORCH | 1 | NEW | animeanime |
-| 4 | Chainsaw Man | 1 | ▼2 | animeanime |
-| 5 | Jujutsu Kaisen | 1 | ▼1 | animeanime |
+| 1 | Chainsaw Man | 4 | ▲3 | animeanime, fourgamer |
+| 2 | Demon Slayer: Kimetsu no Yaiba | 4 | ▼1 | animeanime, fourgamer, gamewatch |
+| 3 | Haikyu!! | 4 | ▼1 | animeanime |
+| 4 | BLACK TORCH | 1 | ▼1 | animeanime |
+| 5 | Jujutsu Kaisen | 1 | - | animeanime |
 
 <!--END_SECTION:japan-anime-top5-->
 
@@ -65,11 +62,9 @@ Last updated: 2026-12-16 21:33 UTC
 <!--START_SECTION:japan-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Honkai: Star Rail | 3 | - | animeanime, fourgamer |
-| 2 | Genshin Impact | 1 | - | fourgamer |
-| 3 | Umamusume: Pretty Derby | 1 | - | animeanime |
-| 4 | Wuthering Waves | 1 | - | fourgamer |
-| 5 | Zenless Zone Zero | 1 | - | fourgamer |
+| 1 | Genshin Impact | 1 | ▲1 | fourgamer |
+| 2 | Honkai: Star Rail | 1 | ▼1 | animeanime |
+| 3 | Umamusume: Pretty Derby | 1 | - | fourgamer |
 
 <!--END_SECTION:japan-game-top5-->
 
