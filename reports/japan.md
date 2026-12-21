@@ -4,69 +4,75 @@
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Chainsaw Man | 4 | ▲3 | animeanime, fourgamer |
-| 2 | Demon Slayer: Kimetsu no Yaiba | 4 | ▼1 | animeanime, fourgamer, gamewatch |
-| 3 | Haikyu!! | 4 | ▼1 | animeanime |
-| 4 | BLACK TORCH | 1 | ▼1 | animeanime |
-| 5 | Jujutsu Kaisen | 1 | - | animeanime |
-| 6 | ONE PIECE | 1 | - | fourgamer |
+| 1 | Haikyu!! | 5 | ▲2 | animeanime |
+| 2 | Chainsaw Man | 4 | ▼1 | animeanime, fourgamer |
+| 3 | Demon Slayer: Kimetsu no Yaiba | 4 | ▼1 | animeanime, fourgamer, gamewatch |
+| 4 | ONE PIECE | 4 | ▲2 | animeanime, fourgamer, gamewatch |
+| 5 | Naruto | 2 | NEW | animeanime, fourgamer |
+| 6 | BLACK TORCH | 1 | ▼2 | animeanime |
+| 7 | Bleach | 1 | NEW | animeanime |
+| 8 | Jujutsu Kaisen | 1 | ▼3 | fourgamer |
+| 9 | Spy x Family | 1 | NEW | animeanime |
 
 ## Game Buzz — Last 7 Days
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Genshin Impact | 1 | ▲1 | fourgamer |
-| 2 | Honkai: Star Rail | 1 | ▼1 | animeanime |
-| 3 | Umamusume: Pretty Derby | 1 | - | fourgamer |
+| 1 | Blue Archive | 1 | NEW | fourgamer |
+| 2 | Genshin Impact | 1 | ▼1 | fourgamer |
+| 3 | Honkai: Star Rail | 1 | ▼1 | animeanime |
+| 4 | Umamusume: Pretty Derby | 1 | ▼1 | fourgamer |
 
 ## Anime Buzz — Last 30 Days
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
 | 1 | Demon Slayer: Kimetsu no Yaiba | 14 | - | animeanime, fourgamer, gamewatch |
-| 2 | Haikyu!! | 11 | - | animeanime, gamewatch |
-| 3 | Jujutsu Kaisen | 6 | - | animeanime |
-| 4 | Chainsaw Man | 5 | ▲2 | animeanime, fourgamer |
-| 5 | ONE PIECE | 5 | ▼1 | animeanime, fourgamer |
-| 6 | Bleach | 2 | ▼1 | animeanime, fourgamer |
-| 7 | Naruto | 2 | - | animeanime |
+| 2 | Haikyu!! | 12 | - | animeanime, gamewatch |
+| 3 | ONE PIECE | 7 | ▲2 | animeanime, fourgamer, gamewatch |
+| 4 | Chainsaw Man | 6 | - | animeanime, fourgamer |
+| 5 | Jujutsu Kaisen | 6 | ▼2 | animeanime, fourgamer |
+| 6 | Naruto | 4 | ▲1 | animeanime, fourgamer |
+| 7 | Bleach | 3 | ▼1 | animeanime, fourgamer |
 | 8 | BLACK TORCH | 1 | - | animeanime |
 | 9 | Overgeared | 1 | - | fourgamer |
-| 10 | THE GHOST IN THE SHELL | 1 | - | animeanime |
+| 10 | Spy x Family | 1 | NEW | animeanime |
+| 11 | THE GHOST IN THE SHELL | 1 | ▼1 | animeanime |
 
 ## Game Buzz — Last 30 Days
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Honkai: Star Rail | 7 | - | animeanime, fourgamer |
-| 2 | Genshin Impact | 5 | - | animeanime, fourgamer |
-| 3 | Umamusume: Pretty Derby | 4 | ▲1 | animeanime, fourgamer |
-| 4 | Wuthering Waves | 4 | ▼1 | fourgamer, gamewatch |
-| 5 | Zenless Zone Zero | 3 | - | fourgamer |
+| 1 | Genshin Impact | 5 | ▲1 | animeanime, fourgamer |
+| 2 | Honkai: Star Rail | 5 | ▼1 | animeanime, fourgamer |
+| 3 | Wuthering Waves | 4 | ▲1 | fourgamer, gamewatch |
+| 4 | Umamusume: Pretty Derby | 3 | ▼1 | animeanime, fourgamer |
+| 5 | Zenless Zone Zero | 2 | - | fourgamer |
+| 6 | Blue Archive | 1 | NEW | fourgamer |
 
 ## Collab & Event Calendar
 
 | Title | Venue | Start | End | Source |
 |---|---|---|---|---|
-| クトゥルフ神話TRPG 邪神感謝祭 in 錦糸町マルイ 12月19日開催! | 錦糸町マルイ | 2026-12-19 | 2026-12-27 | [link](https://collabo-cafe.com/events/collabo/cthulhu-trpg-jashin-kanshasai-popup-kinshicho-marui-2026/) |
-| まなざしは閃光 × ファボテリア 12月25日よりコラボ開催! |  | 2026-12-25 | 2027-01-12 | [link](https://collabo-cafe.com/events/collabo/manazashihasenkou-cafe-favoteria-2026-2027/) |
-| 文字化化 読書Ver. ストア in 新宿 1月15日より開催! | 新宿 | 2027-01-15 | 2027-01-31 | [link](https://collabo-cafe.com/events/collabo/mozibake-pop-up-store-shinjuku-2027/) |
-| ニトロキラル × カラオケの鉄人 1月28日よりコラボ開催決定! |  | 2027-01-28 | 2027-03-22 | [link](https://collabo-cafe.com/events/collabo/nitrochiral-shop-tieup-karatetsu-secret-gig-2027/) |
-| ライトノベル展2027 渋谷TSUTAYAで2月20日より開催! |  | 2027-02-20 | 2027-02-28 | [link](https://collabo-cafe.com/events/collabo/lanove-ex-2027-kadokawa-shibuya-tsutaya/) |
-| ハイキュー!! 一番くじ ASSEMBLE 全賞公開 2月27日発売! |  | 2027-02-27 | - | [link](https://collabo-cafe.com/events/collabo/haikyu-kuji-ichiban-assemble-collection-miyagi-2027/) |
-| 「死亡遊戯で飯を食う。」本編完結記念フェア 12月25日より開催! |  | - | - | [link](https://collabo-cafe.com/events/collabo/shiboyugi-kanketsu-kinen-fair-2026/) |
-| spoon.2Di vol.141 12月28日発売! 表紙巻頭特集は18TRIP |  | - | - | [link](https://collabo-cafe.com/events/collabo/spoon2di-magazine-vol141-18trip-release/) |
-| 装甲騎兵ボトムズ 灰色の魔女 4DX 1月8日より全国61館で上映! |  | - | - | [link](https://collabo-cafe.com/events/collabo/votoms-graue-hexe-4dx-screening-2027/) |
-| 魔法使いの夜 第4弾キービジュアル公開! 夜の遊園地で青子と草十郎が対峙 |  | - | - | [link](https://collabo-cafe.com/events/collabo/mahoyo-movie-key-visual-4th-2026/) |
-| ゾンビランドサガ SAGA EXPO 2027  2027年4月24日配信決定! |  | - | - | [link](https://collabo-cafe.com/events/collabo/zombielandsaga-saga-expo-2027-live-streaming/) |
-| NARUTO-ナルト- OP・ED全84曲 12月19日21時よりプレミア公開! |  | - | - | [link](https://collabo-cafe.com/events/collabo/naruto-all-84-op-ed-premiere-2026/) |
-| ガンダムSEED「星のはざまで」12月24日20時よりガンダムチャンネルで公開! |  | - | - | [link](https://collabo-cafe.com/events/collabo/gundam-seed-after-phase-hoshinohazamade-gundam-channel-2026/) |
-| アニメ「ポケットモンスター」新シーズン 2027年10月放送開始予定! 特別映像公開 |  | - | - | [link](https://collabo-cafe.com/events/collabo/pokemon-anime-new-season-teaser-2027/) |
-| ダンまち外伝 ソード・オラトリア 最新刊17巻 2.12 発売! 特装版も! |  | - | - | [link](https://collabo-cafe.com/events/collabo/sword-oratoria-novel17-release/) |
-| 鵺の陰陽師 アニメ 新キャラクタービジュアル5種解禁! 2027年夏放送 |  | - | - | [link](https://collabo-cafe.com/events/collabo/nueno-anime-character-visual-2026/) |
-| えぶりでいホストSeason2 1月13日放送開始!メインPV•主題歌解禁 |  | - | - | [link](https://collabo-cafe.com/events/collabo/ebuhosu-season2-anime-2027/) |
-| ドルフィンウェーブ 全30種のアクリルスタンドなど新グッズ発売! |  | - | 2027-01-13 | [link](https://collabo-cafe.com/events/collabo/dolphin-wave-30type-stand-a3-anime-store-goods2026/) |
-| ワールドトリガー REBOOT ジャンプフェスタ2027で12月19日 新情報解禁! |  | - | - | [link](https://collabo-cafe.com/events/collabo/world-trigger-reboot-jumpfesta2027/) |
-| 夏目友人帳 ニャンコ先生たちの「Huggy Good Smile」27年4月再販 |  | - | 2027-01-23 | [link](https://collabo-cafe.com/events/collabo/natsume-huggy-resale-goodsmilearts-anime-store-goods2026/) |
+| ドラゴンクエスト スライムのグミ バブルスライム登場編 12月21日より順次発売! |  | 2026-12-21 | - | [link](https://collabo-cafe.com/events/collabo/dragonquest-slime-gummy-bubble-slime-2026/) |
+| 妖はじ 22巻&グッズ発売記念フェア in アニメイト 12月25日開催! | アニメイト | 2026-12-25 | 2027-01-24 | [link](https://collabo-cafe.com/events/collabo/youkaigakkou-vol22-goods-fair-animate-2026/) |
+| BEAMS MANGART POP UP SHOP in 新宿 12月26日より開催! | 新宿 | 2026-12-26 | 2027-01-08 | [link](https://collabo-cafe.com/events/collabo/beams-mangart-6titles-popup-beams-news-shinjuku-2026/) |
+| 五等分の花嫁×ローソン シーンフォトスポット 1月19日開催 in渋谷 |  | 2027-01-19 | 2027-02-01 | [link](https://collabo-cafe.com/events/collabo/5hanayome-lawson-scene-photo-spot-hmv-shibuya-2027/) |
+| ウマ娘 × 浦和競馬場 2027年2月22日よりコラボイベント開催! |  | 2027-02-22 | 2027-02-26 | [link](https://collabo-cafe.com/events/collabo/umamusume-urawa-keiba-collabo-2027/) |
+| グリッドマン ユニバース くじコレ ダイナーStyle 12月23日発売 |  | - | - | [link](https://collabo-cafe.com/events/collabo/gridman-universe-kujico-diner-style-2026/) |
+| 日本三國 公式原作グッズ 販売スタート! ZIPPOや扇子など登場 |  | - | - | [link](https://collabo-cafe.com/events/collabo/nipponsangoku-original-goods-mangaone-shop-2026/) |
+| お隣の天使様2 × ラウンドワン 1月21日よりコラボ開催! |  | - | - | [link](https://collabo-cafe.com/events/collabo/otonarino-tenshisama2-round1-collabo-2027/) |
+| TANK CHAIR-戦車椅子- Season 2 制作決定! 2027年放送でPV公開 |  | - | - | [link](https://collabo-cafe.com/events/collabo/tank-chair-anime-season2-2027/) |
+| 遊☆戯☆王チップス 2027年1月18日発売! OCGカード入り |  | - | - | [link](https://collabo-cafe.com/events/collabo/yugioh-chips-usushio-calbee-2027/) |
+| 東リベ × 浅草花やしき 1月20日より『浅草“緊急”集会』開催 |  | - | - | [link](https://collabo-cafe.com/events/collabo/tokyo-revengers-hanayashiki-asakusa-kinkyu-shukai-2027/) |
+| PUI PUI モルカー 特別エピソード 2027年1月10日放送! KV公開 |  | - | - | [link](https://collabo-cafe.com/events/collabo/pui-pui-molcar-special-2027/) |
+| 劇場版 薬屋のひとりごと 入場者特典第2弾 12月26日より配布開始! |  | - | - | [link](https://collabo-cafe.com/events/collabo/kusuriya-movie-hiho-attendants-benefits-vol2-2026/) |
+| ハイキュー!! ALL Challengers イベント 2027 1/29より渋谷で開催! |  | - | - | [link](https://collabo-cafe.com/events/collabo/haikyu-all-challengers-event-2027-shibuya/) |
+| ガンダムSEED FREEDOM 12月29日フジテレビ系で地上波初放送! |  | - | - | [link](https://collabo-cafe.com/events/collabo/gundam-seed-freedom-tv-broadcast-2026/) |
+| 百瀬アキラの初恋破綻中。原作イラスト&mochocho 新グッズ発売! |  | - | 2027-01-05 | [link](https://collabo-cafe.com/events/collabo/momose_hatanchu-mochocho-sync_innovation-anime-store-goods2026/) |
+| サンリオ ドリーミィドーナツチャーム カプセルトイ 好評発売中! |  | - | - | [link](https://collabo-cafe.com/events/collabo/sanrio-dreamy-donut-charm-capsule-toy-2026/) |
+| 魚豊 新連載 ハルシネーションミート スピリッツ2027年3•4号から! |  | - | - | [link](https://collabo-cafe.com/events/collabo/hallucination-meat-uoto-shukan-spirits-2027/) |
+| SONIC THE HEDGEHOG 35th Art Book 1月29日発売! |  | - | - | [link](https://collabo-cafe.com/events/collabo/sonic-the-hedgehog-35th-artbook/) |
+| ケロロ軍曹 ミニチュアパッケージチャーム カプセルトイ 好評発売中! |  | - | - | [link](https://collabo-cafe.com/events/collabo/keroro-miniature-package-charm-capsule-toy-2026/) |
 | コミックマーケット (Comiket) | 東京ビッグサイト | - | - | [link](https://www.comiket.co.jp/) |
 

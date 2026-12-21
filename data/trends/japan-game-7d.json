@@ -1,16 +1,24 @@
 {
-  "generated_at": "2026-12-18T18:00:44.693898+00:00",
+  "generated_at": "2026-12-21T21:30:24.798996+00:00",
   "region": "japan",
   "category": "game",
   "window_days": 7,
   "entries": [
+    {
+      "title": "Blue Archive",
+      "mentions": 1,
+      "sources": [
+        "fourgamer"
+      ],
+      "delta": null
+    },
     {
       "title": "Genshin Impact",
       "mentions": 1,
       "sources": [
         "fourgamer"
       ],
-      "delta": 1
+      "delta": -1
     },
     {
       "title": "Honkai: Star Rail",
@@ -26,7 +34,7 @@
       "sources": [
         "fourgamer"
       ],
-      "delta": 0
+      "delta": -1
     }
   ]
 }
