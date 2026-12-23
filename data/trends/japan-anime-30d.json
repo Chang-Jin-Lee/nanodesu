@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T21:30:24.785628+00:00",
+  "generated_at": "2026-12-23T19:29:52.927510+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 30,
   "entries": [
     {
       "title": "Demon Slayer: Kimetsu no Yaiba",
-      "mentions": 14,
+      "mentions": 13,
       "sources": [
         "animeanime",
         "fourgamer",
@@ -16,7 +16,7 @@
     },
     {
       "title": "Haikyu!!",
-      "mentions": 12,
+      "mentions": 11,
       "sources": [
         "animeanime",
         "gamewatch"
@@ -25,17 +25,17 @@
     },
     {
       "title": "ONE PIECE",
-      "mentions": 7,
+      "mentions": 9,
       "sources": [
         "animeanime",
         "fourgamer",
         "gamewatch"
       ],
-      "delta": 2
+      "delta": 0
     },
     {
       "title": "Chainsaw Man",
-      "mentions": 6,
+      "mentions": 5,
       "sources": [
         "animeanime",
         "fourgamer"
@@ -44,16 +44,16 @@
     },
     {
       "title": "Jujutsu Kaisen",
-      "mentions": 6,
+      "mentions": 4,
       "sources": [
         "animeanime",
         "fourgamer"
       ],
-      "delta": -2
+      "delta": 0
     },
     {
-      "title": "Naruto",
-      "mentions": 4,
+      "title": "Bleach",
+      "mentions": 3,
       "sources": [
         "animeanime",
         "fourgamer"
@@ -61,8 +61,8 @@
       "delta": 1
     },
     {
-      "title": "Bleach",
-      "mentions": 3,
+      "title": "Naruto",
+      "mentions": 2,
       "sources": [
         "animeanime",
         "fourgamer"
@@ -91,7 +91,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": null
+      "delta": 0
     },
     {
       "title": "THE GHOST IN THE SHELL",
@@ -99,7 +99,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": -1
+      "delta": 0
     }
   ]
 }

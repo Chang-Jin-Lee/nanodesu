@@ -9,7 +9,7 @@
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-12-21 21:30 UTC
+Last updated: 2026-12-23 19:29 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
@@ -27,11 +27,11 @@ Last updated: 2026-12-21 21:30 UTC
 <!--START_SECTION:global-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Jujutsu Kaisen | 7 | ▲1 | ann, gematsu, myanimelist |
-| 2 | Chainsaw Man | 6 | ▲11 | animecorner, ann, myanimelist |
-| 3 | Bleach | 5 | ▲8 | animecorner, ann, noisypixel |
-| 4 | Demon Slayer: Kimetsu no Yaiba | 5 | ▼1 | animecorner, ann |
-| 5 | ONE PIECE | 5 | ▲15 | animecorner, ann, myanimelist |
+| 1 | Chainsaw Man | 7 | ▲1 | animecorner, ann, automatonwest, myanimelist |
+| 2 | The Apothecary Diaries | 6 | ▲4 | animecorner, ann |
+| 3 | Bleach | 4 | - | animecorner, ann, noisypixel |
+| 4 | Jujutsu Kaisen | 4 | ▼3 | ann, gematsu, myanimelist |
+| 5 | ONE PIECE | 4 | - | animecorner, ann, myanimelist |
 
 <!--END_SECTION:global-anime-top5-->
 
@@ -40,7 +40,7 @@ Last updated: 2026-12-21 21:30 UTC
 <!--START_SECTION:global-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Umamusume: Pretty Derby | 3 | - | animecorner, ann, automatonwest |
+| 1 | Umamusume: Pretty Derby | 2 | - | ann, automatonwest |
 
 <!--END_SECTION:global-game-top5-->
 
@@ -49,11 +49,11 @@ Last updated: 2026-12-21 21:30 UTC
 <!--START_SECTION:japan-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Haikyu!! | 5 | ▲2 | animeanime |
-| 2 | Chainsaw Man | 4 | ▼1 | animeanime, fourgamer |
-| 3 | Demon Slayer: Kimetsu no Yaiba | 4 | ▼1 | animeanime, fourgamer, gamewatch |
-| 4 | ONE PIECE | 4 | ▲2 | animeanime, fourgamer, gamewatch |
-| 5 | Naruto | 2 | NEW | animeanime, fourgamer |
+| 1 | ONE PIECE | 5 | ▲3 | animeanime, gamewatch |
+| 2 | Chainsaw Man | 4 | - | animeanime, fourgamer |
+| 3 | Haikyu!! | 3 | ▼2 | animeanime |
+| 4 | Naruto | 2 | ▲1 | animeanime, fourgamer |
+| 5 | Bleach | 1 | ▲2 | animeanime |
 
 <!--END_SECTION:japan-anime-top5-->
 
@@ -62,10 +62,11 @@ Last updated: 2026-12-21 21:30 UTC
 <!--START_SECTION:japan-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Blue Archive | 1 | NEW | fourgamer |
-| 2 | Genshin Impact | 1 | ▼1 | fourgamer |
-| 3 | Honkai: Star Rail | 1 | ▼1 | animeanime |
-| 4 | Umamusume: Pretty Derby | 1 | ▼1 | fourgamer |
+| 1 | Umamusume: Pretty Derby | 3 | ▲3 | fourgamer, gamewatch |
+| 2 | Genshin Impact | 2 | - | fourgamer |
+| 3 | Blue Archive | 1 | ▼2 | fourgamer |
+| 4 | Honkai: Star Rail | 1 | ▼1 | fourgamer |
+| 5 | Zenless Zone Zero | 1 | NEW | fourgamer |
 
 <!--END_SECTION:japan-game-top5-->
 
