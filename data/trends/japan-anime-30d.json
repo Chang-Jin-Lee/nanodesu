@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T19:29:52.927510+00:00",
+  "generated_at": "2026-12-25T19:14:14.777603+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 30,
   "entries": [
     {
       "title": "Demon Slayer: Kimetsu no Yaiba",
-      "mentions": 13,
+      "mentions": 14,
       "sources": [
         "animeanime",
         "fourgamer",
@@ -34,25 +34,25 @@
       "delta": 0
     },
     {
-      "title": "Chainsaw Man",
-      "mentions": 5,
-      "sources": [
-        "animeanime",
-        "fourgamer"
-      ],
-      "delta": 0
-    },
-    {
       "title": "Jujutsu Kaisen",
-      "mentions": 4,
+      "mentions": 7,
       "sources": [
         "animeanime",
         "fourgamer"
       ],
-      "delta": 0
+      "delta": 1
     },
     {
-      "title": "Bleach",
+      "title": "Chainsaw Man",
+      "mentions": 6,
+      "sources": [
+        "animeanime",
+        "fourgamer"
+      ],
+      "delta": -1
+    },
+    {
+      "title": "Naruto",
       "mentions": 3,
       "sources": [
         "animeanime",
@@ -61,7 +61,7 @@
       "delta": 1
     },
     {
-      "title": "Naruto",
+      "title": "Bleach",
       "mentions": 2,
       "sources": [
         "animeanime",
