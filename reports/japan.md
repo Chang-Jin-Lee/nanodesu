@@ -4,41 +4,37 @@
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | ONE PIECE | 5 | - | animeanime, gamewatch |
-| 2 | Jujutsu Kaisen | 4 | ▲5 | animeanime, fourgamer |
-| 3 | Naruto | 3 | ▲1 | animeanime, fourgamer |
-| 4 | Chainsaw Man | 2 | ▼2 | animeanime |
-| 5 | Demon Slayer: Kimetsu no Yaiba | 2 | ▲1 | animeanime, gamewatch |
-| 6 | Haikyu!! | 2 | ▼3 | animeanime |
-| 7 | Bleach | 1 | ▼2 | animeanime |
-| 8 | Spy x Family | 1 | - | animeanime |
+| 1 | Jujutsu Kaisen | 6 | ▲1 | animeanime |
+| 2 | Demon Slayer: Kimetsu no Yaiba | 3 | ▲3 | animeanime, gamewatch |
+| 3 | ONE PIECE | 3 | ▼2 | animeanime, gamewatch |
+| 4 | Bleach | 1 | ▲3 | animeanime |
+| 5 | Chainsaw Man | 1 | ▼1 | animeanime |
+| 6 | Haikyu!! | 1 | - | animeanime |
+| 7 | Naruto | 1 | ▼4 | animeanime |
 
 ## Game Buzz — Last 7 Days
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Genshin Impact | 2 | ▲1 | fourgamer |
-| 2 | Umamusume: Pretty Derby | 2 | ▼1 | fourgamer, gamewatch |
-| 3 | Blue Archive | 1 | - | fourgamer |
+| 1 | Umamusume: Pretty Derby | 3 | ▲1 | animeanime, fourgamer, gamewatch |
+| 2 | Genshin Impact | 2 | ▼1 | fourgamer |
+| 3 | Wuthering Waves | 2 | ▲2 | animeanime, fourgamer |
 | 4 | Honkai: Star Rail | 1 | - | fourgamer |
-| 5 | Wuthering Waves | 1 | NEW | fourgamer |
-| 6 | Zenless Zone Zero | 1 | ▼1 | fourgamer |
+| 5 | Zenless Zone Zero | 1 | ▲1 | fourgamer |
 
 ## Anime Buzz — Last 30 Days
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Demon Slayer: Kimetsu no Yaiba | 14 | - | animeanime, fourgamer, gamewatch |
+| 1 | Demon Slayer: Kimetsu no Yaiba | 16 | - | animeanime, fourgamer, gamewatch |
 | 2 | Haikyu!! | 11 | - | animeanime, gamewatch |
-| 3 | ONE PIECE | 9 | - | animeanime, fourgamer, gamewatch |
-| 4 | Jujutsu Kaisen | 7 | ▲1 | animeanime, fourgamer |
-| 5 | Chainsaw Man | 6 | ▼1 | animeanime, fourgamer |
-| 6 | Naruto | 3 | ▲1 | animeanime, fourgamer |
-| 7 | Bleach | 2 | ▼1 | animeanime, fourgamer |
+| 3 | Jujutsu Kaisen | 10 | ▲1 | animeanime, fourgamer |
+| 4 | ONE PIECE | 9 | ▼1 | animeanime, fourgamer, gamewatch |
+| 5 | Chainsaw Man | 6 | - | animeanime, fourgamer |
+| 6 | Naruto | 3 | - | animeanime, fourgamer |
+| 7 | Bleach | 2 | - | animeanime |
 | 8 | BLACK TORCH | 1 | - | animeanime |
-| 9 | Overgeared | 1 | - | fourgamer |
-| 10 | Spy x Family | 1 | - | animeanime |
-| 11 | THE GHOST IN THE SHELL | 1 | - | animeanime |
+| 9 | Spy x Family | 1 | ▲1 | animeanime |
 
 ## Game Buzz — Last 30 Days
 
@@ -46,8 +42,8 @@
 |---|---|---|---|---|
 | 1 | Genshin Impact | 7 | - | animeanime, fourgamer |
 | 2 | Honkai: Star Rail | 6 | - | animeanime, fourgamer |
-| 3 | Umamusume: Pretty Derby | 5 | - | animeanime, fourgamer, gamewatch |
-| 4 | Wuthering Waves | 4 | - | fourgamer, gamewatch |
+| 3 | Umamusume: Pretty Derby | 6 | - | animeanime, fourgamer, gamewatch |
+| 4 | Wuthering Waves | 5 | - | animeanime, fourgamer, gamewatch |
 | 5 | Zenless Zone Zero | 3 | - | fourgamer |
 | 6 | Blue Archive | 1 | - | fourgamer |
 
@@ -55,25 +51,25 @@
 
 | Title | Venue | Start | End | Source |
 |---|---|---|---|---|
-| 仮面ライダー × イオン 限定Tシャツや電王の法被 1月1日より発売! |  | 2027-01-01 | - | [link](https://collabo-cafe.com/events/collabo/kamen-rider-aeon-doublefocus-2027/) |
-| 夢色パティシエール ハンズフェア in ハンズ札幌 1月8日より開催! | ハンズ札幌 | 2027-01-08 | 2027-01-28 | [link](https://collabo-cafe.com/events/collabo/yumepati-part2-fair-hands-sapporo-2027/) |
-| 修仲 ポップアップストア in マンガ展 天王寺 1月8日より開催! | マンガ展 | 2027-01-08 | 2027-01-24 | [link](https://collabo-cafe.com/events/collabo/shunaka-drama2-popup-store-manga10-tennoji-2027/) |
-| ネルケ 衣裳展示 POPUP SHOP in 日比谷シャンテ 1月9日開催! | 日比谷シャンテ | 2027-01-09 | 2027-02-28 | [link](https://collabo-cafe.com/events/collabo/mankai-stage-a3-spring-summer-costume-nelke-popup-hibiya-chanter-2027/) |
-| 科学忍者隊ガッチャマン アート展 in 4都市 1月15日より順次開催! | 4都市 | 2027-01-15 | 2027-05-10 | [link](https://collabo-cafe.com/events/collabo/gatchaman-metal-canvas-art-exhibition-4cities-2027/) |
-| 鬼武者 × カプコンカフェ 池袋店で1月15日よりコラボカフェ開催! |  | 2027-01-15 | 2027-02-24 | [link](https://collabo-cafe.com/events/collabo/onimusha-capcomcafe-ikebukuro-2027-pre-info/) |
-| ダンガンロンパ2 × サントリー自販機 1月8日よりラベル缶発売! |  | - | - | [link](https://collabo-cafe.com/events/collabo/danganronpa2-taglive-suntory-can-2027/) |
-| ジョジョ × ホテルモントレ大阪 2月24日よりコラボルーム登場! |  | - | - | [link](https://collabo-cafe.com/events/collabo/jojo-hotel-monterey-osaka-2027/) |
-| ぷちリカちゃん はぴだんぶいコレクション 12月26日より順次発売! |  | - | - | [link](https://collabo-cafe.com/events/collabo/petit-licca-hapidanbui-collection-2026/) |
-| 超かぐや姫! in 東京タワー 2月4日よりコラボ開催決定! | 東京タワー | - | - | [link](https://collabo-cafe.com/events/collabo/cho-kaguyahime-tokyo-tower-2027/) |
-| ホタルの嫁入り グッズフェア in ビックカメラ 1月15日より開催! | ビックカメラ | - | - | [link](https://collabo-cafe.com/events/collabo/hotaru-no-yomeiri-goods-fair-biccamera-2027/) |
-| ガンダムSEED FREEDOM ZERO × マリオンクレープ メニュー・グッズ解禁! |  | - | - | [link](https://collabo-cafe.com/events/collabo/gundam-seed-freedom-zero-marion-crepes-menu-goods-2027/) |
-| Kawaii Closet ハローキティ・クロミ 12月26日より発売! |  | - | - | [link](https://collabo-cafe.com/events/collabo/kawaii-closet-hellokitty-kuromi-2026/) |
-| 「桃源郷で会いましょう 桃源暗鬼公式アンソロジー」第1巻 1月7日発売! |  | - | - | [link](https://collabo-cafe.com/events/collabo/tougenkyo-de-aimasho-comics1-release/) |
-| ガンダムSEED FREEDOM ZERO 劇場グッズ解禁!1月15日発売 |  | - | - | [link](https://collabo-cafe.com/events/collabo/gundam-seed-freedom-zero-theater-goods-2027/) |
-| アベイル × サンリオ 2027年1月1日より新作グッズ発売! |  | - | - | [link](https://collabo-cafe.com/events/collabo/sanrio-characters-avail-2027/) |
-| わたなれ キューピッド衣装の新規描き下ろしグッズ 27年2月発売! |  | - | 2027-01-13 | [link](https://collabo-cafe.com/events/collabo/watanare-cupid-ver-impactconnect-anime-store-goods2026/) |
-| タコピーの原罪 想い出ボックス風ポーチなどC109先行グッズ2月発売 |  | - | 2027-01-10 | [link](https://collabo-cafe.com/events/collabo/takopis-original-sin-c109-tbs-glowdia-anime-store-goods2026/) |
-| 名探偵コナン APTX4869グミ 新作シール付きで2027年4月発売! |  | - | - | [link](https://collabo-cafe.com/events/collabo/detective-conan-aptx4869-gummy-2027/) |
-| ハロスイートデイズ キキ&ララのバースデー福袋 販売中! |  | - | - | [link](https://collabo-cafe.com/events/collabo/hello-sweet-days-kikilala-birthday-2026/) |
+| ちいかわ おかおポーチ 1月8日より順次発売! 全8種 |  | - | - | [link](https://collabo-cafe.com/events/collabo/chiikawa-trading-okao-pouch-tomodachi-takusan-2027/) |
+| ちいかわ CITEN スペシャルコレクション 1月8日12時より再販売! |  | - | - | [link](https://collabo-cafe.com/events/collabo/chiikawa-citen-special-collection-resale-2027/) |
+| NEXT GRIDMAN PROJECT 始動! 完全新作アニメ制作決定PV公開 |  | - | - | [link](https://collabo-cafe.com/events/collabo/next-gridman-project-anime-2026/) |
+| 仮面ライダーストア in 大丸福岡天神店 1月20日より期間限定出店! | 大丸福岡天神店 | - | - | [link](https://collabo-cafe.com/events/collabo/kamen-rider-store-bibibi-ten-daimaru-fukuoka-2027/) |
+| テニプリ Pickup Visual Lounge 第3弾 1月16日 より福岡で開催! |  | - | - | [link](https://collabo-cafe.com/events/collabo/tenipuri-pickup-visual-lounge-vol3-tower-records-fukuoka-parco-2027/) |
+| 星のカービィ × カップスター 1月中旬より限定パッケージ発売! |  | - | - | [link](https://collabo-cafe.com/events/collabo/kirby-cupstar-package-2027/) |
+| 機動戦士ガンダムSEED WORLD 横浜 2027年1月15日より開催! |  | - | - | [link](https://collabo-cafe.com/events/collabo/gundam-seed-world-yokohama-hakata-2027/) |
+| LOWRYS FARM × mojojojo コラボアイテム 1月1日より発売! |  | - | - | [link](https://collabo-cafe.com/events/collabo/lowrysfarm-mojojojo-collabo-2027/) |
+| 桃源暗鬼 コラボカフェ Bloody Diner 2月5日より開催! |  | - | - | [link](https://collabo-cafe.com/events/collabo/tougen-anki-bloody-diner-e-diner-ikebukuro-2027/) |
+| 刀剣乱舞ONLINE × スイパラ コラボグッズ解禁! 全7種類 |  | - | - | [link](https://collabo-cafe.com/events/collabo/toukenranbu-cafe-sweets-paradise-2027-goods/) |
+| TVアニメ「ルリドラゴン」ティザービジュアル&PV解禁! 青木ルリ役は小見川千明 |  | - | - | [link](https://collabo-cafe.com/events/collabo/ruridragon-anime-teaser-visual-pv-cast/) |
+| ホロじゃん「ゆくホロうつホロ 2027」12月29日より開催! |  | - | - | [link](https://collabo-cafe.com/events/collabo/holojong-yukuholo-utsuholo-2027-newyear/) |
+| 新テニスの王子様 ちょぴぬいぷち 第8〜10弾 4月より順次登場! |  | - | - | [link](https://collabo-cafe.com/events/collabo/tenipuri-furyu-prize-chopinui-puchi-8-10/) |
+| ミセス「Harmony2」オフィシャルグッズ 全ラインナップ公開! |  | - | - | [link](https://collabo-cafe.com/events/collabo/mrs-green-apple-harmony2-official-goods-2027/) |
+| こびとづかん めじるしフレンズ カクレモモジリコレクション 1月8日発売! |  | - | - | [link](https://collabo-cafe.com/events/collabo/kobitodukan-mejirushi-friends-kakuremomojiri-qualia-2027/) |
+| Dr.STONE × スイパラ 描き下ろし&コラボメニュー解禁! |  | - | - | [link](https://collabo-cafe.com/events/collabo/dr-stone-suipara-menu-tokuten-2027/) |
+| ヒロアカウルトラエキスポ キービジュアル追加キャラ第2弾解禁! |  | - | - | [link](https://collabo-cafe.com/events/collabo/heroaca-ultra-expo-key-visual-add-character2/) |
+| ヒカルの碁 アニメ25周年 POP UP in 新宿 2月19日より開催! | 新宿 | - | - | [link](https://collabo-cafe.com/events/collabo/hikarunogo-25th-popup-reverie-antique-annivroad-2027/) |
+| NARUTO疾風伝 × KITTE丸の内 1月2日より新春!忍の宴 開催! |  | - | - | [link](https://collabo-cafe.com/events/collabo/naruto-shippuden-kitte-marunouchi-shinobi-no-utage-2027/) |
+| まほあこ レースランジェリー描き下ろしグッズ事後通販! 3月発売 |  | - | 2027-01-10 | [link](https://collabo-cafe.com/events/collabo/mahoako-lace-lingerie-ver-crux-anime-store-goods2026/) |
 | コミックマーケット (Comiket) | 東京ビッグサイト | - | - | [link](https://www.comiket.co.jp/) |
 

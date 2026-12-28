@@ -9,7 +9,7 @@
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-12-25 19:14 UTC
+Last updated: 2026-12-28 23:13 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
@@ -27,20 +27,18 @@ Last updated: 2026-12-25 19:14 UTC
 <!--START_SECTION:global-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Chainsaw Man | 9 | - | animecorner, ann, automatonwest, myanimelist |
-| 2 | Jujutsu Kaisen | 7 | ▲2 | animecorner, ann, gematsu, myanimelist |
-| 3 | Bleach | 4 | - | animecorner, ann, noisypixel |
-| 4 | ONE PIECE | 4 | ▲1 | animecorner, ann, myanimelist |
-| 5 | Spy x Family | 4 | ▲1 | animecorner, ann |
+| 1 | Black Clover | 7 | ▲5 | animecorner, ann, myanimelist |
+| 2 | Black Clover Season 2 | 4 | ▲5 | animecorner, ann |
+| 3 | Chainsaw Man | 4 | ▼2 | animecorner, ann, automatonwest |
+| 4 | Even the Student Council Has Its Holes! | 4 | NEW | animecorner, ann, gematsu, noisypixel |
+| 5 | Firefly Wedding | 4 | ▲4 | animecorner, ann |
 
 <!--END_SECTION:global-anime-top5-->
 
 ## 🌐 Global — Game Buzz Top 5 (Last 7 Days)
 
 <!--START_SECTION:global-game-top5-->
-| # | Title | Mentions | Δ | Sources |
-|---|---|---|---|---|
-| 1 | Umamusume: Pretty Derby | 1 | - | automatonwest |
+_No data yet._
 
 <!--END_SECTION:global-game-top5-->
 
@@ -49,11 +47,11 @@ Last updated: 2026-12-25 19:14 UTC
 <!--START_SECTION:japan-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | ONE PIECE | 5 | - | animeanime, gamewatch |
-| 2 | Jujutsu Kaisen | 4 | ▲5 | animeanime, fourgamer |
-| 3 | Naruto | 3 | ▲1 | animeanime, fourgamer |
-| 4 | Chainsaw Man | 2 | ▼2 | animeanime |
-| 5 | Demon Slayer: Kimetsu no Yaiba | 2 | ▲1 | animeanime, gamewatch |
+| 1 | Jujutsu Kaisen | 6 | ▲1 | animeanime |
+| 2 | Demon Slayer: Kimetsu no Yaiba | 3 | ▲3 | animeanime, gamewatch |
+| 3 | ONE PIECE | 3 | ▼2 | animeanime, gamewatch |
+| 4 | Bleach | 1 | ▲3 | animeanime |
+| 5 | Chainsaw Man | 1 | ▼1 | animeanime |
 
 <!--END_SECTION:japan-anime-top5-->
 
@@ -62,11 +60,11 @@ Last updated: 2026-12-25 19:14 UTC
 <!--START_SECTION:japan-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Genshin Impact | 2 | ▲1 | fourgamer |
-| 2 | Umamusume: Pretty Derby | 2 | ▼1 | fourgamer, gamewatch |
-| 3 | Blue Archive | 1 | - | fourgamer |
+| 1 | Umamusume: Pretty Derby | 3 | ▲1 | animeanime, fourgamer, gamewatch |
+| 2 | Genshin Impact | 2 | ▼1 | fourgamer |
+| 3 | Wuthering Waves | 2 | ▲2 | animeanime, fourgamer |
 | 4 | Honkai: Star Rail | 1 | - | fourgamer |
-| 5 | Wuthering Waves | 1 | NEW | fourgamer |
+| 5 | Zenless Zone Zero | 1 | ▲1 | fourgamer |
 
 <!--END_SECTION:japan-game-top5-->
 

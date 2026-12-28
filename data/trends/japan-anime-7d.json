@@ -1,60 +1,34 @@
 {
-  "generated_at": "2026-12-25T19:14:14.758503+00:00",
+  "generated_at": "2026-12-28T23:13:55.397434+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 7,
   "entries": [
     {
-      "title": "ONE PIECE",
-      "mentions": 5,
-      "sources": [
-        "animeanime",
-        "gamewatch"
-      ],
-      "delta": 0
-    },
-    {
       "title": "Jujutsu Kaisen",
-      "mentions": 4,
-      "sources": [
-        "animeanime",
-        "fourgamer"
-      ],
-      "delta": 5
-    },
-    {
-      "title": "Naruto",
-      "mentions": 3,
-      "sources": [
-        "animeanime",
-        "fourgamer"
-      ],
-      "delta": 1
-    },
-    {
-      "title": "Chainsaw Man",
-      "mentions": 2,
+      "mentions": 6,
       "sources": [
         "animeanime"
       ],
-      "delta": -2
+      "delta": 1
     },
     {
       "title": "Demon Slayer: Kimetsu no Yaiba",
-      "mentions": 2,
+      "mentions": 3,
       "sources": [
         "animeanime",
         "gamewatch"
       ],
-      "delta": 1
+      "delta": 3
     },
     {
-      "title": "Haikyu!!",
-      "mentions": 2,
+      "title": "ONE PIECE",
+      "mentions": 3,
       "sources": [
-        "animeanime"
+        "animeanime",
+        "gamewatch"
       ],
-      "delta": -3
+      "delta": -2
     },
     {
       "title": "Bleach",
@@ -62,15 +36,31 @@
       "sources": [
         "animeanime"
       ],
-      "delta": -2
+      "delta": 3
     },
     {
-      "title": "Spy x Family",
+      "title": "Chainsaw Man",
+      "mentions": 1,
+      "sources": [
+        "animeanime"
+      ],
+      "delta": -1
+    },
+    {
+      "title": "Haikyu!!",
       "mentions": 1,
       "sources": [
         "animeanime"
       ],
       "delta": 0
+    },
+    {
+      "title": "Naruto",
+      "mentions": 1,
+      "sources": [
+        "animeanime"
+      ],
+      "delta": -4
     }
   ]
 }

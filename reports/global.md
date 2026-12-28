@@ -4,119 +4,117 @@
 
 | # | Title | Trending | Popularity |
 |---|---|---|---|
-| 1 | [Firefly Wedding](https://anilist.co/anime/205909) | 459 | 72505 |
-| 2 | [Tokyo Revengers: War of the Three Titans Arc](https://anilist.co/anime/178083) | 419 | 44712 |
-| 3 | [Hotaru no Yomeiri 2nd Season](https://anilist.co/anime/221606) | 294 | 0 |
-| 4 | [The Ramparts of Ice Season 2](https://anilist.co/anime/213805) | 273 | 49133 |
-| 5 | [The Exiled Heavy Knight Knows How to Game the System](https://anilist.co/anime/180136) | 234 | 84345 |
-| 6 | [ONE PIECE](https://anilist.co/anime/21) | 159 | 780116 |
-| 7 | [A Certain Dark Item](https://anilist.co/anime/186742) | 155 | 20430 |
-| 8 | [The Apothecary Diaries Season 3](https://anilist.co/anime/195516) | 132 | 128155 |
-| 9 | [The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life](https://anilist.co/anime/207329) | 127 | 66550 |
-| 10 | [Overgeared](https://anilist.co/anime/212888) | 96 | 97517 |
+| 1 | [Black Clover Season 2](https://anilist.co/anime/195604) | 222 | 124621 |
+| 2 | [ONE PIECE](https://anilist.co/anime/21) | 210 | 780625 |
+| 3 | [Blue Box Season 2](https://anilist.co/anime/189123) | 196 | 59863 |
+| 4 | [Even the Student Council Has Its Holes!](https://anilist.co/anime/191656) | 175 | 69492 |
+| 5 | [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://anilist.co/anime/186541) | 165 | 38147 |
+| 6 | [PSYREN](https://anilist.co/anime/204011) | 147 | 28193 |
+| 7 | [Full Clearing Another World under a Goddess with Zero Believers](https://anilist.co/anime/205896) | 144 | 32574 |
+| 8 | [Firefly Wedding](https://anilist.co/anime/205909) | 140 | 73926 |
+| 9 | [The Ramparts of Ice Season 2](https://anilist.co/anime/213805) | 128 | 50157 |
+| 10 | [The Apothecary Diaries Season 3](https://anilist.co/anime/195516) | 127 | 128909 |
 
 ## Anime Buzz — Last 7 Days
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Chainsaw Man | 9 | - | animecorner, ann, automatonwest, myanimelist |
-| 2 | Jujutsu Kaisen | 7 | ▲2 | animecorner, ann, gematsu, myanimelist |
-| 3 | Bleach | 4 | - | animecorner, ann, noisypixel |
-| 4 | ONE PIECE | 4 | ▲1 | animecorner, ann, myanimelist |
-| 5 | Spy x Family | 4 | ▲1 | animecorner, ann |
-| 6 | Black Clover | 3 | ▲1 | animecorner, ann |
-| 7 | Black Clover Season 2 | 3 | ▲1 | animecorner, ann |
-| 8 | Demon Slayer: Kimetsu no Yaiba | 3 | ▲4 | animecorner, ann |
-| 9 | Firefly Wedding | 3 | ▲16 | animecorner, ann |
-| 10 | A Certain Dark Item | 2 | ▲9 | ann, noisypixel |
-| 11 | Aoashi Season 2 | 2 | - | animecorner, ann |
-| 12 | Haikyu!! | 2 | ▲1 | animecorner |
-| 13 | Naruto | 2 | ▼4 | ann |
-| 14 | Nia Liston: The Merciless Maiden | 2 | - | animecorner, ann |
-| 15 | The Apothecary Diaries | 2 | ▼13 | animecorner |
-| 16 | The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life | 2 | - | animecorner, ann |
-| 17 | The Ramparts of Ice | 2 | NEW | animecorner, ann |
-| 18 | Though I Am an Inept Villainess | 2 | ▼1 | animecorner, ann |
-| 19 | BLACK TORCH | 1 | ▲2 | myanimelist |
-| 20 | Blue Box Season 2 | 1 | ▲2 | ann |
-| 21 | Devils' Crest | 1 | ▲2 | ann |
-| 22 | Hello, I am a Witch and my Crush Wants me to Make a Love Potion! | 1 | ▲5 | ann |
-| 23 | ONE PIECE FILM: GOD VALLEY | 1 | ▲5 | myanimelist |
-| 24 | PSYREN | 1 | ▲5 | ann |
-| 25 | Romelia War Chronicle | 1 | ▲6 | ann |
-| 26 | That Time I Got Reincarnated as a Slime | 1 | ▲6 | ann |
-| 27 | The Exiled Heavy Knight Knows How to Game the System | 1 | ▲7 | animecorner |
-| 28 | The Guy She Was Interested In Wasn't a Guy At All | 1 | NEW | ann |
-| 29 | The Ramparts of Ice Season 2 | 1 | ▲6 | ann |
-| 30 | The World's Strongest Witch | 1 | ▲6 | ann |
+| 1 | Black Clover | 7 | ▲5 | animecorner, ann, myanimelist |
+| 2 | Black Clover Season 2 | 4 | ▲5 | animecorner, ann |
+| 3 | Chainsaw Man | 4 | ▼2 | animecorner, ann, automatonwest |
+| 4 | Even the Student Council Has Its Holes! | 4 | NEW | animecorner, ann, gematsu, noisypixel |
+| 5 | Firefly Wedding | 4 | ▲4 | animecorner, ann |
+| 6 | PSYREN | 4 | ▲18 | animecorner, ann, myanimelist |
+| 7 | Jujutsu Kaisen | 3 | ▼5 | animecorner, ann |
+| 8 | Nia Liston: The Merciless Maiden | 3 | ▲6 | animecorner, ann |
+| 9 | Spirit Circle | 3 | NEW | ann, myanimelist |
+| 10 | A Certain Dark Item | 2 | - | ann, noisypixel |
+| 11 | A Tale of the Secret Saint | 2 | NEW | animecorner, ann |
+| 12 | Demon Slayer: Kimetsu no Yaiba | 2 | ▼4 | animecorner |
+| 13 | The Apothecary Diaries | 2 | ▲2 | animecorner, ann |
+| 14 | The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life | 2 | ▲2 | animecorner, ann |
+| 15 | The Ramparts of Ice | 2 | ▲2 | animecorner, ann |
+| 16 | Aoashi Season 2 | 1 | ▼5 | animecorner |
+| 17 | Black Clover Final Season | 1 | NEW | animecorner |
+| 18 | Blue Box Season 2 | 1 | ▲2 | animecorner |
+| 19 | Devils' Crest | 1 | ▲2 | ann |
+| 20 | Ruri Dragon | 1 | NEW | myanimelist |
+| 21 | That Time I Got Reincarnated as a Slime | 1 | ▲5 | ann |
+| 22 | The Exiled Heavy Knight Knows How to Game the System | 1 | ▲5 | animecorner |
+| 23 | The Guy She Was Interested In Wasn't a Guy At All | 1 | ▲5 | ann |
+| 24 | The Ramparts of Ice Season 2 | 1 | ▲5 | ann |
+| 25 | The World's Strongest Witch | 1 | ▲5 | ann |
+| 26 | Witch Hat Atelier | 1 | NEW | animecorner |
 
 ## Game Buzz — Last 7 Days
 
-| # | Title | Mentions | Δ | Sources |
-|---|---|---|---|---|
-| 1 | Umamusume: Pretty Derby | 1 | - | automatonwest |
+_No data yet._
 
 ## Anime Buzz — Last 30 Days
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
 | 1 | The Apothecary Diaries | 21 | - | animecorner, ann |
-| 2 | Attack on Titan | 12 | - | animecorner, ann, gematsu, noisypixel, rpgsite |
-| 3 | Jujutsu Kaisen | 11 | ▲4 | animecorner, ann, gematsu, myanimelist |
-| 4 | ONE PIECE | 11 | ▼1 | animecorner, ann, myanimelist |
-| 5 | Black Clover | 10 | ▼1 | animecorner, ann |
-| 6 | Chainsaw Man | 10 | ▲3 | animecorner, ann, automatonwest, myanimelist |
-| 7 | Black Clover Season 2 | 9 | ▼2 | animecorner, ann |
-| 8 | Demon Slayer: Kimetsu no Yaiba | 9 | ▼2 | animecorner, ann, automatonwest |
-| 9 | Firefly Wedding | 8 | ▲4 | animecorner, ann |
-| 10 | Spy x Family | 8 | ▼2 | animecorner, ann |
-| 11 | Fool Night | 7 | ▼1 | animecorner, ann, myanimelist |
-| 12 | Nia Liston: The Merciless Maiden | 7 | ▼1 | animecorner, ann |
-| 13 | The Apothecary Diaries Season 3 | 7 | ▼1 | animecorner, ann |
-| 14 | The Guy She Was Interested In Wasn't a Guy At All | 6 | ▲3 | animecorner, ann |
-| 15 | The World's Strongest Witch | 6 | ▲3 | ann |
-| 16 | A Certain Dark Item | 5 | ▼2 | ann, noisypixel |
-| 17 | Bleach | 5 | ▼2 | animecorner, ann, noisypixel |
-| 18 | Blue Box Season 2 | 4 | ▲1 | ann |
-| 19 | Devils' Crest | 4 | ▼3 | ann |
-| 20 | FX Fighter Kurumi-chan | 4 | - | ann |
-| 21 | Hello, I am a Witch and my Crush Wants me to Make a Love Potion! | 4 | - | ann |
-| 22 | Overgeared | 4 | ▲1 | ann |
-| 23 | Reincarnated as a Sword Season 2 | 4 | ▲2 | ann |
-| 24 | Romelia War Chronicle | 4 | ▲2 | ann |
-| 25 | The Ramparts of Ice Season 2 | 4 | ▲2 | ann |
-| 26 | Though I Am an Inept Villainess | 4 | ▲2 | animecorner, ann |
-| 27 | Even the Student Council Has Its Holes! | 3 | ▲2 | ann |
-| 28 | Haikyu!! | 3 | ▲2 | animecorner |
-| 29 | Naruto | 3 | ▼7 | ann, gematsu |
-| 30 | PSYREN | 3 | ▼6 | ann |
-| 31 | That Time I Got Reincarnated as a Slime | 3 | - | ann |
-| 32 | The Cat and the Dragon | 3 | - | animecorner, ann |
-| 33 | Aoashi Season 2 | 2 | - | animecorner, ann |
-| 34 | MARRIAGETOXIN | 2 | - | animecorner |
-| 35 | TOUGEN ANKI: Nikko Kegon Falls Arc | 2 | - | animecorner, ann |
-| 36 | The Exiled Heavy Knight Knows How to Game the System | 2 | - | animecorner |
-| 37 | The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life | 2 | - | animecorner, ann |
-| 38 | The Ramparts of Ice | 2 | NEW | animecorner, ann |
-| 39 | Window between us | 2 | ▼1 | animecorner, ann |
-| 40 | BLACK TORCH | 1 | ▼1 | myanimelist |
-| 41 | Cyberpunk: Edgerunners | 1 | ▼1 | noisypixel |
-| 42 | FUNtasic Precure! | 1 | ▼1 | ann |
-| 43 | Grand Blue Dreaming Season 3 | 1 | ▼1 | ann |
-| 44 | ONE PIECE FILM: GOD VALLEY | 1 | ▼1 | myanimelist |
-| 45 | Ogami Tsumiki to Kinichijou. | 1 | ▼1 | myanimelist |
-| 46 | SPY×FAMILY Season 4 | 1 | ▼1 | ann |
-| 47 | That Time I Got Reincarnated as a Slime Season 4 | 1 | ▼1 | ann |
-| 48 | The Apothecary Diaries Season 3 Cour 2 | 1 | ▼1 | animecorner |
-| 49 | The Oblivious Saint Can't Contain Her Power | 1 | ▼1 | ann |
-| 50 | Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2 | 1 | ▼1 | ann |
+| 2 | Black Clover | 15 | ▲3 | animecorner, ann, myanimelist |
+| 3 | Attack on Titan | 12 | ▼1 | animecorner, ann, gematsu, noisypixel, rpgsite |
+| 4 | Black Clover Season 2 | 11 | ▲3 | animecorner, ann |
+| 5 | Jujutsu Kaisen | 11 | ▼2 | animecorner, ann, gematsu, myanimelist |
+| 6 | ONE PIECE | 11 | ▼2 | animecorner, ann, myanimelist |
+| 7 | Chainsaw Man | 10 | ▼1 | animecorner, ann, automatonwest, myanimelist |
+| 8 | Demon Slayer: Kimetsu no Yaiba | 9 | - | animecorner, ann |
+| 9 | Firefly Wedding | 9 | - | animecorner, ann |
+| 10 | Spy x Family | 8 | - | animecorner, ann |
+| 11 | Even the Student Council Has Its Holes! | 7 | ▲16 | animecorner, ann, gematsu, noisypixel |
+| 12 | Nia Liston: The Merciless Maiden | 7 | - | animecorner, ann |
+| 13 | PSYREN | 6 | ▲17 | animecorner, ann, myanimelist |
+| 14 | The Apothecary Diaries Season 3 | 6 | ▼1 | animecorner, ann |
+| 15 | The Guy She Was Interested In Wasn't a Guy At All | 6 | ▼1 | animecorner, ann |
+| 16 | A Certain Dark Item | 5 | - | ann, noisypixel |
+| 17 | Bleach | 5 | - | animecorner, ann, noisypixel |
+| 18 | Blue Box Season 2 | 5 | - | animecorner, ann |
+| 19 | Devils' Crest | 5 | - | ann |
+| 20 | The Ramparts of Ice Season 2 | 5 | ▲5 | ann |
+| 21 | The World's Strongest Witch | 5 | ▼6 | ann |
+| 22 | FX Fighter Kurumi-chan | 4 | ▼2 | ann |
+| 23 | Hello, I am a Witch and my Crush Wants me to Make a Love Potion! | 4 | ▼2 | ann |
+| 24 | Reincarnated as a Sword Season 2 | 4 | ▼1 | ann |
+| 25 | Romelia War Chronicle | 4 | ▼1 | ann |
+| 26 | Spirit Circle | 4 | NEW | ann, myanimelist |
+| 27 | Though I Am an Inept Villainess | 4 | ▼1 | animecorner, ann |
+| 28 | Fool Night | 3 | ▼17 | animecorner, ann |
+| 29 | Haikyu!! | 3 | ▼1 | animecorner |
+| 30 | Naruto | 3 | ▼1 | ann, gematsu |
+| 31 | Overgeared | 3 | ▼9 | ann |
+| 32 | That Time I Got Reincarnated as a Slime | 3 | ▼1 | ann |
+| 33 | The Ramparts of Ice | 3 | ▲5 | animecorner, ann |
+| 34 | A Tale of the Secret Saint | 2 | NEW | animecorner, ann |
+| 35 | Aoashi Season 2 | 2 | ▼2 | animecorner, ann |
+| 36 | MARRIAGETOXIN | 2 | ▼2 | animecorner |
+| 37 | TOUGEN ANKI: Nikko Kegon Falls Arc | 2 | ▼2 | animecorner, ann |
+| 38 | The Cat and the Dragon | 2 | ▼6 | animecorner, ann |
+| 39 | The Exiled Heavy Knight Knows How to Game the System | 2 | ▼3 | animecorner |
+| 40 | The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life | 2 | ▼3 | animecorner, ann |
+| 41 | Window between us | 2 | ▼2 | animecorner, ann |
+| 42 | BLACK TORCH | 1 | ▼2 | myanimelist |
+| 43 | Black Clover Final Season | 1 | NEW | animecorner |
+| 44 | Cyberpunk: Edgerunners | 1 | ▼3 | noisypixel |
+| 45 | Grand Blue Dreaming Season 3 | 1 | ▼2 | ann |
+| 46 | ONE PIECE FILM: GOD VALLEY | 1 | ▼2 | myanimelist |
+| 47 | Ogami Tsumiki to Kinichijou. | 1 | ▼2 | myanimelist |
+| 48 | Ruri Dragon | 1 | NEW | myanimelist |
+| 49 | SPY×FAMILY Season 4 | 1 | ▼3 | ann |
+| 50 | That Time I Got Reincarnated as a Slime Season 4 | 1 | ▼3 | ann |
+| 51 | The Apothecary Diaries Season 3 Cour 2 | 1 | ▼3 | animecorner |
+| 52 | The Oblivious Saint Can't Contain Her Power | 1 | ▼3 | ann |
+| 53 | Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2 | 1 | ▼3 | ann |
+| 54 | Witch Hat Atelier | 1 | NEW | animecorner |
 
 ## Game Buzz — Last 30 Days
 
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
 | 1 | Honkai: Star Rail | 8 | - | animecorner, gematsu, noisypixel, rpgsite |
-| 2 | Umamusume: Pretty Derby | 7 | - | animecorner, ann, automatonwest |
+| 2 | Umamusume: Pretty Derby | 6 | - | animecorner, ann, automatonwest |
 | 3 | Wuthering Waves | 5 | - | automatonwest, gematsu, noisypixel, rpgsite |
 | 4 | Genshin Impact | 4 | - | animecorner, automatonwest, gematsu, rpgsite |
 | 5 | Zenless Zone Zero | 1 | - | noisypixel |
