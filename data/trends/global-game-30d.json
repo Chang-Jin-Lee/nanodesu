@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:13:55.378225+00:00",
+  "generated_at": "2026-12-30T23:41:28.864227+00:00",
   "region": "global",
   "category": "game",
   "window_days": 30,
@@ -37,6 +37,17 @@
       "delta": 0
     },
     {
+      "title": "Zenless Zone Zero",
+      "mentions": 5,
+      "sources": [
+        "gematsu",
+        "noisypixel",
+        "rpgsite",
+        "steam-4162040"
+      ],
+      "delta": 1
+    },
+    {
       "title": "Genshin Impact",
       "mentions": 4,
       "sources": [
@@ -45,15 +56,7 @@
         "gematsu",
         "rpgsite"
       ],
-      "delta": 0
-    },
-    {
-      "title": "Zenless Zone Zero",
-      "mentions": 1,
-      "sources": [
-        "noisypixel"
-      ],
-      "delta": 0
+      "delta": -1
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T23:13:55.338910+00:00",
+  "generated_at": "2026-12-30T23:41:28.814192+00:00",
   "region": "global",
   "category": "anime",
   "window_days": 30,
   "entries": [
     {
       "title": "The Apothecary Diaries",
-      "mentions": 21,
+      "mentions": 25,
       "sources": [
         "animecorner",
         "ann"
@@ -15,45 +15,24 @@
     },
     {
       "title": "Black Clover",
-      "mentions": 15,
+      "mentions": 14,
       "sources": [
         "animecorner",
         "ann",
         "myanimelist"
       ],
-      "delta": 3
+      "delta": 0
     },
     {
-      "title": "Attack on Titan",
+      "title": "Jujutsu Kaisen",
       "mentions": 12,
       "sources": [
         "animecorner",
         "ann",
         "gematsu",
-        "noisypixel",
-        "rpgsite"
-      ],
-      "delta": -1
-    },
-    {
-      "title": "Black Clover Season 2",
-      "mentions": 11,
-      "sources": [
-        "animecorner",
-        "ann"
-      ],
-      "delta": 3
-    },
-    {
-      "title": "Jujutsu Kaisen",
-      "mentions": 11,
-      "sources": [
-        "animecorner",
-        "ann",
-        "gematsu",
         "myanimelist"
       ],
-      "delta": -2
+      "delta": 2
     },
     {
       "title": "ONE PIECE",
@@ -62,6 +41,27 @@
         "animecorner",
         "ann",
         "myanimelist"
+      ],
+      "delta": 2
+    },
+    {
+      "title": "Attack on Titan",
+      "mentions": 10,
+      "sources": [
+        "animecorner",
+        "ann",
+        "gematsu",
+        "noisypixel",
+        "rpgsite"
+      ],
+      "delta": -2
+    },
+    {
+      "title": "Black Clover Season 2",
+      "mentions": 10,
+      "sources": [
+        "animecorner",
+        "ann"
       ],
       "delta": -2
     },
@@ -74,11 +74,11 @@
         "automatonwest",
         "myanimelist"
       ],
-      "delta": -1
+      "delta": 0
     },
     {
       "title": "Demon Slayer: Kimetsu no Yaiba",
-      "mentions": 9,
+      "mentions": 10,
       "sources": [
         "animecorner",
         "ann"
@@ -86,13 +86,22 @@
       "delta": 0
     },
     {
-      "title": "Firefly Wedding",
+      "title": "Nia Liston: The Merciless Maiden",
       "mentions": 9,
       "sources": [
         "animecorner",
         "ann"
       ],
-      "delta": 0
+      "delta": 3
+    },
+    {
+      "title": "Firefly Wedding",
+      "mentions": 8,
+      "sources": [
+        "animecorner",
+        "ann"
+      ],
+      "delta": -1
     },
     {
       "title": "Spy x Family",
@@ -101,7 +110,16 @@
         "animecorner",
         "ann"
       ],
-      "delta": 0
+      "delta": -1
+    },
+    {
+      "title": "The Guy She Was Interested In Wasn't a Guy At All",
+      "mentions": 8,
+      "sources": [
+        "animecorner",
+        "ann"
+      ],
+      "delta": 3
     },
     {
       "title": "Even the Student Council Has Its Holes!",
@@ -112,38 +130,20 @@
         "gematsu",
         "noisypixel"
       ],
-      "delta": 16
-    },
-    {
-      "title": "Nia Liston: The Merciless Maiden",
-      "mentions": 7,
-      "sources": [
-        "animecorner",
-        "ann"
-      ],
-      "delta": 0
+      "delta": -2
     },
     {
       "title": "PSYREN",
-      "mentions": 6,
+      "mentions": 7,
       "sources": [
         "animecorner",
         "ann",
         "myanimelist"
       ],
-      "delta": 17
-    },
-    {
-      "title": "The Apothecary Diaries Season 3",
-      "mentions": 6,
-      "sources": [
-        "animecorner",
-        "ann"
-      ],
       "delta": -1
     },
     {
-      "title": "The Guy She Was Interested In Wasn't a Guy At All",
+      "title": "The Apothecary Diaries Season 3",
       "mentions": 6,
       "sources": [
         "animecorner",
@@ -171,66 +171,18 @@
       "delta": 0
     },
     {
-      "title": "Blue Box Season 2",
-      "mentions": 5,
-      "sources": [
-        "animecorner",
-        "ann"
-      ],
-      "delta": 0
-    },
-    {
       "title": "Devils' Crest",
       "mentions": 5,
       "sources": [
         "ann"
       ],
-      "delta": 0
+      "delta": 1
     },
     {
-      "title": "The Ramparts of Ice Season 2",
-      "mentions": 5,
-      "sources": [
-        "ann"
-      ],
-      "delta": 5
-    },
-    {
-      "title": "The World's Strongest Witch",
-      "mentions": 5,
-      "sources": [
-        "ann"
-      ],
-      "delta": -6
-    },
-    {
-      "title": "FX Fighter Kurumi-chan",
+      "title": "Blue Box Season 2",
       "mentions": 4,
       "sources": [
-        "ann"
-      ],
-      "delta": -2
-    },
-    {
-      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "mentions": 4,
-      "sources": [
-        "ann"
-      ],
-      "delta": -2
-    },
-    {
-      "title": "Reincarnated as a Sword Season 2",
-      "mentions": 4,
-      "sources": [
-        "ann"
-      ],
-      "delta": -1
-    },
-    {
-      "title": "Romelia War Chronicle",
-      "mentions": 4,
-      "sources": [
+        "animecorner",
         "ann"
       ],
       "delta": -1
@@ -242,7 +194,23 @@
         "ann",
         "myanimelist"
       ],
-      "delta": null
+      "delta": 6
+    },
+    {
+      "title": "The Ramparts of Ice Season 2",
+      "mentions": 4,
+      "sources": [
+        "ann"
+      ],
+      "delta": -1
+    },
+    {
+      "title": "The World's Strongest Witch",
+      "mentions": 4,
+      "sources": [
+        "ann"
+      ],
+      "delta": -1
     },
     {
       "title": "Though I Am an Inept Villainess",
@@ -251,7 +219,15 @@
         "animecorner",
         "ann"
       ],
-      "delta": -1
+      "delta": 4
+    },
+    {
+      "title": "FX Fighter Kurumi-chan",
+      "mentions": 3,
+      "sources": [
+        "ann"
+      ],
+      "delta": -2
     },
     {
       "title": "Fool Night",
@@ -260,7 +236,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": -17
+      "delta": 3
     },
     {
       "title": "Haikyu!!",
@@ -268,7 +244,15 @@
       "sources": [
         "animecorner"
       ],
-      "delta": -1
+      "delta": 3
+    },
+    {
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "mentions": 3,
+      "sources": [
+        "ann"
+      ],
+      "delta": -4
     },
     {
       "title": "Naruto",
@@ -277,7 +261,7 @@
         "ann",
         "gematsu"
       ],
-      "delta": -1
+      "delta": 2
     },
     {
       "title": "Overgeared",
@@ -285,7 +269,23 @@
       "sources": [
         "ann"
       ],
-      "delta": -9
+      "delta": 2
+    },
+    {
+      "title": "Reincarnated as a Sword Season 2",
+      "mentions": 3,
+      "sources": [
+        "ann"
+      ],
+      "delta": -6
+    },
+    {
+      "title": "Romelia War Chronicle",
+      "mentions": 3,
+      "sources": [
+        "ann"
+      ],
+      "delta": -6
     },
     {
       "title": "That Time I Got Reincarnated as a Slime",
@@ -293,7 +293,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -1
+      "delta": 0
     },
     {
       "title": "The Ramparts of Ice",
@@ -302,7 +302,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": 5
+      "delta": 0
     },
     {
       "title": "A Tale of the Secret Saint",
@@ -311,7 +311,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": null
+      "delta": 0
     },
     {
       "title": "Aoashi Season 2",
@@ -320,7 +320,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": -2
+      "delta": 0
     },
     {
       "title": "MARRIAGETOXIN",
@@ -328,7 +328,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": -2
+      "delta": 0
     },
     {
       "title": "TOUGEN ANKI: Nikko Kegon Falls Arc",
@@ -337,7 +337,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": -2
+      "delta": 0
     },
     {
       "title": "The Cat and the Dragon",
@@ -346,7 +346,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": -6
+      "delta": 0
     },
     {
       "title": "The Exiled Heavy Knight Knows How to Game the System",
@@ -354,7 +354,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": -3
+      "delta": 0
     },
     {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -363,7 +363,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": -3
+      "delta": 0
     },
     {
       "title": "Window between us",
@@ -372,7 +372,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": -2
+      "delta": 0
     },
     {
       "title": "BLACK TORCH",
@@ -380,7 +380,7 @@
       "sources": [
         "myanimelist"
       ],
-      "delta": -2
+      "delta": 0
     },
     {
       "title": "Black Clover Final Season",
@@ -388,7 +388,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": null
+      "delta": 0
     },
     {
       "title": "Cyberpunk: Edgerunners",
@@ -396,7 +396,15 @@
       "sources": [
         "noisypixel"
       ],
-      "delta": -3
+      "delta": 0
+    },
+    {
+      "title": "GROTESQQQUE",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": null
     },
     {
       "title": "Grand Blue Dreaming Season 3",
@@ -404,7 +412,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -2
+      "delta": -1
     },
     {
       "title": "ONE PIECE FILM: GOD VALLEY",
@@ -412,7 +420,7 @@
       "sources": [
         "myanimelist"
       ],
-      "delta": -2
+      "delta": -1
     },
     {
       "title": "Ogami Tsumiki to Kinichijou.",
@@ -420,7 +428,7 @@
       "sources": [
         "myanimelist"
       ],
-      "delta": -2
+      "delta": -1
     },
     {
       "title": "Ruri Dragon",
@@ -428,7 +436,7 @@
       "sources": [
         "myanimelist"
       ],
-      "delta": null
+      "delta": -1
     },
     {
       "title": "SPY×FAMILY Season 4",
@@ -436,7 +444,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -3
+      "delta": -1
     },
     {
       "title": "That Time I Got Reincarnated as a Slime Season 4",
@@ -444,7 +452,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -3
+      "delta": -1
     },
     {
       "title": "The Apothecary Diaries Season 3 Cour 2",
@@ -452,7 +460,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": -3
+      "delta": -1
     },
     {
       "title": "The Oblivious Saint Can't Contain Her Power",
@@ -460,7 +468,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -3
+      "delta": -1
     },
     {
       "title": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2",
@@ -468,7 +476,7 @@
       "sources": [
         "ann"
       ],
-      "delta": -3
+      "delta": -1
     },
     {
       "title": "Witch Hat Atelier",
@@ -476,7 +484,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": null
+      "delta": -1
     }
   ]
 }

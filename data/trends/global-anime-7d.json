@@ -1,37 +1,27 @@
 {
-  "generated_at": "2026-12-28T23:13:55.319126+00:00",
+  "generated_at": "2026-12-30T23:41:28.789279+00:00",
   "region": "global",
   "category": "anime",
   "window_days": 7,
   "entries": [
     {
       "title": "Black Clover",
-      "mentions": 7,
+      "mentions": 6,
       "sources": [
         "animecorner",
         "ann",
         "myanimelist"
       ],
-      "delta": 5
+      "delta": 0
     },
     {
-      "title": "Black Clover Season 2",
-      "mentions": 4,
+      "title": "The Apothecary Diaries",
+      "mentions": 5,
       "sources": [
         "animecorner",
         "ann"
       ],
-      "delta": 5
-    },
-    {
-      "title": "Chainsaw Man",
-      "mentions": 4,
-      "sources": [
-        "animecorner",
-        "ann",
-        "automatonwest"
-      ],
-      "delta": -2
+      "delta": 11
     },
     {
       "title": "Even the Student Council Has Its Holes!",
@@ -42,16 +32,16 @@
         "gematsu",
         "noisypixel"
       ],
-      "delta": null
+      "delta": 1
     },
     {
-      "title": "Firefly Wedding",
+      "title": "Jujutsu Kaisen",
       "mentions": 4,
       "sources": [
         "animecorner",
         "ann"
       ],
-      "delta": 4
+      "delta": 3
     },
     {
       "title": "PSYREN",
@@ -61,16 +51,44 @@
         "ann",
         "myanimelist"
       ],
-      "delta": 18
+      "delta": 1
     },
     {
-      "title": "Jujutsu Kaisen",
+      "title": "Black Clover Season 2",
       "mentions": 3,
       "sources": [
         "animecorner",
         "ann"
       ],
-      "delta": -5
+      "delta": -4
+    },
+    {
+      "title": "Chainsaw Man",
+      "mentions": 3,
+      "sources": [
+        "animecorner",
+        "ann",
+        "automatonwest"
+      ],
+      "delta": -4
+    },
+    {
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "mentions": 3,
+      "sources": [
+        "animecorner",
+        "ann"
+      ],
+      "delta": 4
+    },
+    {
+      "title": "Firefly Wedding",
+      "mentions": 3,
+      "sources": [
+        "animecorner",
+        "ann"
+      ],
+      "delta": -4
     },
     {
       "title": "Nia Liston: The Merciless Maiden",
@@ -79,7 +97,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": 6
+      "delta": -2
     },
     {
       "title": "Spirit Circle",
@@ -88,7 +106,16 @@
         "ann",
         "myanimelist"
       ],
-      "delta": null
+      "delta": -2
+    },
+    {
+      "title": "The Guy She Was Interested In Wasn't a Guy At All",
+      "mentions": 3,
+      "sources": [
+        "animecorner",
+        "ann"
+      ],
+      "delta": 11
     },
     {
       "title": "A Certain Dark Item",
@@ -97,7 +124,7 @@
         "ann",
         "noisypixel"
       ],
-      "delta": 0
+      "delta": -3
     },
     {
       "title": "A Tale of the Secret Saint",
@@ -106,33 +133,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": null
-    },
-    {
-      "title": "Demon Slayer: Kimetsu no Yaiba",
-      "mentions": 2,
-      "sources": [
-        "animecorner"
-      ],
-      "delta": -4
-    },
-    {
-      "title": "The Apothecary Diaries",
-      "mentions": 2,
-      "sources": [
-        "animecorner",
-        "ann"
-      ],
-      "delta": 2
-    },
-    {
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "mentions": 2,
-      "sources": [
-        "animecorner",
-        "ann"
-      ],
-      "delta": 2
+      "delta": -3
     },
     {
       "title": "The Ramparts of Ice",
@@ -141,15 +142,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": 2
-    },
-    {
-      "title": "Aoashi Season 2",
-      "mentions": 1,
-      "sources": [
-        "animecorner"
-      ],
-      "delta": -5
+      "delta": 0
     },
     {
       "title": "Black Clover Final Season",
@@ -157,7 +150,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": null
+      "delta": 1
     },
     {
       "title": "Blue Box Season 2",
@@ -165,7 +158,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": 2
+      "delta": 1
     },
     {
       "title": "Devils' Crest",
@@ -173,7 +166,15 @@
       "sources": [
         "ann"
       ],
-      "delta": 2
+      "delta": 1
+    },
+    {
+      "title": "GROTESQQQUE",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": null
     },
     {
       "title": "Ruri Dragon",
@@ -181,31 +182,7 @@
       "sources": [
         "myanimelist"
       ],
-      "delta": null
-    },
-    {
-      "title": "That Time I Got Reincarnated as a Slime",
-      "mentions": 1,
-      "sources": [
-        "ann"
-      ],
-      "delta": 5
-    },
-    {
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "mentions": 1,
-      "sources": [
-        "animecorner"
-      ],
-      "delta": 5
-    },
-    {
-      "title": "The Guy She Was Interested In Wasn't a Guy At All",
-      "mentions": 1,
-      "sources": [
-        "ann"
-      ],
-      "delta": 5
+      "delta": 0
     },
     {
       "title": "The Ramparts of Ice Season 2",
@@ -213,7 +190,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 5
+      "delta": 3
     },
     {
       "title": "The World's Strongest Witch",
@@ -221,7 +198,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 5
+      "delta": 3
     },
     {
       "title": "Witch Hat Atelier",
@@ -229,7 +206,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": null
+      "delta": 3
     }
   ]
 }

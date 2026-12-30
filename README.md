@@ -9,7 +9,7 @@
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-12-28 23:13 UTC
+Last updated: 2026-12-30 23:41 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
@@ -27,18 +27,20 @@ Last updated: 2026-12-28 23:13 UTC
 <!--START_SECTION:global-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Black Clover | 7 | ▲5 | animecorner, ann, myanimelist |
-| 2 | Black Clover Season 2 | 4 | ▲5 | animecorner, ann |
-| 3 | Chainsaw Man | 4 | ▼2 | animecorner, ann, automatonwest |
-| 4 | Even the Student Council Has Its Holes! | 4 | NEW | animecorner, ann, gematsu, noisypixel |
-| 5 | Firefly Wedding | 4 | ▲4 | animecorner, ann |
+| 1 | Black Clover | 6 | - | animecorner, ann, myanimelist |
+| 2 | The Apothecary Diaries | 5 | ▲11 | animecorner, ann |
+| 3 | Even the Student Council Has Its Holes! | 4 | ▲1 | animecorner, ann, gematsu, noisypixel |
+| 4 | Jujutsu Kaisen | 4 | ▲3 | animecorner, ann |
+| 5 | PSYREN | 4 | ▲1 | animecorner, ann, myanimelist |
 
 <!--END_SECTION:global-anime-top5-->
 
 ## 🌐 Global — Game Buzz Top 5 (Last 7 Days)
 
 <!--START_SECTION:global-game-top5-->
-_No data yet._
+| # | Title | Mentions | Δ | Sources |
+|---|---|---|---|---|
+| 1 | Zenless Zone Zero | 4 | NEW | gematsu, noisypixel, rpgsite, steam-4162040 |
 
 <!--END_SECTION:global-game-top5-->
 
@@ -47,11 +49,11 @@ _No data yet._
 <!--START_SECTION:japan-anime-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Jujutsu Kaisen | 6 | ▲1 | animeanime |
-| 2 | Demon Slayer: Kimetsu no Yaiba | 3 | ▲3 | animeanime, gamewatch |
-| 3 | ONE PIECE | 3 | ▼2 | animeanime, gamewatch |
-| 4 | Bleach | 1 | ▲3 | animeanime |
-| 5 | Chainsaw Man | 1 | ▼1 | animeanime |
+| 1 | Jujutsu Kaisen | 7 | - | animeanime |
+| 2 | Demon Slayer: Kimetsu no Yaiba | 3 | - | animeanime, gamewatch |
+| 3 | Bleach | 1 | ▲1 | animeanime |
+| 4 | Chainsaw Man | 1 | ▲1 | animeanime |
+| 5 | Haikyu!! | 1 | ▲1 | animeanime |
 
 <!--END_SECTION:japan-anime-top5-->
 
@@ -60,11 +62,8 @@ _No data yet._
 <!--START_SECTION:japan-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Umamusume: Pretty Derby | 3 | ▲1 | animeanime, fourgamer, gamewatch |
-| 2 | Genshin Impact | 2 | ▼1 | fourgamer |
-| 3 | Wuthering Waves | 2 | ▲2 | animeanime, fourgamer |
-| 4 | Honkai: Star Rail | 1 | - | fourgamer |
-| 5 | Zenless Zone Zero | 1 | ▲1 | fourgamer |
+| 1 | Umamusume: Pretty Derby | 1 | - | animeanime |
+| 2 | Wuthering Waves | 1 | ▲1 | animeanime |
 
 <!--END_SECTION:japan-game-top5-->
 

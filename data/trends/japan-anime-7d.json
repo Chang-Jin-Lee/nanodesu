@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28T23:13:55.397434+00:00",
+  "generated_at": "2026-12-30T23:41:28.889749+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 7,
   "entries": [
     {
       "title": "Jujutsu Kaisen",
-      "mentions": 6,
+      "mentions": 7,
       "sources": [
         "animeanime"
       ],
-      "delta": 1
+      "delta": 0
     },
     {
       "title": "Demon Slayer: Kimetsu no Yaiba",
@@ -19,16 +19,7 @@
         "animeanime",
         "gamewatch"
       ],
-      "delta": 3
-    },
-    {
-      "title": "ONE PIECE",
-      "mentions": 3,
-      "sources": [
-        "animeanime",
-        "gamewatch"
-      ],
-      "delta": -2
+      "delta": 0
     },
     {
       "title": "Bleach",
@@ -36,7 +27,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": 3
+      "delta": 1
     },
     {
       "title": "Chainsaw Man",
@@ -44,7 +35,7 @@
       "sources": [
         "animeanime"
       ],
-      "delta": -1
+      "delta": 1
     },
     {
       "title": "Haikyu!!",
@@ -52,10 +43,18 @@
       "sources": [
         "animeanime"
       ],
-      "delta": 0
+      "delta": 1
     },
     {
       "title": "Naruto",
+      "mentions": 1,
+      "sources": [
+        "animeanime"
+      ],
+      "delta": 1
+    },
+    {
+      "title": "ONE PIECE",
       "mentions": 1,
       "sources": [
         "animeanime"
