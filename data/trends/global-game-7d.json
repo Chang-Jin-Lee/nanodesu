@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:41:28.839572+00:00",
+  "generated_at": "2027-01-01T20:42:25.546725+00:00",
   "region": "global",
   "category": "game",
   "window_days": 7,
@@ -8,12 +8,12 @@
       "title": "Zenless Zone Zero",
       "mentions": 4,
       "sources": [
+        "animecorner",
         "gematsu",
         "noisypixel",
-        "rpgsite",
-        "steam-4162040"
+        "rpgsite"
       ],
-      "delta": null
+      "delta": 0
     }
   ]
 }

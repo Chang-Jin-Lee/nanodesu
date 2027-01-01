@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:41:28.921049+00:00",
+  "generated_at": "2027-01-01T20:42:25.622674+00:00",
   "region": "japan",
   "category": "anime",
   "window_days": 30,
@@ -16,10 +16,20 @@
     },
     {
       "title": "Jujutsu Kaisen",
-      "mentions": 11,
+      "mentions": 14,
       "sources": [
         "animeanime",
         "fourgamer"
+      ],
+      "delta": 0
+    },
+    {
+      "title": "ONE PIECE",
+      "mentions": 12,
+      "sources": [
+        "animeanime",
+        "fourgamer",
+        "gamewatch"
       ],
       "delta": 1
     },
@@ -31,16 +41,6 @@
         "gamewatch"
       ],
       "delta": -1
-    },
-    {
-      "title": "ONE PIECE",
-      "mentions": 9,
-      "sources": [
-        "animeanime",
-        "fourgamer",
-        "gamewatch"
-      ],
-      "delta": 0
     },
     {
       "title": "Chainsaw Man",

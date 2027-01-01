@@ -9,7 +9,7 @@
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
   <!--START_SECTION:last-updated-->
-Last updated: 2026-12-30 23:41 UTC
+Last updated: 2027-01-01 20:42 UTC
 <!--END_SECTION:last-updated-->
 </div>
 
@@ -28,10 +28,10 @@ Last updated: 2026-12-30 23:41 UTC
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
 | 1 | Black Clover | 6 | - | animecorner, ann, myanimelist |
-| 2 | The Apothecary Diaries | 5 | ▲11 | animecorner, ann |
-| 3 | Even the Student Council Has Its Holes! | 4 | ▲1 | animecorner, ann, gematsu, noisypixel |
-| 4 | Jujutsu Kaisen | 4 | ▲3 | animecorner, ann |
-| 5 | PSYREN | 4 | ▲1 | animecorner, ann, myanimelist |
+| 2 | The Apothecary Diaries | 6 | - | animecorner, ann |
+| 3 | Even the Student Council Has Its Holes! | 4 | - | animecorner, ann, gematsu, noisypixel |
+| 4 | PSYREN | 4 | ▲1 | animecorner, ann, myanimelist |
+| 5 | Black Clover Season 2 | 3 | ▲1 | animecorner, ann |
 
 <!--END_SECTION:global-anime-top5-->
 
@@ -40,7 +40,7 @@ Last updated: 2026-12-30 23:41 UTC
 <!--START_SECTION:global-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Zenless Zone Zero | 4 | NEW | gematsu, noisypixel, rpgsite, steam-4162040 |
+| 1 | Zenless Zone Zero | 4 | - | animecorner, gematsu, noisypixel, rpgsite |
 
 <!--END_SECTION:global-game-top5-->
 
@@ -50,10 +50,10 @@ Last updated: 2026-12-30 23:41 UTC
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
 | 1 | Jujutsu Kaisen | 7 | - | animeanime |
-| 2 | Demon Slayer: Kimetsu no Yaiba | 3 | - | animeanime, gamewatch |
-| 3 | Bleach | 1 | ▲1 | animeanime |
-| 4 | Chainsaw Man | 1 | ▲1 | animeanime |
-| 5 | Haikyu!! | 1 | ▲1 | animeanime |
+| 2 | ONE PIECE | 4 | ▲5 | animeanime |
+| 3 | Demon Slayer: Kimetsu no Yaiba | 2 | ▼1 | animeanime |
+| 4 | Bleach | 1 | ▼1 | animeanime |
+| 5 | Haikyu!! | 1 | - | animeanime |
 
 <!--END_SECTION:japan-anime-top5-->
 
@@ -62,8 +62,8 @@ Last updated: 2026-12-30 23:41 UTC
 <!--START_SECTION:japan-game-top5-->
 | # | Title | Mentions | Δ | Sources |
 |---|---|---|---|---|
-| 1 | Umamusume: Pretty Derby | 1 | - | animeanime |
-| 2 | Wuthering Waves | 1 | ▲1 | animeanime |
+| 1 | Umamusume: Pretty Derby | 2 | - | animeanime, fourgamer |
+| 2 | Wuthering Waves | 1 | - | animeanime |
 
 <!--END_SECTION:japan-game-top5-->
 

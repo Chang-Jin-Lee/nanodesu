@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:41:28.789279+00:00",
+  "generated_at": "2027-01-01T20:42:25.496124+00:00",
   "region": "global",
   "category": "anime",
   "window_days": 7,
@@ -16,12 +16,12 @@
     },
     {
       "title": "The Apothecary Diaries",
-      "mentions": 5,
+      "mentions": 6,
       "sources": [
         "animecorner",
         "ann"
       ],
-      "delta": 11
+      "delta": 0
     },
     {
       "title": "Even the Student Council Has Its Holes!",
@@ -32,16 +32,7 @@
         "gematsu",
         "noisypixel"
       ],
-      "delta": 1
-    },
-    {
-      "title": "Jujutsu Kaisen",
-      "mentions": 4,
-      "sources": [
-        "animecorner",
-        "ann"
-      ],
-      "delta": 3
+      "delta": 0
     },
     {
       "title": "PSYREN",
@@ -60,17 +51,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": -4
-    },
-    {
-      "title": "Chainsaw Man",
-      "mentions": 3,
-      "sources": [
-        "animecorner",
-        "ann",
-        "automatonwest"
-      ],
-      "delta": -4
+      "delta": 1
     },
     {
       "title": "Demon Slayer: Kimetsu no Yaiba",
@@ -79,16 +60,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": 4
-    },
-    {
-      "title": "Firefly Wedding",
-      "mentions": 3,
-      "sources": [
-        "animecorner",
-        "ann"
-      ],
-      "delta": -4
+      "delta": 2
     },
     {
       "title": "Nia Liston: The Merciless Maiden",
@@ -97,7 +69,7 @@
         "animecorner",
         "ann"
       ],
-      "delta": -2
+      "delta": 3
     },
     {
       "title": "Spirit Circle",
@@ -106,25 +78,7 @@
         "ann",
         "myanimelist"
       ],
-      "delta": -2
-    },
-    {
-      "title": "The Guy She Was Interested In Wasn't a Guy At All",
-      "mentions": 3,
-      "sources": [
-        "animecorner",
-        "ann"
-      ],
-      "delta": 11
-    },
-    {
-      "title": "A Certain Dark Item",
-      "mentions": 2,
-      "sources": [
-        "ann",
-        "noisypixel"
-      ],
-      "delta": -3
+      "delta": 3
     },
     {
       "title": "A Tale of the Secret Saint",
@@ -133,16 +87,32 @@
         "animecorner",
         "ann"
       ],
-      "delta": -3
+      "delta": 5
     },
     {
-      "title": "The Ramparts of Ice",
+      "title": "Blue Box Season 2",
       "mentions": 2,
       "sources": [
         "animecorner",
         "ann"
       ],
-      "delta": 0
+      "delta": 7
+    },
+    {
+      "title": "The Guy She Was Interested In Wasn't a Guy At All",
+      "mentions": 2,
+      "sources": [
+        "animecorner"
+      ],
+      "delta": 1
+    },
+    {
+      "title": "A Certain Dark Item",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": 1
     },
     {
       "title": "Black Clover Final Season",
@@ -150,15 +120,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": 1
-    },
-    {
-      "title": "Blue Box Season 2",
-      "mentions": 1,
-      "sources": [
-        "animecorner"
-      ],
-      "delta": 1
+      "delta": 3
     },
     {
       "title": "Devils' Crest",
@@ -166,10 +128,34 @@
       "sources": [
         "ann"
       ],
-      "delta": 1
+      "delta": 4
+    },
+    {
+      "title": "Firefly Wedding",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": -6
     },
     {
       "title": "GROTESQQQUE",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": 3
+    },
+    {
+      "title": "Jujutsu Kaisen",
+      "mentions": 1,
+      "sources": [
+        "animecorner"
+      ],
+      "delta": -13
+    },
+    {
+      "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
       "mentions": 1,
       "sources": [
         "ann"
@@ -182,7 +168,15 @@
       "sources": [
         "myanimelist"
       ],
-      "delta": 0
+      "delta": 1
+    },
+    {
+      "title": "The Ramparts of Ice",
+      "mentions": 1,
+      "sources": [
+        "ann"
+      ],
+      "delta": -5
     },
     {
       "title": "The Ramparts of Ice Season 2",
@@ -190,15 +184,7 @@
       "sources": [
         "ann"
       ],
-      "delta": 3
-    },
-    {
-      "title": "The World's Strongest Witch",
-      "mentions": 1,
-      "sources": [
-        "ann"
-      ],
-      "delta": 3
+      "delta": 0
     },
     {
       "title": "Witch Hat Atelier",
@@ -206,7 +192,7 @@
       "sources": [
         "animecorner"
       ],
-      "delta": 3
+      "delta": 1
     }
   ]
 }
